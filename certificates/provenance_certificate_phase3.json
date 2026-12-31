@@ -1,0 +1,128 @@
+{
+  "schema": "scubarc.provenance_certificate.v1",
+  "scope_boundary": "Verifies deterministic numerical reproduction from SHA-256-locked input files only; does NOT certify physical, codicological, historical, or linguistic interpretations.",
+  "passed": true,
+  "n_errors": 0,
+  "errors": [],
+  "parser_script": "src/voynich_threads_1_2_3_engine.py",
+  "parser_sha256": "7b5ff1de056ebfdb5b41135144fb09e359ae4aede8c8f5be25d167b8019f1a04",
+  "metrics_json": "data/phase3_threads_1_2_3_metrics.json",
+  "metrics_sha256": "1cb06f23f57b7c8ed9442e1535310f7101301f20e4cccf76a5a05a1de792e65a",
+  "n_claims_verified": 19,
+  "verified_claims": [
+    {
+      "label": "Distinct bare o-initial label types",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.distinct_bare_o_label_types",
+      "verified_value": 437
+    },
+    {
+      "label": "Bare o-initial label types attested with qo- prefix in prose",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.o_labels_qo_prefixed_in_prose_count",
+      "verified_value": 147
+    },
+    {
+      "label": "Zero-prose isolated content label types pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.coverage_by_section.all_labels.zero_prose_isolated_label_pct",
+      "verified_value": 52.62
+    },
+    {
+      "label": "Balneological nymph label types attested in prose pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.coverage_by_section.balneo_nymph_labels.attested_exact_or_qo_in_prose_pct",
+      "verified_value": 71.03
+    },
+    {
+      "label": "Rare label same-page routing unclustered Poisson Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.rare_label_spatial_routing_vs_null.same_page_enrichment.z_score_sigma",
+      "verified_value": 3.769
+    },
+    {
+      "label": "Rare label same-singulion routing unclustered Poisson Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.rare_label_spatial_routing_vs_null.same_singulion_other_3_pages_enrichment.z_score_sigma",
+      "verified_value": 4.178
+    },
+    {
+      "label": "Rare label order-free Top-5 NN routing unclustered Poisson Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.rare_label_spatial_routing_vs_null.order_free_top5_nearest_folios_enrichment.z_score_sigma",
+      "verified_value": 4.922
+    },
+    {
+      "label": "Rare Pharma label into Quire T unclustered Poisson Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread1_label_to_prose_and_recipes.rare_label_spatial_routing_vs_null.pharma_labels_into_quireT_starred_recipes.z_score_sigma",
+      "verified_value": -2.698
+    },
+    {
+      "label": "Top-line cph (P) vs interior cth (K) context-frame cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.top_line_pedestal_gallows_context_matching.context_frame_cosines.top_cph_P_vs_interior_cth_K",
+      "verified_value": 0.75874
+    },
+    {
+      "label": "Line-final -m vs interior -iin (-N) stem cosine similarity",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.right_margin_eol_m_stem_matching.stem_distribution_cosines_vs_interior_endings.interior_-N",
+      "verified_value": 0.90935
+    },
+    {
+      "label": "Line-final -m vs interior -y stem cosine similarity",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.right_margin_eol_m_stem_matching.stem_distribution_cosines_vs_interior_endings.interior_-y",
+      "verified_value": 0.00341
+    },
+    {
+      "label": "Stage-3 normalized stem vocabulary types count",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.progressive_4stage_normalization_ablation.stage3_strip_q_prefix_and_normalize_currier_vowel.n_types",
+      "verified_value": 6270
+    },
+    {
+      "label": "Stage-3 recurring non-reduplicated 2-word pairs >=5 count",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.progressive_4stage_normalization_ablation.stage3_strip_q_prefix_and_normalize_currier_vowel.recurring_2word_ge5",
+      "verified_value": 421
+    },
+    {
+      "label": "Synthetic Apocope-Transformed Dante (pg1012) coda JSD to Stage-3 Voynich",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.exploratory_single_text_coda_comparison.Synthetic_Apocope_Transformed_Dante_pg1012.jsd_to_voynich_s3_bits",
+      "verified_value": 0.0609
+    },
+    {
+      "label": "Tuscan Italian Dante (pg1012) coda JSD to Stage-3 Voynich",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.exploratory_single_text_coda_comparison.Tuscan_Italian_Dante_pg1012.jsd_to_voynich_s3_bits",
+      "verified_value": 0.09557
+    },
+    {
+      "label": "Synthetic Abbreviated-Latin (pg218) coda JSD to Stage-3 Voynich",
+      "dataset_id": "caesar_latin_pg218.txt",
+      "metric_dot_path": "thread2_positional_allograph_normalization_and_baseline_comparison.exploratory_single_text_coda_comparison.Synthetic_Abbreviated_Latin_pg218.jsd_to_voynich_s3_bits",
+      "verified_value": 0.16302
+    },
+    {
+      "label": "Quire D Bifolium 3 standard 4-page path JSD cost (fr-fv-br-bv)",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread3_five_inside_out_bifolia_and_f57v_f66r_key.five_candidate_bifolia_4x4_audit.1.path_cost_normal_singulion_fr_fv_br_bv",
+      "verified_value": 1.61213
+    },
+    {
+      "label": "Quire D Bifolium 3 outer-inner 4-page path JSD cost (fv-fr-bv-br)",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread3_five_inside_out_bifolia_and_f57v_f66r_key.five_candidate_bifolia_4x4_audit.1.path_cost_inside_out_fv_fr_bv_br",
+      "verified_value": 1.46968
+    },
+    {
+      "label": "Cross-quire Hand-1 insert mean JSD difference vs own-quire Hand-2 sheets",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "thread3_five_inside_out_bifolia_and_f57v_f66r_key.cross_quire_hand1_insert_cohesion_D3_E3_G3_G4.delta_jsd_advantage_cross_quire_booklet",
+      "verified_value": 0.03083
+    }
+  ]
+}

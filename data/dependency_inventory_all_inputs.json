@@ -1,0 +1,2567 @@
+{
+  "schema": "voynich.ms408.dependency_inventory.v1",
+  "description": "Complete SHA-256-pinned inventory of all 68 non-code data and IIIF image inputs staged/consumed across Phases 1-7 (11 primary external artifacts in data/provenance_manifest.json + 1 deterministically derived canvas index data/yale_iiif_canvas_index.json + 56 staged IIIF JPEGs in scans/, including explicit accounting of 6 unused staged companion full-folio scans, 2 unused staged detail crops, and 3 unused staged Gutenberg baselines with consumed_by_phases=[]), plus pinned 25+17+19+19+20+40+16=156 neutral numeric claim partition and parser/metrics/figure SHA-256 expectations.",
+  "summary_counts": {
+    "total_inventoried_inputs": 68,
+    "provenance_manifest_primary_artifacts": 11,
+    "derived_canvas_index_files": 1,
+    "staged_iiif_full_folio_scans": 48,
+    "directly_opened_iiif_full_folio_scans": 42,
+    "staged_iiif_detail_crops": 8,
+    "directly_opened_iiif_detail_crops": 6,
+    "unused_staged_iiif_full_folio_scans": 6,
+    "unused_staged_iiif_detail_crops": 2,
+    "unused_staged_historical_baselines": 3
+  },
+  "expected_claim_partition": {
+    "per_phase": [
+      25,
+      17,
+      19,
+      19,
+      20,
+      40,
+      16
+    ],
+    "total_claims": 156
+  },
+  "phase_verification_pins": [
+    {
+      "phase": 1,
+      "parser_script": "src/voynich_inside_out_engine.py",
+      "parser_script_sha256": "3ed06d84983ec16ae45826f0d43dc5d3824087af511a9302ed92d3b2167919bf",
+      "metrics_json": "data/computed_metrics.json",
+      "metrics_json_sha256": "7d932bef68713b95886d935afb7de64a0577611bc9e7dcfe133e3592d69cf4c8",
+      "claims_json": "certificates/voynich_verified_claims.json",
+      "certificate_json": "certificates/provenance_certificate.json",
+      "expected_claims": 25
+    },
+    {
+      "phase": 2,
+      "parser_script": "src/voynich_paleo_mirror_vernacular_engine.py",
+      "parser_script_sha256": "952cd814548718142098c603330460b3b996218a042585e1e307705e59274fab",
+      "metrics_json": "data/phase2_paleo_mirror_vernacular_metrics.json",
+      "metrics_json_sha256": "1a6e94b58502bd82fc3668268f930f456d04c40f07564c2543325fe648c39176",
+      "claims_json": "certificates/phase2_claims.json",
+      "certificate_json": "certificates/provenance_certificate_phase2.json",
+      "expected_claims": 17
+    },
+    {
+      "phase": 3,
+      "parser_script": "src/voynich_threads_1_2_3_engine.py",
+      "parser_script_sha256": "7b5ff1de056ebfdb5b41135144fb09e359ae4aede8c8f5be25d167b8019f1a04",
+      "metrics_json": "data/phase3_threads_1_2_3_metrics.json",
+      "metrics_json_sha256": "1cb06f23f57b7c8ed9442e1535310f7101301f20e4cccf76a5a05a1de792e65a",
+      "claims_json": "certificates/phase3_claims.json",
+      "certificate_json": "certificates/provenance_certificate_phase3.json",
+      "expected_claims": 19
+    },
+    {
+      "phase": 4,
+      "parser_script": "src/voynich_top_to_bottom_phase4_engine.py",
+      "parser_script_sha256": "d1daaaee27e8319b2fde5251de16b918b6aee40f3e26538fc94a09ce133967fc",
+      "metrics_json": "data/phase4_top_to_bottom_metrics.json",
+      "metrics_json_sha256": "6d5329f31c15487bb0a308f8b40254287e87d2dd16f44ee772e7d744fa9798e4",
+      "claims_json": "certificates/phase4_claims.json",
+      "certificate_json": "certificates/provenance_certificate_phase4.json",
+      "expected_claims": 19
+    },
+    {
+      "phase": 5,
+      "parser_script": "src/voynich_phase5_solve_all_layers.py",
+      "parser_script_sha256": "9e0f92fd2a037767a558b636270ca31b6665b9a2299da1b4e2bb07cd0de3938a",
+      "metrics_json": "data/phase5_complete_reduction_metrics.json",
+      "metrics_json_sha256": "b141fc6ef4b7c5d4208d84cca40532c28d730e8c128aa415a391b27517859722",
+      "claims_json": "certificates/phase5_claims.json",
+      "certificate_json": "certificates/provenance_certificate_phase5.json",
+      "expected_claims": 20
+    },
+    {
+      "phase": 6,
+      "parser_script": "src/voynich_phase6_hardening_engine.py",
+      "parser_script_sha256": "0bfb2edcc4dfc17448d6fa879f9e06a6bd6f20bcb140d0eac451935edad3dd1c",
+      "metrics_json": "data/phase6_referee_hardening_metrics.json",
+      "metrics_json_sha256": "031257fb19bd1600a4b96b3daa118f457511a979bef0502f7112542bf1f41245",
+      "claims_json": "certificates/phase6_claims.json",
+      "certificate_json": "certificates/provenance_certificate_phase6.json",
+      "expected_claims": 40
+    },
+    {
+      "phase": 7,
+      "parser_script": "src/voynich_phase7_visual_iiif_engine.py",
+      "parser_script_sha256": "5d1f359116d6ea9b518537148b2f12a4b71de9f57aac0adb932de57ffb04a9ce",
+      "metrics_json": "data/phase7_visual_iiif_metrics.json",
+      "metrics_json_sha256": "66205fa1378479b070b932592efbcef6ac7fe48c1606b8f05cf91f3d7582b062",
+      "claims_json": "certificates/phase7_claims.json",
+      "certificate_json": "certificates/provenance_certificate_phase7.json",
+      "expected_claims": 16
+    }
+  ],
+  "generated_figure_pins": [
+    {
+      "rel_path": "figures/plate1_m_iin_obstacle_and_margin_contractions.jpg",
+      "bytes": 382717,
+      "sha256": "de875cc96f04605a93fa2733c89596d1ec1b1b1d9e71eb012443f347536ff5e3"
+    },
+    {
+      "rel_path": "figures/plate2_f57v_f66r_reconstructed_key_spread_and_f49v.jpg",
+      "bytes": 428000,
+      "sha256": "81f6276d6c5f73938430c88e641caadbe668a8a02da835f7b26784e1cfde608c"
+    },
+    {
+      "rel_path": "figures/plate3_waney_fore_edges_and_bifolium_codicology.jpg",
+      "bytes": 297499,
+      "sha256": "3106c9b1c2db0d471d58f2bd6d74a11afcdfc73aea8ebbc9ebcdc2966064e299"
+    }
+  ],
+  "inputs": [
+    {
+      "input_id": "ZL3b-n.txt",
+      "rel_path": "data/ZL3b-n.txt",
+      "bytes": 411671,
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "consumed_by_phases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "primary_transliteration",
+      "folio_or_canvas_mapping": {
+        "scope": "full_codex_ivtff_2_0_eva_transliteration",
+        "transcribed_folio_headers": 227
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "ZL3b-n.txt",
+        "source_uri": "https://www.voynich.nu/data/ZL3b-n.txt",
+        "fetch_utc": "2026-12-29T21:33:05Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "apicius_latin_recipes_pg29728.txt",
+      "rel_path": "data/apicius_latin_recipes_pg29728.txt",
+      "bytes": 720428,
+      "sha256": "2b0a7e7c9cb9d16a7262fb44c40b3af2d10768527afba0e6dc1409ab908249fa",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "historical_baseline",
+      "folio_or_canvas_mapping": {
+        "scope": "staged_latin_recipe_baseline_pg29728_locked_in_manifest_not_opened_by_phase1_to_7_engines"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "apicius_latin_recipes_pg29728.txt",
+        "source_uri": "https://www.gutenberg.org/cache/epub/29728/pg29728.txt",
+        "fetch_utc": "2026-12-29T21:36:28Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "lucretius_latin_pg785.txt",
+      "rel_path": "data/lucretius_latin_pg785.txt",
+      "bytes": 496561,
+      "sha256": "de777331b920c8b6f713cbb6b86ed8e68076904ba12a867ed13a11f0c5e00af4",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "historical_baseline",
+      "folio_or_canvas_mapping": {
+        "scope": "staged_latin_verse_baseline_pg785_locked_in_manifest_not_opened_by_phase1_to_7_engines"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "lucretius_latin_pg785.txt",
+        "source_uri": "https://www.gutenberg.org/cache/epub/785/pg785.txt",
+        "fetch_utc": "2026-12-29T21:36:41Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "caesar_latin_pg218.txt",
+      "rel_path": "data/caesar_latin_pg218.txt",
+      "bytes": 169899,
+      "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+      "consumed_by_phases": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "historical_baseline",
+      "folio_or_canvas_mapping": {
+        "scope": "latin_prose_baseline_caesar_de_bello_gallico_pg218"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "caesar_latin_pg218.txt",
+        "source_uri": "https://www.gutenberg.org/cache/epub/218/pg218.txt",
+        "fetch_utc": "2026-12-29T21:36:50Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "dante_italian_pg1012.txt",
+      "rel_path": "data/dante_italian_pg1012.txt",
+      "bytes": 626095,
+      "sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
+      "consumed_by_phases": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "historical_baseline",
+      "folio_or_canvas_mapping": {
+        "scope": "italian_vernacular_baseline_dante_divina_commedia_pg1012"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "dante_italian_pg1012.txt",
+        "source_uri": "https://www.gutenberg.org/cache/epub/1012/pg1012.txt",
+        "fetch_utc": "2026-12-29T21:52:15Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "nibelungenlied_mhg_pg7205.txt",
+      "rel_path": "data/nibelungenlied_mhg_pg7205.txt",
+      "bytes": 565299,
+      "sha256": "4f71adfeeb39e64055acc2fc3f58964cf39f03d27bf2264d25313bc45d8658ec",
+      "consumed_by_phases": [
+        2,
+        3,
+        4
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "historical_baseline",
+      "folio_or_canvas_mapping": {
+        "scope": "middle_high_german_baseline_nibelungenlied_pg7205"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "nibelungenlied_mhg_pg7205.txt",
+        "source_uri": "https://www.gutenberg.org/cache/epub/7205/pg7205.txt",
+        "fetch_utc": "2026-12-29T21:52:15Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "french_pg798.txt",
+      "rel_path": "data/french_pg798.txt",
+      "bytes": 1076208,
+      "sha256": "b6f04cb3eddb53d7e35889b8910e7f83d8ab6f4c0d83e47c18d827f6b83e53f8",
+      "consumed_by_phases": [
+        2,
+        4
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "historical_baseline",
+      "folio_or_canvas_mapping": {
+        "scope": "french_prose_baseline_pg798"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "french_pg798.txt",
+        "source_uri": "https://www.gutenberg.org/cache/epub/798/pg798.txt",
+        "fetch_utc": "2026-12-29T21:52:15Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "mhg_pg7321.txt",
+      "rel_path": "data/mhg_pg7321.txt",
+      "bytes": 675427,
+      "sha256": "44126d25dc2cd5fea93bfc30bcd75dec71135175e1e4817b6381d77459413ef5",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "historical_baseline",
+      "folio_or_canvas_mapping": {
+        "scope": "staged_middle_high_german_baseline_pg7321_locked_in_manifest_not_opened_by_phase1_to_7_engines"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "mhg_pg7321.txt",
+        "source_uri": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+        "fetch_utc": "2026-12-29T21:52:29Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "VT0e-n.txt",
+      "rel_path": "data/VT0e-n.txt",
+      "bytes": 335205,
+      "sha256": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+      "consumed_by_phases": [
+        6
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "primary_transliteration",
+      "folio_or_canvas_mapping": {
+        "scope": "full_codex_takahashi_independent_eva_transliteration"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "VT0e-n.txt",
+        "source_uri": "https://www.voynich.nu/data/VT0e-n.txt",
+        "fetch_utc": "2026-12-30T01:26:54Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "GC2a-n.txt",
+      "rel_path": "data/GC2a-n.txt",
+      "bytes": 314916,
+      "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+      "consumed_by_phases": [
+        6
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "primary_transliteration",
+      "folio_or_canvas_mapping": {
+        "scope": "full_codex_claston_native_non_eva_v101_transliteration"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "GC2a-n.txt",
+        "source_uri": "https://www.voynich.nu/data/GC2a-n.txt",
+        "fetch_utc": "2026-12-30T01:26:54Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "yale_ms408_iiif_manifest_2002046.json",
+      "rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+      "bytes": 403033,
+      "sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": true,
+      "artifact_role": "iiif_manifest",
+      "folio_or_canvas_mapping": {
+        "manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "iiif_presentation_api_version": "3.0",
+        "total_canvases": 213,
+        "unique_canvas_labels": 210,
+        "role_in_phase7": "Parent source of data/yale_iiif_canvas_index.json and registered dataset_id for Phase-7 IIIF claims"
+      },
+      "documented_provenance": {
+        "provenance_manifest": "data/provenance_manifest.json",
+        "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+        "source_uri": "https://collections.library.yale.edu/manifests/2002046",
+        "fetch_utc": "2026-12-30T02:00:34Z"
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": []
+    },
+    {
+      "input_id": "yale_iiif_canvas_index.json",
+      "rel_path": "data/yale_iiif_canvas_index.json",
+      "bytes": 23676,
+      "sha256": "f3451fe3e3b80b2c8da87d730aade6e38e272edc6d5482020f6718379102e311",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "derived_canvas_index",
+      "folio_or_canvas_mapping": {
+        "indexed_canvas_labels": 210,
+        "source_manifest_canvases": 213,
+        "duplicate_labels_overwritten_in_sequence_order": [
+          "70v (part)",
+          "72v (part)",
+          "102v (part)"
+        ],
+        "phase7_queried_folios_count": 40
+      },
+      "documented_provenance": {
+        "parent_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "parent_manifest_sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+        "parent_source_uri": "https://collections.library.yale.edu/manifests/2002046",
+        "parent_fetch_utc": "2026-12-30T02:00:34Z"
+      },
+      "derived_lineage": {
+        "derivation_type": "deterministic_iiif_v3_canvas_projection",
+        "parent_input_id": "yale_ms408_iiif_manifest_2002046.json",
+        "parent_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "parent_sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+        "projection_rule": "Iterate manifest['items'] in order; map item['label']['none'][0] -> {'svc': body['service'][0]['@id'], 'w': item['width'], 'h': item['height']}; verified 100% equal to data/yale_iiif_canvas_index.json."
+      },
+      "missing_provenance_fields": [
+        "standalone_derivation_timestamp_not_recorded_in_frozen_bundle"
+      ]
+    },
+    {
+      "input_id": "crop_f11v_line2_daiin_dam.jpg",
+      "rel_path": "scans/crop_f11v_line2_daiin_dam.jpg",
+      "bytes": 173470,
+      "sha256": "59349f80ca7b1cd22239e98fdf72b83dbe62619cd4ada7d214e487665ca9f2e3",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f11v",
+        "yale_canvas_label": "11v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006097",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006097",
+        "native_canvas_width_px": 2825,
+        "native_canvas_height_px": 3775,
+        "staged_width_px": 1640,
+        "staged_height_px": 416,
+        "staged_dimensions": "1640x416",
+        "region_and_purpose": "f11v line 2 pre-plant-obstacle doublet 'daiin . dam'; opened by voynich_phase7_visual_iiif_engine.py for Plate 1 Panel A (red highlight box [0.44w..0.645w, 0.39h..0.58h]); exact parent-canvas crop xywh coordinates not recorded in frozen bundle."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006097",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006097",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "crop_f40v_line3_okaiin_okam.jpg",
+      "rel_path": "scans/crop_f40v_line3_okaiin_okam.jpg",
+      "bytes": 105164,
+      "sha256": "c0e46506b99f8718313e5a8d551c61d93deae9aff304835b7a54cb4ca07ca711",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f40v",
+        "yale_canvas_label": "40v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006153",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006153",
+        "native_canvas_width_px": 2882,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 952,
+        "staged_height_px": 453,
+        "staged_dimensions": "952x453",
+        "region_and_purpose": "f40v line 3 flower-spike boundary doublet 'okaiin . okam'; opened by voynich_phase7_visual_iiif_engine.py for Plate 1 Panel B (red highlight box [0.34w..0.78w, 0.41h..0.60h]); exact parent-canvas crop xywh coordinates not recorded in frozen bundle."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006153",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006153",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "crop_f42r_line14_daiin_stem_dam.jpg",
+      "rel_path": "scans/crop_f42r_line14_daiin_stem_dam.jpg",
+      "bytes": 371529,
+      "sha256": "ff75fadf6db8a6dc348dd5cb2569140dc3a6150bfe507cfed957276d01792e54",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f42r",
+        "yale_canvas_label": "42r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006156",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006156",
+        "native_canvas_width_px": 2843,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1934,
+        "staged_height_px": 862,
+        "staged_dimensions": "1934x862",
+        "region_and_purpose": "f42r lines 7-14 top-line pedestal gallows and line 14 petal-wedged 'daiin <-> dam'; opened by voynich_phase7_visual_iiif_engine.py for Plate 1 Panel C (blue box [0.01w..0.52w, 0.01h..0.25h], red box [0.66w..0.855w, 0.84h..0.955h]); exact parent-canvas crop xywh coordinates not recorded in frozen bundle."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006156",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006156",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "crop_f49v_numerals_1to5_and_4o.jpg",
+      "rel_path": "scans/crop_f49v_numerals_1to5_and_4o.jpg",
+      "bytes": 312537,
+      "sha256": "cffb2863d725400b242977e40eb6288e483fc628a8b3990c177d42d5ecb5b35a",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f49v",
+        "yale_canvas_label": "49v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006171",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006171",
+        "native_canvas_width_px": 2935,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1234,
+        "staged_height_px": 981,
+        "staged_dimensions": "1234x981",
+        "region_and_purpose": "f49v left margin early-1400s Arabic numerals '1..5' (looped '4') beside vertical key column and '4o-' text; opened by voynich_phase7_visual_iiif_engine.py for Plate 2 Panel B (red box [0.03w..0.13w, 0.24h..0.70h], blue box [0.18w..0.36w, 0.24h..0.70h]); exact parent-canvas crop xywh coordinates not recorded in frozen bundle."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006171",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006171",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "crop_f57v_dairal_and_ffpp_ring.jpg",
+      "rel_path": "scans/crop_f57v_dairal_and_ffpp_ring.jpg",
+      "bytes": 320666,
+      "sha256": "9c34b147a7c4601b0b0b6fbb1c873bea16cd19ed423212384ff00835435a2274",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f57v",
+        "yale_canvas_label": "57v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006187",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006187",
+        "native_canvas_width_px": 3028,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1060,
+        "staged_height_px": 1433,
+        "staged_dimensions": "1060x1433",
+        "region_and_purpose": "f57v 10:30 'dairal' start marker, [f,f,p,p] ring slots, and @169 Lambda symbol; opened by voynich_phase7_visual_iiif_engine.py for Plate 2 Panel C (red box [0.18w..0.36w, 0.07h..0.22h], blue box [0.20w..0.36w, 0.50h..0.95h]); exact parent-canvas crop xywh coordinates not recorded in frozen bundle."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006187",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006187",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "crop_f66r_der_mus_and_waney_edge.jpg",
+      "rel_path": "scans/crop_f66r_der_mus_and_waney_edge.jpg",
+      "bytes": 191966,
+      "sha256": "750dcee9bbd69f72f6f791c14723c39e321005804c44a63d0bf277a22df42a94",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f66r",
+        "yale_canvas_label": "66r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006192",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006192",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3707,
+        "staged_width_px": 1342,
+        "staged_height_px": 631,
+        "staged_dimensions": "1342x631",
+        "region_and_purpose": "f66r lower-left lower-left marginalia (transcribed 'der mus' / 'den mus' in secondary literature) beside curved lower corner; opened by voynich_phase7_visual_iiif_engine.py for Plate 2 Panel D (red box [0.01w..0.23w, 0.38h..0.78h]); exact parent-canvas crop xywh coordinates not recorded in frozen bundle."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006192",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006192",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "crop_f66r_left_key_column.jpg",
+      "rel_path": "scans/crop_f66r_left_key_column.jpg",
+      "bytes": 408321,
+      "sha256": "70f082be32f2c6e6583ebff2df209b753ba92eb407386340452ad9268899c772",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f66r",
+        "yale_canvas_label": "66r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006192",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006192",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3707,
+        "staged_width_px": 728,
+        "staged_height_px": 2596,
+        "staged_dimensions": "728x2596",
+        "region_and_purpose": "Unused staged detail crop of f66r left-margin 15-word + 30-symbol column (Plate 2 displays full-folio f66r_1600w.jpg instead; consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006192",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006192",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "crop_f76r_right_margin_m.jpg",
+      "rel_path": "scans/crop_f76r_right_margin_m.jpg",
+      "bytes": 251516,
+      "sha256": "740c5b5e8f9f9b72aeea8c79eff65ee8d26274092c097762b485c660447860bd",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_detail_crop",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f76r",
+        "yale_canvas_label": "76r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006210",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006210",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 783,
+        "staged_height_px": 1358,
+        "staged_dimensions": "783x1358",
+        "region_and_purpose": "Unused staged detail crop of f76r right-margin '-m' terminations from initial visual survey (consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006210",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006210",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_crop_request_url_not_recorded_in_frozen_bundle",
+        "source_canvas_crop_region_xywh_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f11v_1600w.jpg",
+      "rel_path": "scans/f11v_1600w.jpg",
+      "bytes": 813251,
+      "sha256": "833116cc21852596726623e29b5f36626b60fb33e02d52c2f72f144fc6c259c7",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f11v",
+        "yale_canvas_label": "11v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006097",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006097",
+        "native_canvas_width_px": 2825,
+        "native_canvas_height_px": 3775,
+        "staged_width_px": 1600,
+        "staged_height_px": 2138,
+        "staged_dimensions": "1600x2138",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Unused staged full-folio companion context scan for detail crop crop_f11v_line2_daiin_dam.jpg (consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006097",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006097",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f23v_1600w.jpg",
+      "rel_path": "scans/f23v_1600w.jpg",
+      "bytes": 764075,
+      "sha256": "0908354978f67f76d6f022879e235c96f415f85d2fbdc5b0925fc241037bc381",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f23v",
+        "yale_canvas_label": "23v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006119",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006119",
+        "native_canvas_width_px": 2849,
+        "native_canvas_height_px": 3780,
+        "staged_width_px": 1600,
+        "staged_height_px": 2123,
+        "staged_dimensions": "1600x2123",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Unused staged full-folio exploratory Herbal context scan from initial pre-obstacle survey (consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006119",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006119",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f25r_1000w.jpg",
+      "rel_path": "scans/f25r_1000w.jpg",
+      "bytes": 260593,
+      "sha256": "c25efa49a77f967b0873a8f7100ad2dcb9c0eeacd65e1f23830d6bd21f4dae9e",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f25r",
+        "yale_canvas_label": "25r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006122",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006122",
+        "native_canvas_width_px": 2709,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1000,
+        "staged_height_px": 1382,
+        "staged_dimensions": "1000x1382",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006122",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006122",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f25v_1000w.jpg",
+      "rel_path": "scans/f25v_1000w.jpg",
+      "bytes": 291293,
+      "sha256": "4a8d8ffb608581ba9bac7bb8bfdc97d2d3c53eda3abcb5096e58aeb40401e8ab",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f25v",
+        "yale_canvas_label": "25v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006123",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006123",
+        "native_canvas_width_px": 2863,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1000,
+        "staged_height_px": 1317,
+        "staged_dimensions": "1000x1317",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006123",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006123",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f26r_1000w.jpg",
+      "rel_path": "scans/f26r_1000w.jpg",
+      "bytes": 309741,
+      "sha256": "08400db3b737967263a949ab628fb0612f4397470f9ae02dbc0772c353b869f1",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f26r",
+        "yale_canvas_label": "26r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006124",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006124",
+        "native_canvas_width_px": 2727,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1000,
+        "staged_height_px": 1373,
+        "staged_dimensions": "1000x1373",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006124",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006124",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f26v_1000w.jpg",
+      "rel_path": "scans/f26v_1000w.jpg",
+      "bytes": 303677,
+      "sha256": "e7ea881a8c65f0f8a6f2e57fdde06478bdd6aea82f4f9aeef90bba0b5be2e5d7",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f26v",
+        "yale_canvas_label": "26v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006125",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006125",
+        "native_canvas_width_px": 2849,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1000,
+        "staged_height_px": 1323,
+        "staged_dimensions": "1000x1323",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006125",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006125",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f27r_1600w.jpg",
+      "rel_path": "scans/f27r_1600w.jpg",
+      "bytes": 793042,
+      "sha256": "93cea737819dd2c6dc23930ef16d9e5b32f4dea54f51100ad55b20e1906081a4",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f27r",
+        "yale_canvas_label": "27r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006126",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006126",
+        "native_canvas_width_px": 2708,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1600,
+        "staged_height_px": 2212,
+        "staged_dimensions": "1600x2212",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Bifolium D-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006126",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006126",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f27v_1600w.jpg",
+      "rel_path": "scans/f27v_1600w.jpg",
+      "bytes": 844531,
+      "sha256": "605d13df7700ef9c592692f89b14662e1ce21cc3e1549ae4e71c240116fbe1b9",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f27v",
+        "yale_canvas_label": "27v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006127",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006127",
+        "native_canvas_width_px": 2849,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1600,
+        "staged_height_px": 2117,
+        "staged_dimensions": "1600x2117",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Bifolium D-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006127",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006127",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f28r_1000w.jpg",
+      "rel_path": "scans/f28r_1000w.jpg",
+      "bytes": 306558,
+      "sha256": "9c37c5fad708221976fc8814aaf4e4561620da0f48c29186be7d0ff3c54533fd",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f28r",
+        "yale_canvas_label": "28r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006128",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006128",
+        "native_canvas_width_px": 2727,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1000,
+        "staged_height_px": 1373,
+        "staged_dimensions": "1000x1373",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B4_inner_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006128",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006128",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f28v_1000w.jpg",
+      "rel_path": "scans/f28v_1000w.jpg",
+      "bytes": 269165,
+      "sha256": "207932ff03bb2d9042f7cb6b9e65206c7b57600b8e54f9af45d27afa8be7ab77",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f28v",
+        "yale_canvas_label": "28v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006129",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006129",
+        "native_canvas_width_px": 2885,
+        "native_canvas_height_px": 3780,
+        "staged_width_px": 1000,
+        "staged_height_px": 1311,
+        "staged_dimensions": "1000x1311",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B4_inner_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006129",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006129",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f29r_1000w.jpg",
+      "rel_path": "scans/f29r_1000w.jpg",
+      "bytes": 295796,
+      "sha256": "cc3d7883c355a37e561a1da09733a66bea64778b5f66df48c0529a307bf60007",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f29r",
+        "yale_canvas_label": "29r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006130",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006130",
+        "native_canvas_width_px": 2718,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1000,
+        "staged_height_px": 1377,
+        "staged_dimensions": "1000x1377",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B4_inner_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006130",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006130",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f29v_1000w.jpg",
+      "rel_path": "scans/f29v_1000w.jpg",
+      "bytes": 310469,
+      "sha256": "741d996fc905fcac4292ad94005a582398a43247b1e525fc894bb14e4af7c9a4",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f29v",
+        "yale_canvas_label": "29v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006131",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006131",
+        "native_canvas_width_px": 2876,
+        "native_canvas_height_px": 3777,
+        "staged_width_px": 1000,
+        "staged_height_px": 1313,
+        "staged_dimensions": "1000x1313",
+        "filename_nominal_width_px": 1000,
+        "region_and_purpose": "Bifolium D-B4_inner_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006131",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006131",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f30r_1600w.jpg",
+      "rel_path": "scans/f30r_1600w.jpg",
+      "bytes": 886125,
+      "sha256": "ac5c951bd5a5b523fcc323022e8de6f1e7eb644d19a41daa782eb7c812f66f52",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f30r",
+        "yale_canvas_label": "30r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006132",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006132",
+        "native_canvas_width_px": 2742,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1600,
+        "staged_height_px": 2184,
+        "staged_dimensions": "1600x2184",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Bifolium D-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h]); Plate 3 left panel (f30r outer right fore-edge box [0.78w..w-4, 0.05h..0.85h] at height=640px)"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006132",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006132",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f30v_1600w.jpg",
+      "rel_path": "scans/f30v_1600w.jpg",
+      "bytes": 805754,
+      "sha256": "fb7f2796319dbe761e959ad3185b6df9802151ba5750f57e946913b0d45ad9a1",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f30v",
+        "yale_canvas_label": "30v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006133",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006133",
+        "native_canvas_width_px": 2849,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1600,
+        "staged_height_px": 2117,
+        "staged_dimensions": "1600x2117",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Bifolium D-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006133",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006133",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f31r_800w.jpg",
+      "rel_path": "scans/f31r_800w.jpg",
+      "bytes": 212027,
+      "sha256": "e28f9eef65542fdada6949eb9bd19d863106c9df82d1457b04af73c7c7f3c6dc",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f31r",
+        "yale_canvas_label": "31r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006134",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006134",
+        "native_canvas_width_px": 2717,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 800,
+        "staged_height_px": 1102,
+        "staged_dimensions": "800x1102",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium D-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006134",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006134",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f31v_800w.jpg",
+      "rel_path": "scans/f31v_800w.jpg",
+      "bytes": 208035,
+      "sha256": "0495a7095b776f1c7dd7ced84cfec68e26d5787e705a16d9676f1a08efda2a1a",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f31v",
+        "yale_canvas_label": "31v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006135",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006135",
+        "native_canvas_width_px": 2849,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1058,
+        "staged_dimensions": "800x1058",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium D-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006135",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006135",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f32r_800w.jpg",
+      "rel_path": "scans/f32r_800w.jpg",
+      "bytes": 218486,
+      "sha256": "06e961d864f35f67b208ca5cfeacd409e4bb7a00bf4ff7e8e5a71e0fe49f59fa",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f32r",
+        "yale_canvas_label": "32r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006136",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006136",
+        "native_canvas_width_px": 2734,
+        "native_canvas_height_px": 3731,
+        "staged_width_px": 800,
+        "staged_height_px": 1091,
+        "staged_dimensions": "800x1091",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium D-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006136",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006136",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f32v_800w.jpg",
+      "rel_path": "scans/f32v_800w.jpg",
+      "bytes": 194738,
+      "sha256": "9e8663342835eae435d14af4a33d3acad945089d56e6192becf1790f4c6807b6",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f32v",
+        "yale_canvas_label": "32v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006137",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006137",
+        "native_canvas_width_px": 2849,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1058,
+        "staged_dimensions": "800x1058",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium D-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006137",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006137",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f33r_800w.jpg",
+      "rel_path": "scans/f33r_800w.jpg",
+      "bytes": 207218,
+      "sha256": "7fc74ff720714334a2386e6312a7e1c8efb9a5583e8b4172760b4ecbff975955",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f33r",
+        "yale_canvas_label": "33r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006138",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006138",
+        "native_canvas_width_px": 2766,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 800,
+        "staged_height_px": 1082,
+        "staged_dimensions": "800x1082",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium E-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006138",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006138",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f33v_800w.jpg",
+      "rel_path": "scans/f33v_800w.jpg",
+      "bytes": 218199,
+      "sha256": "0308f166b6086c455347c4b0217adfbf2218f691ab0b526933e27e81c45e9723",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f33v",
+        "yale_canvas_label": "33v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006139",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006139",
+        "native_canvas_width_px": 2871,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1050,
+        "staged_dimensions": "800x1050",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium E-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006139",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006139",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f35r_800w.jpg",
+      "rel_path": "scans/f35r_800w.jpg",
+      "bytes": 192179,
+      "sha256": "e9d25d9fb31e3bbf6efd13c87dcbac35b6bea0201a50d2f5d5c9bd13611d233f",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f35r",
+        "yale_canvas_label": "35r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006142",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006142",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 800,
+        "staged_height_px": 1072,
+        "staged_dimensions": "800x1072",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium E-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006142",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006142",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f35v_800w.jpg",
+      "rel_path": "scans/f35v_800w.jpg",
+      "bytes": 200159,
+      "sha256": "99c9d70ce68f8d2601c1e979f86409b665c0a8a89c940354644d25a8eec61e81",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f35v",
+        "yale_canvas_label": "35v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006143",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006143",
+        "native_canvas_width_px": 2853,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1057,
+        "staged_dimensions": "800x1057",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium E-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006143",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006143",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f38r_800w.jpg",
+      "rel_path": "scans/f38r_800w.jpg",
+      "bytes": 198754,
+      "sha256": "24226b398c122b6af2b9bf1bbf1acc1b1e2b4148761f7c59f42cdc3bc097579d",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f38r",
+        "yale_canvas_label": "38r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006148",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006148",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 800,
+        "staged_height_px": 1072,
+        "staged_dimensions": "800x1072",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium E-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h]); Plate 3 center panel (f38r outer right fore-edge box [0.74w..w-4, 0.05h..0.85h] at height=640px)"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006148",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006148",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f38v_800w.jpg",
+      "rel_path": "scans/f38v_800w.jpg",
+      "bytes": 185437,
+      "sha256": "ab38890f036b7a8632283a4b3210075657f9abd461b4a1683521d31bac68e80b",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f38v",
+        "yale_canvas_label": "38v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006149",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006149",
+        "native_canvas_width_px": 2882,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1046,
+        "staged_dimensions": "800x1046",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium E-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006149",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006149",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f40r_800w.jpg",
+      "rel_path": "scans/f40r_800w.jpg",
+      "bytes": 206698,
+      "sha256": "af4f662f66756e243e6b2ae057944c1163b02dac3de3634a3bebac76959911f5",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f40r",
+        "yale_canvas_label": "40r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006152",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006152",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3734,
+        "staged_width_px": 800,
+        "staged_height_px": 1070,
+        "staged_dimensions": "800x1070",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium E-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006152",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006152",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f40v_1600w.jpg",
+      "rel_path": "scans/f40v_1600w.jpg",
+      "bytes": 822099,
+      "sha256": "3ad6b0d036ee877952204d4868c837d0edef1da477d9a41970d1b2220e0ac62f",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f40v",
+        "yale_canvas_label": "40v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006153",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006153",
+        "native_canvas_width_px": 2882,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1600,
+        "staged_height_px": 2092,
+        "staged_dimensions": "1600x2092",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Bifolium E-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006153",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006153",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f42r_1600w.jpg",
+      "rel_path": "scans/f42r_1600w.jpg",
+      "bytes": 749006,
+      "sha256": "69c09578ece24e48ef012d598b4d2ba39da8f3c9a50a0288a0abf13b97cea8be",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f42r",
+        "yale_canvas_label": "42r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006156",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006156",
+        "native_canvas_width_px": 2843,
+        "native_canvas_height_px": 3743,
+        "staged_width_px": 1600,
+        "staged_height_px": 2107,
+        "staged_dimensions": "1600x2107",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Unused staged full-folio companion context scan for detail crop crop_f42r_line14_daiin_stem_dam.jpg (consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006156",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006156",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f49r_800w.jpg",
+      "rel_path": "scans/f49r_800w.jpg",
+      "bytes": 192666,
+      "sha256": "87ddc723131ddbf4ba65390de4eed020982fa11eddfd3bf155b134610529a067",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f49r",
+        "yale_canvas_label": "49r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006170",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006170",
+        "native_canvas_width_px": 2837,
+        "native_canvas_height_px": 3762,
+        "staged_width_px": 800,
+        "staged_height_px": 1061,
+        "staged_dimensions": "800x1061",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006170",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006170",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f49v_1600w.jpg",
+      "rel_path": "scans/f49v_1600w.jpg",
+      "bytes": 843773,
+      "sha256": "be3c5cc4280b00e79848ec98d23da891df714c1c1069fbeb19c4dfb8bf8dd15b",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f49v",
+        "yale_canvas_label": "49v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006171",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006171",
+        "native_canvas_width_px": 2935,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1600,
+        "staged_height_px": 2055,
+        "staged_dimensions": "1600x2055",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Bifolium G-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006171",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006171",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f50r_800w.jpg",
+      "rel_path": "scans/f50r_800w.jpg",
+      "bytes": 213294,
+      "sha256": "84f43f8e3a278176bc6345d80dc0dcdc933331755bfec04ed854ac246bc23d34",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f50r",
+        "yale_canvas_label": "50r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006172",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006172",
+        "native_canvas_width_px": 2840,
+        "native_canvas_height_px": 3751,
+        "staged_width_px": 800,
+        "staged_height_px": 1056,
+        "staged_dimensions": "800x1056",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006172",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006172",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f50v_800w.jpg",
+      "rel_path": "scans/f50v_800w.jpg",
+      "bytes": 193202,
+      "sha256": "d4bd702d37b35eb49a302d4f9f7f48ecb1ac02625ff200db430438e796703ca0",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f50v",
+        "yale_canvas_label": "50v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006173",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006173",
+        "native_canvas_width_px": 2942,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1025,
+        "staged_dimensions": "800x1025",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006173",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006173",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f51r_800w.jpg",
+      "rel_path": "scans/f51r_800w.jpg",
+      "bytes": 202494,
+      "sha256": "248f946495b7dbf6f863f069660feacf468c7e70ceb0488b2c4b399bae72d528",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f51r",
+        "yale_canvas_label": "51r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006174",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006174",
+        "native_canvas_width_px": 2835,
+        "native_canvas_height_px": 3764,
+        "staged_width_px": 800,
+        "staged_height_px": 1063,
+        "staged_dimensions": "800x1063",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006174",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006174",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f51v_800w.jpg",
+      "rel_path": "scans/f51v_800w.jpg",
+      "bytes": 187418,
+      "sha256": "605ada8fa2aa46c0e4e8cd3232f121c711c19b9bd9b2e3548296d7bec844e80b",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f51v",
+        "yale_canvas_label": "51v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006175",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006175",
+        "native_canvas_width_px": 2927,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1030,
+        "staged_dimensions": "800x1030",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006175",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006175",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f52r_800w.jpg",
+      "rel_path": "scans/f52r_800w.jpg",
+      "bytes": 192343,
+      "sha256": "7160068398c5fec9a0420869d856585215e85660b7e7013dc4ac6dd88616c402",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f52r",
+        "yale_canvas_label": "52r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006176",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006176",
+        "native_canvas_width_px": 2826,
+        "native_canvas_height_px": 3757,
+        "staged_width_px": 800,
+        "staged_height_px": 1063,
+        "staged_dimensions": "800x1063",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B4_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006176",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006176",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f52v_800w.jpg",
+      "rel_path": "scans/f52v_800w.jpg",
+      "bytes": 197128,
+      "sha256": "dd314a3039545bdd32ccce444e1d667680b0bf183f04fed20bace41ed98f00ae",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f52v",
+        "yale_canvas_label": "52v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006177",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006177",
+        "native_canvas_width_px": 2935,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1027,
+        "staged_dimensions": "800x1027",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B4_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006177",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006177",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f53r_800w.jpg",
+      "rel_path": "scans/f53r_800w.jpg",
+      "bytes": 214788,
+      "sha256": "1dc375dadbffe35e02e4990802b2df8d4c06ac7d6b8d027e3270ebe9ae7df3d2",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f53r",
+        "yale_canvas_label": "53r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006178",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006178",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3707,
+        "staged_width_px": 800,
+        "staged_height_px": 1062,
+        "staged_dimensions": "800x1062",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B4_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h]); Plate 3 right panel (f53r outer right fore-edge box [0.77w..w-4, 0.05h..0.85h] at height=640px)"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006178",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006178",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f53v_800w.jpg",
+      "rel_path": "scans/f53v_800w.jpg",
+      "bytes": 188663,
+      "sha256": "3ccaa4a0276679564966688c9c17d6e3f7a673470f7eb29ca36c32e1f67ae725",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f53v",
+        "yale_canvas_label": "53v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006179",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006179",
+        "native_canvas_width_px": 2940,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1025,
+        "staged_dimensions": "800x1025",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B4_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006179",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006179",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f54r_800w.jpg",
+      "rel_path": "scans/f54r_800w.jpg",
+      "bytes": 168147,
+      "sha256": "beedd6ff3f159cb3866c2edc287807b9f3b0d23016ffa1272445735ae470edb4",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f54r",
+        "yale_canvas_label": "54r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006180",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006180",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3718,
+        "staged_width_px": 800,
+        "staged_height_px": 1065,
+        "staged_dimensions": "800x1065",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006180",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006180",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f54v_800w.jpg",
+      "rel_path": "scans/f54v_800w.jpg",
+      "bytes": 196455,
+      "sha256": "f3162b12dc3e9c938b8a60b497469c396fb84c8dec6e7f0a7059c46ef980242a",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f54v",
+        "yale_canvas_label": "54v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006181",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006181",
+        "native_canvas_width_px": 2999,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1005,
+        "staged_dimensions": "800x1005",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B3_candidate un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006181",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006181",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f55r_800w.jpg",
+      "rel_path": "scans/f55r_800w.jpg",
+      "bytes": 213634,
+      "sha256": "179db6bcd71d88834577b6cb73efae2a08b809db0a41980178d511ea2b7358b1",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f55r",
+        "yale_canvas_label": "55r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006182",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006182",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3738,
+        "staged_width_px": 800,
+        "staged_height_px": 1071,
+        "staged_dimensions": "800x1071",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006182",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006182",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f55v_800w.jpg",
+      "rel_path": "scans/f55v_800w.jpg",
+      "bytes": 188275,
+      "sha256": "fae8a89fa7ec4c9a9063796e5cfa20084b560541e00fa084c6d3092e64be5592",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f55v",
+        "yale_canvas_label": "55v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006183",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006183",
+        "native_canvas_width_px": 2979,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1012,
+        "staged_dimensions": "800x1012",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B2_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006183",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006183",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f56r_800w.jpg",
+      "rel_path": "scans/f56r_800w.jpg",
+      "bytes": 196464,
+      "sha256": "c680a726880cb7c9b2f903bbeb18e283e8975f1e3e99cdab13bb841b31d8a642",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f56r",
+        "yale_canvas_label": "56r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006184",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006184",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3707,
+        "staged_width_px": 800,
+        "staged_height_px": 1062,
+        "staged_dimensions": "800x1062",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (recto boxes [0.06w..0.14w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006184",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006184",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f56v_800w.jpg",
+      "rel_path": "scans/f56v_800w.jpg",
+      "bytes": 175975,
+      "sha256": "af171b303b5d081c320330a37d6bd929f172d066d7bdc0b1f0b7a2b017fac4b1",
+      "consumed_by_phases": [
+        6,
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f56v",
+        "yale_canvas_label": "56v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006185",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006185",
+        "native_canvas_width_px": 2979,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 800,
+        "staged_height_px": 1012,
+        "staged_dimensions": "800x1012",
+        "filename_nominal_width_px": 800,
+        "region_and_purpose": "Bifolium G-B1_outer_control un-inked parchment sRGB->pseudo-CIELAB margin sampling (verso boxes [0.84w..0.92w, 0.08h..0.90h] & [0.18w..0.45w, 0.88h..0.94h])"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006185",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006185",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f57r_1600w.jpg",
+      "rel_path": "scans/f57r_1600w.jpg",
+      "bytes": 858228,
+      "sha256": "28ec5aeb9b1a8d760888165e68fbb9fbf5c051bee160ab21058d84c44fcd12dd",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f57r",
+        "yale_canvas_label": "57r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006186",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006186",
+        "native_canvas_width_px": 2823,
+        "native_canvas_height_px": 3733,
+        "staged_width_px": 1600,
+        "staged_height_px": 2116,
+        "staged_dimensions": "1600x2116",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Unused staged full-folio outer-recto companion context scan of Quire H Bifolium 1 f57+f66 (consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006186",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006186",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f57v_1600w.jpg",
+      "rel_path": "scans/f57v_1600w.jpg",
+      "bytes": 710957,
+      "sha256": "8b6319a84d432deb3d8015f1fe50efb5b21376029be7da43f93bbefd758d6e9d",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f57v",
+        "yale_canvas_label": "57v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006187",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006187",
+        "native_canvas_width_px": 3028,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1600,
+        "staged_height_px": 1992,
+        "staged_dimensions": "1600x1992",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Plate 2 Panel A left half (reconstructed conjugate inner spread [f57v | f66r], resized to height=760px)"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006187",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006187",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f66r_1600w.jpg",
+      "rel_path": "scans/f66r_1600w.jpg",
+      "bytes": 850764,
+      "sha256": "0da58c29df61da5605a9da01252fd11a46be814e046d81bec91421716c16fa54",
+      "consumed_by_phases": [
+        7
+      ],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f66r",
+        "yale_canvas_label": "66r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006192",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006192",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3707,
+        "staged_width_px": 1600,
+        "staged_height_px": 2124,
+        "staged_dimensions": "1600x2124",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Plate 2 Panel A right half (reconstructed conjugate inner spread [f57v | f66r], resized to height=760px)"
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006192",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006192",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f66v_1600w.jpg",
+      "rel_path": "scans/f66v_1600w.jpg",
+      "bytes": 859970,
+      "sha256": "293d1fde4729522a594488430fcdfc057b346547ed7e668187518b212cf9231c",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f66v",
+        "yale_canvas_label": "66v",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006193",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006193",
+        "native_canvas_width_px": 2997,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1600,
+        "staged_height_px": 2012,
+        "staged_dimensions": "1600x2012",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Unused staged full-folio outer-verso companion context scan of Quire H Bifolium 1 f57+f66 (consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006193",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006193",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    },
+    {
+      "input_id": "f76r_1600w.jpg",
+      "rel_path": "scans/f76r_1600w.jpg",
+      "bytes": 886365,
+      "sha256": "ce45b48ec00b32ec5cf3dd80aa076c66f90f456d7a334545a8d36374b39c6590",
+      "consumed_by_phases": [],
+      "verified_in_provenance_manifest": false,
+      "artifact_role": "iiif_full_folio_scan",
+      "folio_or_canvas_mapping": {
+        "folio_id": "f76r",
+        "yale_canvas_label": "76r",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006210",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006210",
+        "native_canvas_width_px": 2793,
+        "native_canvas_height_px": 3769,
+        "staged_width_px": 1600,
+        "staged_height_px": 2159,
+        "staged_dimensions": "1600x2159",
+        "filename_nominal_width_px": 1600,
+        "region_and_purpose": "Unused staged full-folio companion context scan for f76r margin-letter locus survey (consumed_by_phases=[])."
+      },
+      "documented_provenance": {
+        "yale_manifest_rel_path": "data/yale_ms408_iiif_manifest_2002046.json",
+        "yale_manifest_id": "https://collections.library.yale.edu/manifests/2002046",
+        "yale_canvas_uri": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006210",
+        "yale_iiif_image_service_uri": "https://collections.library.yale.edu/iiif/2/1006210",
+        "embedded_icc_profile": "IEC 61966-2.1 sRGB (3136 bytes)",
+        "exif_tags_count": 0
+      },
+      "derived_lineage": null,
+      "missing_provenance_fields": [
+        "per_image_fetch_utc_not_recorded_in_frozen_bundle",
+        "exact_iiif_image_request_url_not_recorded_in_frozen_bundle",
+        "no_physical_colorimetric_target_calibration"
+      ]
+    }
+  ]
+}

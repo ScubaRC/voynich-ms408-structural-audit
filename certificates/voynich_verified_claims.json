@@ -1,0 +1,179 @@
+{
+  "claims": [
+    {
+      "label": "Total transcribed folio headers in ZL3b-n",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "corpus_overview.total_folio_headers",
+      "claimed_value": 227,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Total clean tokens across all loci",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "corpus_overview.total_tokens_all_loci",
+      "claimed_value": 38112,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Complete 4-page standard bifolia audited",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "corpus_overview.standard_complete_4page_bifolia",
+      "claimed_value": 40,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Mixed-quire bound hand switch rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.bound_order_hand_switch_rate",
+      "claimed_value": 0.276316,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Mixed-quire within-singulion hand switch rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.singulion_within_sheet_hand_switch_rate",
+      "claimed_value": 0.032258,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Mixed-quire bound Currier A/B switch rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.bound_order_currier_switch_rate",
+      "claimed_value": 0.253521,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Mixed-quire within-singulion Currier A/B switch rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.singulion_within_sheet_currier_switch_rate",
+      "claimed_value": 0.0,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Pure single-scribe singulion inner-spread (fv<->br) mean 3-gram JSD",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.seams_pure_single_scribe_quires_ABCMT.mean_jsd_singulion_inner_spread_fv_br",
+      "claimed_value": 0.292337,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Pure single-scribe outer-face (bv<->fr) mean 3-gram JSD",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.seams_pure_single_scribe_quires_ABCMT.mean_jsd_insideout_outer_skin_bv_fr",
+      "claimed_value": 0.317888,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Pure single-scribe bound cross-sheet neighbor mean 3-gram JSD",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.seams_pure_single_scribe_quires_ABCMT.mean_jsd_bound_cross_sheet_neighbor",
+      "claimed_value": 0.330158,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Pure single-scribe bound vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.seams_pure_single_scribe_quires_ABCMT.paired_bound_vs_singulion_perm_p",
+      "claimed_value": 9.999e-05,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Pure single-scribe outer-face vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.seams_pure_single_scribe_quires_ABCMT.paired_insideout_vs_singulion_perm_p",
+      "claimed_value": 0.0209979,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Order-free pages matching nearest 3-gram neighbor in different quire",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "codicology_inside_out_and_order_free.order_free_nearest_neighbor_census.nn_different_quire",
+      "claimed_value": 121,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Paragraph-bearing pages ending with IVTFF =Pt/<$> tag at page bottom",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "page_and_directionality_boundaries.page_paragraph_closure_rate",
+      "claimed_value": 0.990338,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Paragraph-top pedestal gallows enrichment ratio x",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "page_and_directionality_boundaries.para_top_pedestal_gallows_enrichment_x",
+      "claimed_value": 16.6031,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Narrow comma vs full dot space edge MI ratio x",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "page_and_directionality_boundaries.narrow_vs_full_space_mi_ratio_x",
+      "claimed_value": 2.9056,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "6-slot monotone positional template fit rate across all 5 hands",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "narrow_waist_word_automaton.overall_6slot_monotone_fit_rate",
+      "claimed_value": 0.883344,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Voynich paragraph grapheme-normalized h2 bits",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "directional_reversal_involutions_and_controls.voynich_paragraph_forward.h2_stream_grapheme_norm_bits",
+      "claimed_value": 2.158772,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Voynich paragraph hapax type ratio",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "directional_reversal_involutions_and_controls.voynich_paragraph_forward.hapax_type_ratio",
+      "claimed_value": 0.705332,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Voynich intra-line LTR edge MI bits",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "directional_reversal_involutions_and_controls.voynich_paragraph_forward.mi_edge_ltr_bits",
+      "claimed_value": 0.205506,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Voynich intra-line backwards RTL edge MI bits",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "directional_reversal_involutions_and_controls.voynich_paragraph_forward.mi_edge_rtl_bits",
+      "claimed_value": 0.009082,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Voynich line-final -m enrichment ratio x",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "directional_reversal_involutions_and_controls.voynich_paragraph_forward.m_line_end_enrichment_x",
+      "claimed_value": 18.29544,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Bijective glyph-relabeling control act_g max invariant drift",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "directional_reversal_involutions_and_controls.renaming_invariant_max_drift",
+      "claimed_value": 0.0,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Calibrated Naibbe cipher grapheme-normalized h2 bits",
+      "dataset_id": "caesar_latin_pg218.txt",
+      "metric_dot_path": "comparative_baselines.naibbe_verbose_homophonic_cipher.h2_stream_grapheme_norm_bits",
+      "claimed_value": 2.263907,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Calibrated Naibbe cipher LTR edge MI bits",
+      "dataset_id": "caesar_latin_pg218.txt",
+      "metric_dot_path": "comparative_baselines.naibbe_verbose_homophonic_cipher.mi_edge_ltr_bits",
+      "claimed_value": 0.001856,
+      "rel_tol": 1e-05
+    }
+  ]
+}

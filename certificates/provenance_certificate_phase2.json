@@ -1,0 +1,116 @@
+{
+  "schema": "scubarc.provenance_certificate.v1",
+  "scope_boundary": "Verifies deterministic numerical reproduction from SHA-256-locked input files only; does NOT certify physical, codicological, historical, or linguistic interpretations.",
+  "passed": true,
+  "n_errors": 0,
+  "errors": [],
+  "parser_script": "src/voynich_paleo_mirror_vernacular_engine.py",
+  "parser_sha256": "952cd814548718142098c603330460b3b996218a042585e1e307705e59274fab",
+  "metrics_json": "data/phase2_paleo_mirror_vernacular_metrics.json",
+  "metrics_sha256": "1a6e94b58502bd82fc3668268f930f456d04c40f07564c2543325fe648c39176",
+  "n_claims_verified": 17,
+  "verified_claims": [
+    {
+      "label": "Odd paragraph lines LTR edge MI bits",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "boustrophedon_and_vellum_flip_checks.odd_paragraph_lines.mi_edge_ltr_bits",
+      "verified_value": 0.20969
+    },
+    {
+      "label": "Even paragraph lines LTR edge MI bits",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "boustrophedon_and_vellum_flip_checks.even_paragraph_lines.mi_edge_ltr_bits",
+      "verified_value": 0.201909
+    },
+    {
+      "label": "Verso pages LTR edge MI bits",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "boustrophedon_and_vellum_flip_checks.verso_pages.mi_edge_ltr_bits",
+      "verified_value": 0.213377
+    },
+    {
+      "label": "Forward 6-slot positional template fit pct on paragraphs",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "front_backwards_and_visual_mirror_reflection.forward_6slot_waist_fit_pct",
+      "verified_value": 88.792
+    },
+    {
+      "label": "Naive backwards string reversal 6-slot template fit pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "front_backwards_and_visual_mirror_reflection.naive_backwards_string_rev_6slot_fit_pct",
+      "verified_value": 48.879
+    },
+    {
+      "label": "Visual mirror glyph reflection 6-slot template fit pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "front_backwards_and_visual_mirror_reflection.visual_mirror_reflection_6slot_fit_pct",
+      "verified_value": 54.425
+    },
+    {
+      "label": "Author-defined graphic-similarity Pool A+B combined grapheme share pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "author_coded_graphic_similarity_pools.pool_A_plus_B_combined_grapheme_share_pct",
+      "verified_value": 77.009
+    },
+    {
+      "label": "Grapheme q immediately followed by o rate pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "author_coded_graphic_similarity_pools.q_followed_by_o_rate_pct",
+      "verified_value": 97.701
+    },
+    {
+      "label": "Voynich word-length Fano dispersion factor",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "speech_cadence_and_1400s_vernacular_comparison.voynich_ms408.word_len_fano_factor",
+      "verified_value": 0.6127
+    },
+    {
+      "label": "Dante pg1012 Italian word-length Fano dispersion factor",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "speech_cadence_and_1400s_vernacular_comparison.italian_dante_1320_pg1012.word_len_fano_factor",
+      "verified_value": 1.2729
+    },
+    {
+      "label": "Voynich recurring non-reduplicated 3-word sequences >=4",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "speech_cadence_and_1400s_vernacular_comparison.voynich_ms408.recurring_3word_phrases_ge4",
+      "verified_value": 5
+    },
+    {
+      "label": "Dante pg1012 recurring non-reduplicated 3-word sequences >=4",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "speech_cadence_and_1400s_vernacular_comparison.italian_dante_1320_pg1012.recurring_3word_phrases_ge4",
+      "verified_value": 81
+    },
+    {
+      "label": "Voynich adjacent 2-char prefix repetition pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "speech_cadence_and_1400s_vernacular_comparison.voynich_ms408.adj_alliteration_2char_pct",
+      "verified_value": 6.947
+    },
+    {
+      "label": "Voynich adjacent 2-char suffix repetition pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "speech_cadence_and_1400s_vernacular_comparison.voynich_ms408.adj_rhyme_2char_pct",
+      "verified_value": 12.3994
+    },
+    {
+      "label": "Within-same-folio Currier B prose qo- prefix pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pullable_threads_labels_vs_prose_and_marginalia.within_same_folio_red_team_pinch.within_currier_B_same_folios_prose.qo_pct",
+      "verified_value": 24.597
+    },
+    {
+      "label": "Within-same-folio Currier B label qo- prefix pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pullable_threads_labels_vs_prose_and_marginalia.within_same_folio_red_team_pinch.within_currier_B_same_folios_labels.qo_pct",
+      "verified_value": 2.346
+    },
+    {
+      "label": "Within-same-folio Currier B label bare o-initial pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pullable_threads_labels_vs_prose_and_marginalia.within_same_folio_red_team_pinch.within_currier_B_same_folios_labels.o_bare_pct",
+      "verified_value": 51.906
+    }
+  ]
+}

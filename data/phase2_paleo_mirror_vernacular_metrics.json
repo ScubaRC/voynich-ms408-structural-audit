@@ -1,0 +1,1473 @@
+{
+  "boustrophedon_and_vellum_flip_checks": {
+    "odd_paragraph_lines": {
+      "n_lines": 2125,
+      "mi_edge_ltr_bits": 0.20969,
+      "mi_edge_rtl_bits": 0.009987,
+      "m_line_end_enrichment_x": 18.5896
+    },
+    "even_paragraph_lines": {
+      "n_lines": 2005,
+      "mi_edge_ltr_bits": 0.201909,
+      "mi_edge_rtl_bits": 0.01211,
+      "m_line_end_enrichment_x": 17.9489
+    },
+    "recto_pages": {
+      "n_lines": 2138,
+      "mi_edge_ltr_bits": 0.198796,
+      "mi_edge_rtl_bits": 0.011337,
+      "m_line_end_enrichment_x": 15.9057
+    },
+    "verso_pages": {
+      "n_lines": 1992,
+      "mi_edge_ltr_bits": 0.213377,
+      "mi_edge_rtl_bits": 0.008289,
+      "m_line_end_enrichment_x": 21.5304
+    }
+  },
+  "front_backwards_and_visual_mirror_reflection": {
+    "visual_mirror_involution_exact_sigma2_id": true,
+    "forward_6slot_waist_fit_pct": 88.792,
+    "naive_backwards_string_rev_6slot_fit_pct": 48.879,
+    "visual_mirror_reflection_6slot_fit_pct": 54.425,
+    "naive_backwards_in_attested_vocab_token_pct": 3.02,
+    "visual_mirror_in_attested_vocab_token_pct": 2.692,
+    "visual_mirror_gain_over_naive_reversal_x": 0.891,
+    "attested_visual_mirror_word_pairs": [
+      {
+        "word": "qoty",
+        "count": 81,
+        "visual_mirror": "qkoy",
+        "mirror_count": 1
+      }
+    ]
+  },
+  "author_coded_graphic_similarity_pools": {
+    "classification_scope": "exploratory_author_defined_graphic_similarity_grouping_no_blind_multi_coder_assignment_or_inter_rater_kappa",
+    "pool_A_cursive_vowel_minim_liquid_analogs_pct": 53.751,
+    "pool_B_numeral_abbreviation_analogs_9_4_8_pct": 23.258,
+    "pool_A_plus_B_combined_grapheme_share_pct": 77.009,
+    "pool_C_bench_and_gallows_graphemes_pct": 22.606,
+    "q_followed_by_o_rate_pct": 97.701,
+    "top_grapheme_positional_profiles": {
+      "o": {
+        "total": 22393,
+        "share_pct": 15.603,
+        "initial_pct": 30.6,
+        "medial_pct": 64.31,
+        "final_pct": 4.48
+      },
+      "y": {
+        "total": 16148,
+        "share_pct": 11.252,
+        "initial_pct": 8.56,
+        "medial_pct": 5.31,
+        "final_pct": 84.6
+      },
+      "a": {
+        "total": 12902,
+        "share_pct": 8.99,
+        "initial_pct": 13.84,
+        "medial_pct": 85.72,
+        "final_pct": 0.4
+      },
+      "d": {
+        "total": 11881,
+        "share_pct": 8.279,
+        "initial_pct": 26.24,
+        "medial_pct": 69.31,
+        "final_pct": 4.11
+      },
+      "C": {
+        "total": 10165,
+        "share_pct": 7.083,
+        "initial_pct": 54.12,
+        "medial_pct": 45.67,
+        "final_pct": 0.16
+      },
+      "e": {
+        "total": 9501,
+        "share_pct": 6.62,
+        "initial_pct": 0.46,
+        "medial_pct": 98.92,
+        "final_pct": 0.6
+      },
+      "l": {
+        "total": 9499,
+        "share_pct": 6.619,
+        "initial_pct": 13.05,
+        "medial_pct": 30.78,
+        "final_pct": 54.44
+      },
+      "k": {
+        "total": 9209,
+        "share_pct": 6.417,
+        "initial_pct": 13.02,
+        "medial_pct": 86.18,
+        "final_pct": 0.75
+      },
+      "r": {
+        "total": 6561,
+        "share_pct": 4.572,
+        "initial_pct": 5.27,
+        "medial_pct": 16.45,
+        "final_pct": 76.19
+      },
+      "q": {
+        "total": 5349,
+        "share_pct": 3.727,
+        "initial_pct": 98.93,
+        "medial_pct": 1.07,
+        "final_pct": 0.0
+      },
+      "t": {
+        "total": 5147,
+        "share_pct": 3.586,
+        "initial_pct": 18.55,
+        "medial_pct": 80.26,
+        "final_pct": 1.05
+      },
+      "E": {
+        "total": 4313,
+        "share_pct": 3.005,
+        "initial_pct": 1.21,
+        "medial_pct": 98.28,
+        "final_pct": 0.51
+      },
+      "S": {
+        "total": 4256,
+        "share_pct": 2.966,
+        "initial_pct": 69.92,
+        "medial_pct": 29.35,
+        "final_pct": 0.31
+      },
+      "N": {
+        "total": 4021,
+        "share_pct": 2.802,
+        "initial_pct": 0.0,
+        "medial_pct": 2.51,
+        "final_pct": 97.46
+      },
+      "i": {
+        "total": 2585,
+        "share_pct": 1.801,
+        "initial_pct": 0.46,
+        "medial_pct": 99.26,
+        "final_pct": 0.27
+      },
+      "s": {
+        "total": 2264,
+        "share_pct": 1.578,
+        "initial_pct": 37.63,
+        "medial_pct": 15.06,
+        "final_pct": 35.47
+      },
+      "n": {
+        "total": 1793,
+        "share_pct": 1.249,
+        "initial_pct": 0.0,
+        "medial_pct": 3.18,
+        "final_pct": 96.65
+      },
+      "p": {
+        "total": 1300,
+        "share_pct": 0.906,
+        "initial_pct": 40.62,
+        "medial_pct": 57.15,
+        "final_pct": 2.08
+      },
+      "m": {
+        "total": 937,
+        "share_pct": 0.653,
+        "initial_pct": 0.11,
+        "medial_pct": 5.02,
+        "final_pct": 94.24
+      },
+      "K": {
+        "total": 885,
+        "share_pct": 0.617,
+        "initial_pct": 51.75,
+        "medial_pct": 47.8,
+        "final_pct": 0.34
+      },
+      "Q": {
+        "total": 863,
+        "share_pct": 0.601,
+        "initial_pct": 20.63,
+        "medial_pct": 79.26,
+        "final_pct": 0.12
+      },
+      "f": {
+        "total": 354,
+        "share_pct": 0.247,
+        "initial_pct": 30.23,
+        "medial_pct": 64.69,
+        "final_pct": 4.8
+      }
+    }
+  },
+  "negative_space_forbidden_holes": {
+    "total_intra_word_bigrams": 109289,
+    "top_zero_or_nearzero_transitions": [
+      {
+        "pair": "e -> e",
+        "expected_if_independent": 816.9,
+        "observed": 0,
+        "suppression_ratio": "INFINITY (0 obs)"
+      },
+      {
+        "pair": "e -> l",
+        "expected_if_independent": 699.4,
+        "observed": 2,
+        "suppression_ratio": 349.7
+      },
+      {
+        "pair": "k -> k",
+        "expected_if_independent": 669.1,
+        "observed": 0,
+        "suppression_ratio": "INFINITY (0 obs)"
+      },
+      {
+        "pair": "k -> r",
+        "expected_if_independent": 508.0,
+        "observed": 1,
+        "suppression_ratio": 508.0
+      },
+      {
+        "pair": "a -> E",
+        "expected_if_independent": 500.8,
+        "observed": 1,
+        "suppression_ratio": 500.8
+      },
+      {
+        "pair": "q -> d",
+        "expected_if_independent": 426.9,
+        "observed": 1,
+        "suppression_ratio": 426.9
+      },
+      {
+        "pair": "d -> N",
+        "expected_if_independent": 417.6,
+        "observed": 2,
+        "suppression_ratio": 208.8
+      },
+      {
+        "pair": "q -> l",
+        "expected_if_independent": 396.2,
+        "observed": 0,
+        "suppression_ratio": "INFINITY (0 obs)"
+      },
+      {
+        "pair": "C -> N",
+        "expected_if_independent": 373.1,
+        "observed": 1,
+        "suppression_ratio": 373.1
+      },
+      {
+        "pair": "t -> k",
+        "expected_if_independent": 372.5,
+        "observed": 1,
+        "suppression_ratio": 372.5
+      },
+      {
+        "pair": "e -> E",
+        "expected_if_independent": 368.1,
+        "observed": 0,
+        "suppression_ratio": "INFINITY (0 obs)"
+      },
+      {
+        "pair": "k -> t",
+        "expected_if_independent": 349.8,
+        "observed": 0,
+        "suppression_ratio": "INFINITY (0 obs)"
+      },
+      {
+        "pair": "e -> N",
+        "expected_if_independent": 347.3,
+        "observed": 1,
+        "suppression_ratio": 347.3
+      },
+      {
+        "pair": "q -> r",
+        "expected_if_independent": 297.5,
+        "observed": 0,
+        "suppression_ratio": "INFINITY (0 obs)"
+      },
+      {
+        "pair": "t -> r",
+        "expected_if_independent": 282.9,
+        "observed": 0,
+        "suppression_ratio": "INFINITY (0 obs)"
+      },
+      {
+        "pair": "d -> i",
+        "expected_if_independent": 267.3,
+        "observed": 2,
+        "suppression_ratio": 133.6
+      }
+    ]
+  },
+  "speech_cadence_and_1400s_vernacular_comparison": {
+    "voynich_ms408": {
+      "corpus": "Voynich_MS408_GraphemeNorm",
+      "n_tokens": 34225,
+      "mean_word_len": 4.1933,
+      "var_word_len": 2.5693,
+      "word_len_fano_factor": 0.6127,
+      "pct_1char_words": 3.141,
+      "pct_gt10char_words": 0.3594,
+      "vocab_ge3_types": 7333,
+      "palindrome_type_pct": 0.5046,
+      "reversed_in_vocab_nonpal_type_pct": 1.1455,
+      "reversed_in_vocab_token_pct": 3.02,
+      "recurring_2word_phrases_ge5": 294,
+      "recurring_2word_phrases_null_ge5": 118,
+      "recurring_2word_surplus_over_null": 176,
+      "recurring_3word_phrases_ge4": 5,
+      "recurring_3word_phrases_null_ge4": 0,
+      "top_2word_phrases": [
+        [
+          [
+            "s",
+            "aN"
+          ],
+          54
+        ],
+        [
+          [
+            "or",
+            "aN"
+          ],
+          53
+        ],
+        [
+          [
+            "Col",
+            "daN"
+          ],
+          31
+        ],
+        [
+          [
+            "ol",
+            "Sedy"
+          ],
+          24
+        ],
+        [
+          [
+            "ar",
+            "aN"
+          ],
+          23
+        ],
+        [
+          [
+            "r",
+            "aN"
+          ],
+          22
+        ],
+        [
+          [
+            "ol",
+            "Cedy"
+          ],
+          22
+        ],
+        [
+          [
+            "Sedy",
+            "qokedy"
+          ],
+          21
+        ]
+      ],
+      "top_3word_phrases": [
+        [
+          [
+            "ol",
+            "s",
+            "aN"
+          ],
+          5
+        ],
+        [
+          [
+            "ol",
+            "Sedy",
+            "qokedy"
+          ],
+          5
+        ],
+        [
+          [
+            "or",
+            "aN",
+            "ol"
+          ],
+          4
+        ],
+        [
+          [
+            "Cey",
+            "qol",
+            "Cedy"
+          ],
+          4
+        ],
+        [
+          [
+            "s",
+            "aN",
+            "Cey"
+          ],
+          4
+        ],
+        [
+          [
+            "ol",
+            "Cedy",
+            "qol"
+          ],
+          3
+        ]
+      ],
+      "line_syllable_peaks_mean": 15.168,
+      "line_syllable_peaks_cv": 0.3173,
+      "adj_alliteration_2char_pct": 6.947,
+      "adj_alliteration_surplus_x": 1.5639,
+      "adj_rhyme_2char_pct": 12.3994,
+      "adj_rhyme_surplus_x": 1.6849,
+      "adj_exact_reduplication_pct": 0.9005,
+      "adj_exact_reduplication_surplus_x": 2.8536,
+      "adj_minimal_pair_echo_pct": 1.8375,
+      "adj_minimal_pair_echo_surplus_x": 1.8388
+    },
+    "latin_pg218": {
+      "corpus": "Latin_Caesar_pg218",
+      "n_tokens": 20295,
+      "mean_word_len": 5.9976,
+      "var_word_len": 8.4279,
+      "word_len_fano_factor": 1.4052,
+      "pct_1char_words": 1.0594,
+      "pct_gt10char_words": 7.3269,
+      "vocab_ge3_types": 5634,
+      "palindrome_type_pct": 0.284,
+      "reversed_in_vocab_nonpal_type_pct": 0.142,
+      "reversed_in_vocab_token_pct": 2.4421,
+      "recurring_2word_phrases_ge5": 133,
+      "recurring_2word_phrases_null_ge5": 19,
+      "recurring_2word_surplus_over_null": 114,
+      "recurring_3word_phrases_ge4": 6,
+      "recurring_3word_phrases_null_ge4": 0,
+      "top_2word_phrases": [
+        [
+          [
+            "populi",
+            "romani"
+          ],
+          33
+        ],
+        [
+          [
+            "ad",
+            "eum"
+          ],
+          25
+        ],
+        [
+          [
+            "ad",
+            "caesarem"
+          ],
+          21
+        ],
+        [
+          [
+            "et",
+            "in"
+          ],
+          17
+        ],
+        [
+          [
+            "et",
+            "ad"
+          ],
+          17
+        ],
+        [
+          [
+            "ad",
+            "se"
+          ],
+          16
+        ],
+        [
+          [
+            "in",
+            "castra"
+          ],
+          16
+        ],
+        [
+          [
+            "propterea",
+            "quod"
+          ],
+          15
+        ]
+      ],
+      "top_3word_phrases": [
+        [
+          [
+            "postridie",
+            "eius",
+            "diei"
+          ],
+          6
+        ],
+        [
+          [
+            "se",
+            "suaque",
+            "omnia"
+          ],
+          5
+        ],
+        [
+          [
+            "ad",
+            "eum",
+            "legati"
+          ],
+          5
+        ],
+        [
+          [
+            "legatos",
+            "ad",
+            "caesarem"
+          ],
+          4
+        ],
+        [
+          [
+            "ex",
+            "eo",
+            "loco"
+          ],
+          4
+        ],
+        [
+          [
+            "in",
+            "unum",
+            "locum"
+          ],
+          4
+        ]
+      ],
+      "line_syllable_peaks_mean": 21.083,
+      "line_syllable_peaks_cv": 0.149,
+      "adj_alliteration_2char_pct": 0.9167,
+      "adj_alliteration_surplus_x": 0.6007,
+      "adj_rhyme_2char_pct": 4.4871,
+      "adj_rhyme_surplus_x": 1.5096,
+      "adj_exact_reduplication_pct": 0.0,
+      "adj_exact_reduplication_surplus_x": 0.0,
+      "adj_minimal_pair_echo_pct": 0.0166,
+      "adj_minimal_pair_echo_surplus_x": 0.2143
+    },
+    "italian_dante_1320_pg1012": {
+      "corpus": "Italian_Dante_1320_pg1012",
+      "n_tokens": 34225,
+      "mean_word_len": 3.9321,
+      "var_word_len": 5.0051,
+      "word_len_fano_factor": 1.2729,
+      "pct_1char_words": 12.4149,
+      "pct_gt10char_words": 0.5581,
+      "vocab_ge3_types": 6453,
+      "palindrome_type_pct": 0.3254,
+      "reversed_in_vocab_nonpal_type_pct": 0.155,
+      "reversed_in_vocab_token_pct": 2.6582,
+      "recurring_2word_phrases_ge5": 508,
+      "recurring_2word_phrases_null_ge5": 337,
+      "recurring_2word_surplus_over_null": 171,
+      "recurring_3word_phrases_ge4": 81,
+      "recurring_3word_phrases_null_ge4": 1,
+      "top_2word_phrases": [
+        [
+          [
+            "che",
+            "l"
+          ],
+          116
+        ],
+        [
+          [
+            "e",
+            "l"
+          ],
+          114
+        ],
+        [
+          [
+            "de",
+            "la"
+          ],
+          78
+        ],
+        [
+          [
+            "a",
+            "me"
+          ],
+          70
+        ],
+        [
+          [
+            "ch",
+            "io"
+          ],
+          64
+        ],
+        [
+          [
+            "ch",
+            "i"
+          ],
+          63
+        ],
+        [
+          [
+            "a",
+            "la"
+          ],
+          63
+        ],
+        [
+          [
+            "e",
+            "io"
+          ],
+          62
+        ]
+      ],
+      "top_3word_phrases": [
+        [
+          [
+            "elli",
+            "a",
+            "me"
+          ],
+          21
+        ],
+        [
+          [
+            "ed",
+            "elli",
+            "a"
+          ],
+          19
+        ],
+        [
+          [
+            "per",
+            "ch",
+            "io"
+          ],
+          16
+        ],
+        [
+          [
+            "ch",
+            "i",
+            "non"
+          ],
+          14
+        ],
+        [
+          [
+            "e",
+            "io",
+            "a"
+          ],
+          12
+        ],
+        [
+          [
+            "io",
+            "a",
+            "lui"
+          ],
+          10
+        ]
+      ],
+      "line_syllable_peaks_mean": 14.948,
+      "line_syllable_peaks_cv": 0.1419,
+      "adj_alliteration_2char_pct": 0.7663,
+      "adj_alliteration_surplus_x": 0.6324,
+      "adj_rhyme_2char_pct": 1.6063,
+      "adj_rhyme_surplus_x": 1.1943,
+      "adj_exact_reduplication_pct": 0.0394,
+      "adj_exact_reduplication_surplus_x": 0.0553,
+      "adj_minimal_pair_echo_pct": 0.0855,
+      "adj_minimal_pair_echo_surplus_x": 0.4194
+    },
+    "german_pg7205": {
+      "corpus": "German_pg7205",
+      "n_tokens": 34225,
+      "mean_word_len": 4.8016,
+      "var_word_len": 5.3919,
+      "word_len_fano_factor": 1.1229,
+      "pct_1char_words": 0.2951,
+      "pct_gt10char_words": 3.4069,
+      "vocab_ge3_types": 5099,
+      "palindrome_type_pct": 0.1373,
+      "reversed_in_vocab_nonpal_type_pct": 0.1569,
+      "reversed_in_vocab_token_pct": 2.9,
+      "recurring_2word_phrases_ge5": 622,
+      "recurring_2word_phrases_null_ge5": 300,
+      "recurring_2word_surplus_over_null": 322,
+      "recurring_3word_phrases_ge4": 69,
+      "recurring_3word_phrases_null_ge4": 0,
+      "top_2word_phrases": [
+        [
+          [
+            "das",
+            "ist"
+          ],
+          51
+        ],
+        [
+          [
+            "also",
+            "sprach"
+          ],
+          43
+        ],
+        [
+          [
+            "will",
+            "ich"
+          ],
+          40
+        ],
+        [
+          [
+            "und",
+            "die"
+          ],
+          39
+        ],
+        [
+          [
+            "sprach",
+            "zarathustra"
+          ],
+          39
+        ],
+        [
+          [
+            "ist",
+            "es"
+          ],
+          38
+        ],
+        [
+          [
+            "in",
+            "die"
+          ],
+          37
+        ],
+        [
+          [
+            "ist",
+            "der"
+          ],
+          35
+        ]
+      ],
+      "top_3word_phrases": [
+        [
+          [
+            "also",
+            "sprach",
+            "zarathustra"
+          ],
+          32
+        ],
+        [
+          [
+            "sprach",
+            "zarathustra",
+            "von"
+          ],
+          16
+        ],
+        [
+          [
+            "ich",
+            "liebe",
+            "den"
+          ],
+          13
+        ],
+        [
+          [
+            "zu",
+            "seinem",
+            "herzen"
+          ],
+          9
+        ],
+        [
+          [
+            "zarathustra",
+            "von",
+            "den"
+          ],
+          9
+        ],
+        [
+          [
+            "gut",
+            "und",
+            "b\u00f6se"
+          ],
+          9
+        ]
+      ],
+      "line_syllable_peaks_mean": 13.897,
+      "line_syllable_peaks_cv": 0.1564,
+      "adj_alliteration_2char_pct": 1.1616,
+      "adj_alliteration_surplus_x": 0.8186,
+      "adj_rhyme_2char_pct": 5.0665,
+      "adj_rhyme_surplus_x": 1.2407,
+      "adj_exact_reduplication_pct": 0.069,
+      "adj_exact_reduplication_surplus_x": 0.0942,
+      "adj_minimal_pair_echo_pct": 0.2268,
+      "adj_minimal_pair_echo_surplus_x": 0.6449
+    },
+    "french_pg798": {
+      "corpus": "French_pg798",
+      "n_tokens": 34225,
+      "mean_word_len": 4.2341,
+      "var_word_len": 6.1381,
+      "word_len_fano_factor": 1.4497,
+      "pct_1char_words": 7.9854,
+      "pct_gt10char_words": 1.5573,
+      "vocab_ge3_types": 4690,
+      "palindrome_type_pct": 0.2132,
+      "reversed_in_vocab_nonpal_type_pct": 0.1279,
+      "reversed_in_vocab_token_pct": 4.3378,
+      "recurring_2word_phrases_ge5": 710,
+      "recurring_2word_phrases_null_ge5": 462,
+      "recurring_2word_surplus_over_null": 248,
+      "recurring_3word_phrases_ge4": 180,
+      "recurring_3word_phrases_null_ge4": 0,
+      "top_2word_phrases": [
+        [
+          [
+            "de",
+            "r\u00eanal"
+          ],
+          291
+        ],
+        [
+          [
+            "mme",
+            "de"
+          ],
+          192
+        ],
+        [
+          [
+            "de",
+            "la"
+          ],
+          180
+        ],
+        [
+          [
+            "qu",
+            "il"
+          ],
+          148
+        ],
+        [
+          [
+            "m",
+            "de"
+          ],
+          100
+        ],
+        [
+          [
+            "de",
+            "l"
+          ],
+          78
+        ],
+        [
+          [
+            "\u00e0",
+            "la"
+          ],
+          76
+        ],
+        [
+          [
+            "qu",
+            "elle"
+          ],
+          71
+        ]
+      ],
+      "top_3word_phrases": [
+        [
+          [
+            "mme",
+            "de",
+            "r\u00eanal"
+          ],
+          169
+        ],
+        [
+          [
+            "m",
+            "de",
+            "r\u00eanal"
+          ],
+          77
+        ],
+        [
+          [
+            "ce",
+            "qu",
+            "il"
+          ],
+          22
+        ],
+        [
+          [
+            "il",
+            "y",
+            "a"
+          ],
+          16
+        ],
+        [
+          [
+            "m",
+            "le",
+            "maire"
+          ],
+          15
+        ],
+        [
+          [
+            "qu",
+            "il",
+            "avait"
+          ],
+          14
+        ]
+      ],
+      "line_syllable_peaks_mean": 14.45,
+      "line_syllable_peaks_cv": 0.1512,
+      "adj_alliteration_2char_pct": 0.6038,
+      "adj_alliteration_surplus_x": 0.5366,
+      "adj_rhyme_2char_pct": 3.0737,
+      "adj_rhyme_surplus_x": 1.7041,
+      "adj_exact_reduplication_pct": 0.0263,
+      "adj_exact_reduplication_surplus_x": 0.0286,
+      "adj_minimal_pair_echo_pct": 0.069,
+      "adj_minimal_pair_echo_surplus_x": 0.4118
+    }
+  },
+  "pullable_threads_labels_vs_prose_and_marginalia": {
+    "prose_tokens_n": 34225,
+    "standalone_label_tokens_n": 1174,
+    "prose_morphological_profile": {
+      "qo_prefix_pct": 15.115,
+      "o_initial_no_q_pct": 20.424,
+      "ch_sh_initial_pct": 24.839,
+      "d_initial_pct": 9.227,
+      "y_initial_pct": 4.763,
+      "y_final_pct": 40.64,
+      "aiin_iin_final_pct": 16.526,
+      "ol_or_al_ar_final_pct": 27.483,
+      "mean_grapheme_len": 4.193,
+      "hapax_pct_within_set": 70.53
+    },
+    "label_morphological_profile": {
+      "qo_prefix_pct": 0.852,
+      "o_initial_no_q_pct": 53.578,
+      "ch_sh_initial_pct": 8.177,
+      "d_initial_pct": 9.625,
+      "y_initial_pct": 7.922,
+      "y_final_pct": 40.886,
+      "aiin_iin_final_pct": 7.325,
+      "ol_or_al_ar_final_pct": 24.361,
+      "mean_grapheme_len": 4.767,
+      "hapax_pct_within_set": 83.27
+    },
+    "top_prose_particles_in_labels": [
+      {
+        "word_eva": "daiin",
+        "prose_count": 766,
+        "prose_pct": 2.238,
+        "label_count": 5,
+        "label_pct": 0.426,
+        "prose_to_label_ratio_x": 5.26
+      },
+      {
+        "word_eva": "ol",
+        "prose_count": 521,
+        "prose_pct": 1.522,
+        "label_count": 0,
+        "label_pct": 0.0,
+        "prose_to_label_ratio_x": 152.23
+      },
+      {
+        "word_eva": "chedy",
+        "prose_count": 488,
+        "prose_pct": 1.426,
+        "label_count": 0,
+        "label_pct": 0.0,
+        "prose_to_label_ratio_x": 142.59
+      },
+      {
+        "word_eva": "aiin",
+        "prose_count": 451,
+        "prose_pct": 1.318,
+        "label_count": 0,
+        "label_pct": 0.0,
+        "prose_to_label_ratio_x": 131.78
+      },
+      {
+        "word_eva": "shedy",
+        "prose_count": 421,
+        "prose_pct": 1.23,
+        "label_count": 1,
+        "label_pct": 0.085,
+        "prose_to_label_ratio_x": 14.44
+      },
+      {
+        "word_eva": "chol",
+        "prose_count": 362,
+        "prose_pct": 1.058,
+        "label_count": 2,
+        "label_pct": 0.17,
+        "prose_to_label_ratio_x": 6.21
+      },
+      {
+        "word_eva": "or",
+        "prose_count": 352,
+        "prose_pct": 1.028,
+        "label_count": 1,
+        "label_pct": 0.085,
+        "prose_to_label_ratio_x": 12.07
+      },
+      {
+        "word_eva": "chey",
+        "prose_count": 333,
+        "prose_pct": 0.973,
+        "label_count": 1,
+        "label_pct": 0.085,
+        "prose_to_label_ratio_x": 11.42
+      },
+      {
+        "word_eva": "ar",
+        "prose_count": 325,
+        "prose_pct": 0.95,
+        "label_count": 8,
+        "label_pct": 0.681,
+        "prose_to_label_ratio_x": 1.39
+      },
+      {
+        "word_eva": "qokeey",
+        "prose_count": 303,
+        "prose_pct": 0.885,
+        "label_count": 0,
+        "label_pct": 0.0,
+        "prose_to_label_ratio_x": 88.53
+      },
+      {
+        "word_eva": "qokeedy",
+        "prose_count": 303,
+        "prose_pct": 0.885,
+        "label_count": 0,
+        "label_pct": 0.0,
+        "prose_to_label_ratio_x": 88.53
+      },
+      {
+        "word_eva": "qokain",
+        "prose_count": 278,
+        "prose_pct": 0.812,
+        "label_count": 0,
+        "label_pct": 0.0,
+        "prose_to_label_ratio_x": 81.23
+      }
+    ],
+    "top_standalone_labels_eva": [
+      [
+        "o",
+        15
+      ],
+      [
+        "y",
+        14
+      ],
+      [
+        "s",
+        12
+      ],
+      [
+        "otedy",
+        10
+      ],
+      [
+        "X",
+        9
+      ],
+      [
+        "otaly",
+        9
+      ],
+      [
+        "d",
+        8
+      ],
+      [
+        "oky",
+        8
+      ],
+      [
+        "ar",
+        8
+      ],
+      [
+        "okal",
+        7
+      ],
+      [
+        "okol",
+        7
+      ],
+      [
+        "otal",
+        7
+      ],
+      [
+        "l",
+        6
+      ],
+      [
+        "am",
+        6
+      ],
+      [
+        "otar",
+        6
+      ]
+    ],
+    "within_same_folio_red_team_pinch": {
+      "within_same_folios_prose": {
+        "n": 7118,
+        "qo_pct": 19.654,
+        "o_bare_pct": 18.292,
+        "CS_init_pct": 25.527,
+        "function_core_pct": 15.693
+      },
+      "within_same_folios_labels": {
+        "n": 787,
+        "qo_pct": 1.144,
+        "o_bare_pct": 48.03,
+        "CS_init_pct": 8.259,
+        "function_core_pct": 1.017
+      },
+      "within_currier_B_same_folios_prose": {
+        "n": 4407,
+        "qo_pct": 24.597,
+        "o_bare_pct": 17.54,
+        "CS_init_pct": 24.938,
+        "function_core_pct": 18.652
+      },
+      "within_currier_B_same_folios_labels": {
+        "n": 341,
+        "qo_pct": 2.346,
+        "o_bare_pct": 51.906,
+        "CS_init_pct": 4.106,
+        "function_core_pct": 0.88
+      }
+    },
+    "zl3b_documented_marginalia_cribs": {
+      "f1r": [
+        "<f1r>      <! $Q=A $P=A $F=a $B=1 $I=T $L=A $H=1 $C=1 $X=V>",
+        "# page 1",
+        "# text only",
+        "# Currier's Language A, hand 1",
+        "# There is a key-like sequence in the right margin apparently added after",
+        "# the main text was written. Unclear in Petersen copies, but seems to be",
+        "# the roman alphabet. It starts at the end of the second line and it",
+        "# is not well aligned with the rest of the lines: a,b,c,d,e,f,g,h,",
+        "# i, (j is missing) k, (l,m,n are not readable),o,p,q,r",
+        "# There is non-Voynich text at bottom of folio: the signature",
+        "# of Jacobus de Tepenecz",
+        "#",
+        "# At the end of the paragraphs there are further words (right justified)",
+        "# as if they were the name of the author in a quotation.",
+        "#",
+        "# Next to the end of the 1st line there is a thick non-Voynich symbol",
+        "# resembling an underlined 29 (commented as @254; )",
+        "# The 2nd and 3rd paragraphs start with thick non-Voynich symbols.",
+        "#",
+        "<f1r.1,@P0>       <%>fachys.ykal.ar.ataiin.shol.shory.[cth:oto]res.y.kor.sholdy<!@254;>",
+        "#",
+        "<f1r.7,*P0>       <%><!@252;>odar.{c'y}.shol.cphoy.oydar.sh.s.cfhoaiin.shodary",
+        "#",
+        "<f1r.11,*P0>      <%><!@253;>ydain.cphesaiin.ols.cphey.ytain.shoshy.cphodal,es",
+        "#",
+        "#",
+        "#"
+      ],
+      "f17r": [
+        "<f17r>     <! $Q=C $P=A $F=a $B=1 $I=H $L=A $H=1 $C=1 $X=O>",
+        "# page 31",
+        "# herbal",
+        "# Currier's language A, hand 1",
+        "# has extraneous writing on top of page",
+        "# mull*av alhor lucz hev vellome o ***....",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      "f66r": [
+        "<f66r>     <! $Q=H $P=G $F=z $B=1 $I=T $L=B $H=5 $X=O>",
+        "# page 117",
+        "# text only",
+        "# Currier's language B",
+        "# has 'key-like' sequence",
+        "# has non-Voynich writing",
+        "# Brumbaugh Yale Lib Gaz p352",
+        "# Roe, 3 Sept 93",
+        "# Normal text in paragraphs with, to the left, single characters",
+        "# (not exactly one per line) and left of that occasional single words.",
+        "# The text layout of Mike Roe is not used here.",
+        "# Text near the 'dead body' is Lx label, and all other characters",
+        "# and words L0 labels (1-15 for the words, 16-40 for the characters)",
+        "#",
+        "# R In the bottom left hand corner, there is a picture of a woman lying down",
+        "# R (dead?). To the left of the woman are two circles and a cylinder. Above",
+        "# R her are four words in Voynich text. To the far left are four words in",
+        "# R a different hand and a different alphabet.",
+        "# R",
+        "# R In the bottom right hand corner there is a symbol that looks like a number 2",
+        "# R on its side.",
+        "#",
+        "# Now individual characters in next column",
+        "<f66r.37,+L0>     c<!cf f57v seq.>",
+        "<f66r.38,+L0>     @172;<!cf f57v?>",
+        "# Now normal text in paragraphs",
+        "#",
+        "#",
+        "#",
+        "#",
+        "# text above female figure",
+        "#",
+        "#"
+      ],
+      "f70v2": [
+        "<f70v2>    <! $Q=J $P=G $F=z $B=1 $I=Z $H=4 $X=M>",
+        "# page 135",
+        "# Pisces",
+        "#",
+        "# General description of page:",
+        "# Three concentric rings of text. In the centre are two fish (the astrological",
+        "# symbol for Pisces), two stars, a ``word'' of Voynich text and the word Mars",
+        "# in the Roman alphabet. Mars is French for March, Pisces is February 20th to",
+        "# March 20th.",
+        "#",
+        "# Between the inner ring and the middle ring are ten female(?) figures, each",
+        "# beside a barrel and holding a star. Between the middle and the outer ring",
+        "# are 19 (NOT 20) female figures, each standing in a barrel and holding a star",
+        "# Each of the figures in the 29 figures is labelled with a \"word\" or phrase",
+        "# of Voynich text.",
+        "#",
+        "<f70v2.1,@Cc>     <!10:30>okcheo.dar.otey.ykeey.tchy.otsheo.oteotey.she[y:o].shecth.opcheoldair.dateey.sal.ody.choteey.choeteedy.oteoteotsho",
+        "# Nymph labels, outer ring:",
+        "<f70v2.2,@Lz>     <!09:00>otalalg",
+        "<f70v2.3,&Lz>     <!10:00>ykary",
+        "<f70v2.4,&Lz>     <!10:30>otar?",
+        "<f70v2.5,&Lz>     <!11:00>oty",
+        "<f70v2.6,&Lz>     <!11:30>oky.ody",
+        "<f70v2.7,&Lz>     <!00:00>oty.ar",
+        "<f70v2.8,&Lz>     <!00:30>okala",
+        "<f70v2.9,&Lz>     <!01:00>otody",
+        "<f70v2.10,&Lz>    <!01:30>otald",
+        "<f70v2.11,&Lz>    <!02:00>otaldar",
+        "<f70v2.12,&Lz>    <!02:45>okody",
+        "<f70v2.13,&Lz>    <!03:15>opysam",
+        "<f70v2.14,&Lz>    <!04:00>ch{ckhh}y",
+        "<f70v2.15,&Lz>    <!04:30>otaly",
+        "<f70v2.16,&Lz>    <!05:30>otal.arar",
+        "<f70v2.17,&Lz>    <!06:30>otaldy",
+        "<f70v2.18,&Lz>    <!07:00>okeoly",
+        "<f70v2.19,&Lz>    <!08:00>okydy",
+        "<f70v2.20,&Lz>    <!08:30>okee[s:r]",
+        "<f70v2.21,@Cc>    <!09:00>daii@197;amdy.otar.am.aral.otair,chedaiin.oteey.dair.shchey.daiin.chalaly.oteody.chotol.chedy.oteotey.oteeeor,ar.a",
+        "#",
+        "# Nymph labels. Clock position is that of nymph (approx).",
+        "# Ordering cf. ThP.",
+        "# Inner ring:",
+        "<f70v2.22,@Lz>    <!10:00>otar.am",
+        "<f70v2.23,&Lz>    <!11:00>otar,al",
+        "<f70v2.24,&Lz>    <!00:00>otalar",
+        "<f70v2.25,&Lz>    <!01:30>otalam",
+        "<f70v2.26,&Lz>    <!03:00>dolaram",
+        "<f70v2.27,&Lz>    <!04:00>okaram",
+        "<f70v2.28,&Lz>    <!05:00>oteosal",
+        "<f70v2.29,&Lz>    <!06:30>salols",
+        "<f70v2.30,&Lz>    <!08:00>okaldal",
+        "<f70v2.31,&Lz>    <!09:00>ykolaiin",
+        "<f70v2.32,@Cc>    <!09:00>otal.daly.oteoal.dal,aildy.otaiin.ar.oteey.shal.o.qoteeal.ar.al.otaiin.al.teodaiin.oteeo,cthey.oteeos.oteos.aiin.d",
+        "# Central star:",
+        "#",
+        "#"
+      ],
+      "f71r": [
+        "<f71r>     <! $Q=K $P=A $F=a $B=1 $I=Z $H=4 $X=M>",
+        "# page 137",
+        "# Aries (light)",
+        "#",
+        "# Three rings of circular text, locus indications C1 to C3 (outer",
+        "# to inner) and fifteen labled nymphs. Two outer rings have clear",
+        "# start markers.",
+        "#",
+        "<f71r.1,@Cc>      <!10:00>olkeeody.okody.okeeedy.oky,chy.okeodar.okeoky.oteody.oto.otol.oteeyar.yko,oar.aiin.oekeeey.okeo,keo,keody.okeodar,",
+        "# Nymph labels, outer ring",
+        "<f71r.2,@Lz>      <!10:00>oteos.arar",
+        "<f71r.3,&Lz>      <!11:00>okldam",
+        "<f71r.4,&Lz>      <!00:00>oteoaldy",
+        "<f71r.5,&Lz>      <!01:00>oteolar",
+        "<f71r.6,&Lz>      <!02:00>okeoaly",
+        "<f71r.7,&Lz>      <!03:00>otaleky",
+        "<f71r.8,&Lz>      <!04:30>otalsar",
+        "<f71r.9,&Lz>      <!05:30>cheary",
+        "<f71r.10,&Lz>     <!07:00>oteotey.rary",
+        "<f71r.11,&Lz>     <!08:30>otalaly",
+        "<f71r.12,@Cc>     <!10:00>oteody.oteos.o{ckhh}y.oteeschey.lsheotey.okalody.shs.shey.oteey.otechar.chek[a:?]l.okody.eeedy.oteodal.eeokol.lkch",
+        "# Nymph labels, inner ring",
+        "<f71r.13,@Lz>     <!11:00>otolchdy",
+        "<f71r.14,&Lz>     <!00:30>otoloaram",
+        "<f71r.15,&Lz>     <!03:30>oteeol",
+        "<f71r.16,&Lz>     <!05:30>otolchd",
+        "<f71r.17,&Lz>     <!08:00>otaldar",
+        "<f71r.18,@Cc>     <!10:00>oteeol.otal,chs.char.cheky.chotshy.okeeody.oteey.chekea'.okeol",
+        "#",
+        "#"
+      ],
+      "f72r1": [
+        "<f72r1>    <! $Q=K $P=D $F=z $B=1 $I=Z $H=4 $X=M>",
+        "# page 139",
+        "# Taurus (dark)",
+        "# Three rings of circular text, locus indications C1 to C3 (outer",
+        "# to inner) and fifteen labled nymphs. Inner ring has nymphs in",
+        "# barrels, outer ring has standing nymphs, without barrels.",
+        "#",
+        "<f72r1.1,@Cc>     <!11:00>oteeo.cthey.chlol.cheol.olcheor.al.oteey.chedal.oteedy.okeodaly.chol.chokeol.cheo?ky.okaiir.okeedy.sheoltey.cheor.",
+        "# Nymph labels, outer ring",
+        "<f72r1.2,@Lz>     <!09:30>oshod[a:o]dy",
+        "<f72r1.3,&Lz>     <!10:30>chdaiirdainy",
+        "<f72r1.4,&Lz>     <!00:00>oaiin,ar,ary",
+        "<f72r1.5,&Lz>     <!01:00>okalam",
+        "<f72r1.6,&Lz>     <!02:00>ytalshdy",
+        "<f72r1.7,&Lz>     <!03:00>char.alif",
+        "<f72r1.8,&Lz>     <!03:30>otaraldy",
+        "<f72r1.9,&Lz>     <!05:00>otaiin.otain",
+        "<f72r1.10,&Lz>    <!07:00>otalef,ys.ainam",
+        "<f72r1.11,&Lz>    <!08:30>ochol,sharam",
+        "<f72r1.12,@Cc>    <!09:00>oteodar.ytey.otey.shetey.chokshor.okalal.otaiin.sheolaiin.otaiin.chetey.cheolor.oteo,teeody.otar.chokaiin.okaiin.a",
+        "# Nymph labels, inner ring",
+        "<f72r1.13,@Lz>    <!09:00>ofaralar",
+        "<f72r1.14,&Lz>    <!00:00>otchoshy",
+        "<f72r1.15,&Lz>    <!02:00>otchdal",
+        "<f72r1.16,&Lz>    <!04:00>okeey.ary",
+        "<f72r1.17,&Lz>    <!07:00>otainy",
+        "<f72r1.18,@Cc>    <!11:30>okeeols.aroly.okees.alaiin.okeor.chol.o.oteos.aiin.chal.otaiin.[a:o]tchor.chckhy",
+        "#",
+        "#"
+      ],
+      "f73r": [
+        "<f73r>     <! $Q=L $P=A $F=a $B=1 $I=Z $H=4 $X=M>",
+        "# page 145",
+        "# Scorpius",
+        "# Three circular bands, locus indications C1 to C3 (outer",
+        "# to inner). Two full rings of labelled nymphs and one short",
+        "# third section, 30 in total counting inner to outer (cf.",
+        "# Petersen). Clock position for labels is that of nymph.",
+        "#",
+        "# Top four nymphs with labels",
+        "<f73r.1,@Lz>      <!11:15>otaly",
+        "<f73r.2,&Lz>      <!11:45>chockhy",
+        "<f73r.3,&Lz>      <!00:30>otedy",
+        "<f73r.4,&Lz>      <!01:00>yteeody",
+        "<f73r.5,@Cc>      <!11:00>ypolcheey.salchedal.chepchey.daraly.oteos,air,ar.oteosdal.chot[oe:ee]y.soteees,alshey.[{oh}:ch]es.al,chees.che[o:a",
+        "# Outer full circle of labels",
+        "<f73r.6,@Lz>      <!11:00>otaly",
+        "<f73r.7,&Lz>      <!11:30>okeody",
+        "<f73r.8,&Lz>      <!00:00>oteedyl",
+        "<f73r.9,&Lz>      <!00:30>[y:o]keedy",
+        "<f73r.10,&Lz>     <!01:00>okeey",
+        "<f73r.11,&Lz>     <!02:00>okeedy",
+        "<f73r.12,&Lz>     <!02:30>ykeeory",
+        "<f73r.13,&Lz>     <!03:30>oteeosy",
+        "<f73r.14,&Lz>     <!04:30>shekal",
+        "<f73r.15,&Lz>     <!05:30>oteedyy",
+        "<f73r.16,&Lz>     <!06:30>oked[a:o]l",
+        "<f73r.17,&Lz>     <!07:00>chdy",
+        "<f73r.18,&Lz>     <!08:00>dalshey",
+        "<f73r.19,&Lz>     <!08:45>opaiin",
+        "<f73r.20,&Lz>     <!09:30>okeos",
+        "<f73r.21,&Lz>     <!10:00>otey",
+        "<f73r.22,@Cc>     <!10:30>oteey.dar.al.opaiin.olalaiin.s.air,am.chopchedy.chdar.oram.otareees.olteey.okees.otar,chey.oteas,ochor.oparchey.da",
+        "# Inner full circle of labels",
+        "<f73r.23,@Lz>     <!11:30>okary",
+        "<f73r.24,&Lz>     <!01:00>okeeody",
+        "<f73r.25,&Lz>     <!02:00>oyteedy",
+        "<f73r.26,&Lz>     <!03:00>oky",
+        "<f73r.27,&Lz>     <!04:30>chefy",
+        "<f73r.28,&Lz>     <!06:00>otal",
+        "<f73r.29,&Lz>     <!07:00>chek",
+        "<f73r.30,&Lz>     <!08:30>ar",
+        "<f73r.31,&Lz>     <!09:30>kar",
+        "<f73r.32,&Lz>     <!10:30>okeeos",
+        "<f73r.33,@Cc>     <!10:00>osaiin.chedain.oteey.chedaly.okechs.chepcheesaly.oteodal",
+        "#",
+        "#"
+      ],
+      "f116v": [
+        "<f116v>    <! $Q=T $P=X $F=z $B=1 $I=T $H=3 $X=V>",
+        "# page 235",
+        "# has \"key-like\" sequence",
+        "# has extraneous writing mixed with voynich script",
+        "# eva in < >, approximately:",
+        "# p*clabc* nomon nucor*v",
+        "#",
+        "# + nuchicon oladab<yd> + multo<d> + tc + c<h>vc + porta<d> + n +",
+        "# fix + marix + mocix + vix + ahra + maria +",
+        "<f116v.1,@Lx>     oror.sheey<!valsch vbren so nim gaf mich o>",
+        "#",
+        "# end of file"
+      ]
+    }
+  }
+}

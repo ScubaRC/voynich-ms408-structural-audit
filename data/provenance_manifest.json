@@ -1,0 +1,93 @@
+{
+  "schema": "scubarc.raw_provenance.v1",
+  "artifacts": [
+    {
+      "dataset_id": "ZL3b-n.txt",
+      "raw_path": "data/ZL3b-n.txt",
+      "bytes": 411671,
+      "raw_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "source_uri": "https://www.voynich.nu/data/ZL3b-n.txt",
+      "fetch_utc": "2026-12-29T21:33:05Z"
+    },
+    {
+      "dataset_id": "apicius_latin_recipes_pg29728.txt",
+      "raw_path": "data/apicius_latin_recipes_pg29728.txt",
+      "bytes": 720428,
+      "raw_sha256": "2b0a7e7c9cb9d16a7262fb44c40b3af2d10768527afba0e6dc1409ab908249fa",
+      "source_uri": "https://www.gutenberg.org/cache/epub/29728/pg29728.txt",
+      "fetch_utc": "2026-12-29T21:36:28Z"
+    },
+    {
+      "dataset_id": "lucretius_latin_pg785.txt",
+      "raw_path": "data/lucretius_latin_pg785.txt",
+      "bytes": 496561,
+      "raw_sha256": "de777331b920c8b6f713cbb6b86ed8e68076904ba12a867ed13a11f0c5e00af4",
+      "source_uri": "https://www.gutenberg.org/cache/epub/785/pg785.txt",
+      "fetch_utc": "2026-12-29T21:36:41Z"
+    },
+    {
+      "dataset_id": "caesar_latin_pg218.txt",
+      "raw_path": "data/caesar_latin_pg218.txt",
+      "bytes": 169899,
+      "raw_sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+      "source_uri": "https://www.gutenberg.org/cache/epub/218/pg218.txt",
+      "fetch_utc": "2026-12-29T21:36:50Z"
+    },
+    {
+      "dataset_id": "dante_italian_pg1012.txt",
+      "raw_path": "data/dante_italian_pg1012.txt",
+      "bytes": 626095,
+      "raw_sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
+      "source_uri": "https://www.gutenberg.org/cache/epub/1012/pg1012.txt",
+      "fetch_utc": "2026-12-29T21:52:15Z"
+    },
+    {
+      "dataset_id": "nibelungenlied_mhg_pg7205.txt",
+      "raw_path": "data/nibelungenlied_mhg_pg7205.txt",
+      "bytes": 565299,
+      "raw_sha256": "4f71adfeeb39e64055acc2fc3f58964cf39f03d27bf2264d25313bc45d8658ec",
+      "source_uri": "https://www.gutenberg.org/cache/epub/7205/pg7205.txt",
+      "fetch_utc": "2026-12-29T21:52:15Z"
+    },
+    {
+      "dataset_id": "french_pg798.txt",
+      "raw_path": "data/french_pg798.txt",
+      "bytes": 1076208,
+      "raw_sha256": "b6f04cb3eddb53d7e35889b8910e7f83d8ab6f4c0d83e47c18d827f6b83e53f8",
+      "source_uri": "https://www.gutenberg.org/cache/epub/798/pg798.txt",
+      "fetch_utc": "2026-12-29T21:52:15Z"
+    },
+    {
+      "dataset_id": "mhg_pg7321.txt",
+      "raw_path": "data/mhg_pg7321.txt",
+      "bytes": 675427,
+      "raw_sha256": "44126d25dc2cd5fea93bfc30bcd75dec71135175e1e4817b6381d77459413ef5",
+      "source_uri": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+      "fetch_utc": "2026-12-29T21:52:29Z"
+    },
+    {
+      "dataset_id": "VT0e-n.txt",
+      "raw_path": "data/VT0e-n.txt",
+      "bytes": 335205,
+      "raw_sha256": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+      "source_uri": "https://www.voynich.nu/data/VT0e-n.txt",
+      "fetch_utc": "2026-12-30T01:26:54Z"
+    },
+    {
+      "dataset_id": "GC2a-n.txt",
+      "raw_path": "data/GC2a-n.txt",
+      "bytes": 314916,
+      "raw_sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+      "source_uri": "https://www.voynich.nu/data/GC2a-n.txt",
+      "fetch_utc": "2026-12-30T01:26:54Z"
+    },
+    {
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "raw_path": "data/yale_ms408_iiif_manifest_2002046.json",
+      "bytes": 403033,
+      "raw_sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+      "source_uri": "https://collections.library.yale.edu/manifests/2002046",
+      "fetch_utc": "2026-12-30T02:00:34Z"
+    }
+  ]
+}

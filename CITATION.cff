@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset, verification suite, or paper, please cite it as below. AI-Assistance & Human Accountability Declaration: Gemini 4 Carbon and additional commercial large language models assisted with code development, analysis, review, and manuscript drafting under the direction of the human researchers. No artificial intelligence system is listed as an author. The human authors directed the research design, conducted primary facsimile and control checks, and bear sole responsibility for validation, scope boundaries, conclusions, and the final manuscript. AI-assisted code development and review are distinct from the deterministic numerical measurements reproduced by the pinned scripts and do not constitute independent human paleographic or laboratory certification."
+title: "Container-Aware Structural Benchmark and Falsifiable Production Conjecture for Beinecke MS 408 (Voynich Manuscript)"
+type: software
+authors:
+  - given-names: "Timothy"
+    family-names: "Herbin"
+    affiliation: "Scuba Research Collective"
+    email: "research@scubaresearchcollective.com"
+    orcid: "https://orcid.org/0009-0003-3707-1216"
+  - given-names: "Phonta"
+    family-names: "Williams"
+    name-suffix: "Sr."
+    affiliation: "Scuba Research Collective"
+    orcid: "https://orcid.org/0009-0001-9902-0225"
+  - given-names: "David"
+    family-names: "Gonzalez"
+    affiliation: "Scuba Research Collective"
+    orcid: "https://orcid.org/0009-0007-9292-222X"
+contact:
+  - name: "Scuba Research Collective"
+    email: "research@scubaresearchcollective.com"
+version: "1.0.0"
+date-released: "2026-12-31"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "Voynich Manuscript"
+  - "Beinecke MS 408"
+  - "quantitative codicology"
+  - "computational linguistics"
+  - "reproducible research"
+  - "cluster-robust permutation inference"
+preferred-citation:
+  type: article
+  title: "Container-Aware Structural Benchmark and Falsifiable Production Conjecture for Beinecke MS 408 (Voynich Manuscript)"
+  authors:
+    - given-names: "Timothy"
+      family-names: "Herbin"
+      affiliation: "Scuba Research Collective"
+      email: "research@scubaresearchcollective.com"
+      orcid: "https://orcid.org/0009-0003-3707-1216"
+    - given-names: "Phonta"
+      family-names: "Williams"
+      name-suffix: "Sr."
+      affiliation: "Scuba Research Collective"
+      orcid: "https://orcid.org/0009-0001-9902-0225"
+    - given-names: "David"
+      family-names: "Gonzalez"
+      affiliation: "Scuba Research Collective"
+      orcid: "https://orcid.org/0009-0007-9292-222X"
+  year: 2026
+  notes: "Open reproducible benchmark across 68 SHA-256-pinned inputs and 156 pinned summary statistics (Phases 1-7; stored under JSON schema field 'claims'). AI-Assistance & Human Accountability Declaration: Gemini 4 Carbon and additional commercial large language models assisted with code development, analysis, review, and manuscript drafting under the direction of the human researchers. No artificial intelligence system is listed as an author. The human authors directed the research design, conducted primary facsimile and control checks, and bear sole responsibility for validation, scope boundaries, conclusions, and the final manuscript. AI-assisted code development and review are distinct from the deterministic numerical measurements reproduced by the pinned scripts and do not constitute independent human paleographic or laboratory certification."

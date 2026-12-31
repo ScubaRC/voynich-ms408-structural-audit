@@ -1,0 +1,24 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# LaTeX compilation intermediates (keep paper/*.tex and paper/*.pdf tracked)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.bbl
+paper/*.blg
+
+# OS & editor scratch files
+.DS_Store
+Thumbs.db
+*~
+*.swp

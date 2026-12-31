@@ -1,0 +1,304 @@
+{
+  "scope_notes": {
+    "certificate_scope": "Verifies deterministic numerical reproduction from SHA-256-locked input files only; does not certify physical, codicological, historical, or linguistic interpretations.",
+    "gc2a_v101_preprocessing_and_audit": "parse_v101_gc2a_with_audit() applies zero collapse_eva_graphemes() preprocessing on GC2a-n.txt, accounting for all 40,701 raw candidate tokens across 5,367 loci (0 [a:b] variant brackets in pre-normalized GC2a-n.txt; 595 dropped due to '?', '*', or 'X'/@NNN; extended codes; 40,106 surviving clean tokens all loci; 36,239 surviving paragraph tokens). Analyst hand-mapped v101 evaluation sets are disclosed in v101_token_filtering_and_hand_mapping_audit.",
+    "quire_50_50_holdout_and_cluster_multiplicity": "50/50 quire evaluation is holdout-metadata-conditioned (n_hold_lines=2095, b_mode_share=0.74463) using Train_Quires={A,C,E,G,I,K,M,O,S} transition pools/rates and Phase 1-5 templates chosen on the full codex; across 11 empirical holdout metrics, the generator achieves 3 informative 95% CI hits, 1 wide-interval hit, and 7 misses (within-singulion churn is fixed at 0% by construction). Pillar 3 evaluates M=16 primary tests (15 multi-folio tests H01-H14, H16 using folio or bifolium cluster units + 1 single-folio 26-line permutation test H15 on f49v) with B=10,000 Monte Carlo plus-one p_hat=(k+1)/(B+1), Holm-Bonferroni FWER (valid under arbitrary dependence given per-test null exchangeability), and Benjamini-Hochberg FDR (requiring independence or PRDS), conditioned on exploratory post-hoc selection on a single manuscript and upstream source provenance."
+  },
+  "claims": [
+    {
+      "label": "VT0e Takahashi EVA LTR/RTL edge MI ratio x",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.ltr_over_rtl_edge_ratio_x",
+      "claimed_value": 21.27,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "VT0e Takahashi EVA line-break retention pct",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.line_break_retention_pct",
+      "claimed_value": 4.72,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "VT0e Takahashi EVA line-final -m enrichment ratio x",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.eol_flourish_enrichment_x",
+      "claimed_value": 17.91,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "VT0e Takahashi EVA line-final -m to interior -iin stem cosine",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.eol_flourish_to_interior_iin_cosine",
+      "claimed_value": 0.90875,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "VT0e Takahashi EVA pure single-scribe bound vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.pure_scribe_singulion_vs_bound_perm_p_hat_plus_one",
+      "claimed_value": 9.999e-05,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "VT0e Takahashi EVA pooled unclustered particle/qo- blocking Z-score",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.pooled_iid_complementary_blocking_z_sigma",
+      "claimed_value": 13.53,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "GC2a v101 raw pre-filter candidate tokens across all loci",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.v101_token_filtering_and_hand_mapping_audit.raw_pre_filter_candidate_tokens",
+      "claimed_value": 40701,
+      "rel_tol": 1e-05,
+      "note": "Total dot/comma-delimited candidate tokens in GC2a-n.txt across 5,367 loci prior to '?'/'*'/'X' uncertainty drop."
+    },
+    {
+      "label": "GC2a v101 dropped uncertain or extended-escape tokens across all loci",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.v101_token_filtering_and_hand_mapping_audit.dropped_tokens_total",
+      "claimed_value": 595,
+      "rel_tol": 1e-05,
+      "note": "Candidate tokens containing '?' (80), '*' (164), or 'X'/@NNN; escape (352; 1 overlap) dropped by parse_v101_gc2a_with_audit()."
+    },
+    {
+      "label": "GC2a v101 surviving clean paragraph tokens",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.v101_token_filtering_and_hand_mapping_audit.paragraph_loci_token_accounting.surviving_paragraph_tokens",
+      "claimed_value": 36239,
+      "rel_tol": 1e-05,
+      "note": "36,703 raw @P* paragraph candidate tokens minus 464 dropped tokens = 36,239 surviving paragraph tokens."
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 hapax type pct",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.hapax_type_pct",
+      "claimed_value": 69.93,
+      "rel_tol": 0.001,
+      "note": "Native v101 without collapse_eva_graphemes(); evaluated on 36,239 surviving paragraph tokens."
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 intra-token consonant asymmetry index",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.intra_token_sonority_diode",
+      "claimed_value": 0.7575,
+      "rel_tol": 0.001,
+      "note": "Evaluated with analyst hand-mapped v101 vowel set {'o','a','c','C','i','I','A'}."
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 LTR/RTL edge MI ratio x",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.ltr_over_rtl_edge_ratio_x",
+      "claimed_value": 21.07,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 line-break retention pct",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.line_break_retention_pct",
+      "claimed_value": 6.11,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 line-final p enrichment ratio x",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.eol_flourish_enrichment_x",
+      "claimed_value": 18.65,
+      "rel_tol": 0.001,
+      "note": "Analyst hand-mapped v101 eol_char='p' enrichment with +0.5/+1.0 Laplace smoothing."
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 line-final p to interior m stem cosine",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.eol_flourish_to_interior_iin_cosine",
+      "claimed_value": 0.90759,
+      "rel_tol": 0.001,
+      "note": "Compares line-final stem+'p' against line-interior stem+'m' in native v101."
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 pure single-scribe bound vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.pure_scribe_singulion_vs_bound_perm_p_hat_plus_one",
+      "claimed_value": 9.999e-05,
+      "rel_tol": 1e-05,
+      "note": "Native v101 character 3-gram JSD across pure single-scribe quires {A,B,C,M,T}; 10,000-trial sign-flip plus-one estimator (k=0, B=10000)."
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 pooled unclustered particle/4o- blocking Z-score",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.pooled_iid_complementary_blocking_z_sigma",
+      "claimed_value": 14.23,
+      "rel_tol": 0.001,
+      "note": "Tests analyst hand-mapped v101 particles {'oe','oy','ay','ae','s','y','8am','am'} preceding bare 'o-' vs '4o-' tokens."
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated non-EOL particle rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_particle_rate",
+      "claimed_value": 0.09338,
+      "rel_tol": 1e-05,
+      "note": "Estimated strictly on Train_Quires={A,C,E,G,I,K,M,O,S}."
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated top-line pedestal rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_top_line_pedestal_rate",
+      "claimed_value": 0.36312,
+      "rel_tol": 1e-05,
+      "note": "Estimated strictly on Train_Quires={A,C,E,G,I,K,M,O,S}."
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated line-final -m given (-iin or -m) rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_eol_m_given_N_rate",
+      "claimed_value": 0.48124,
+      "rel_tol": 1e-05,
+      "note": "Estimated strictly on Train_Quires={A,C,E,G,I,K,M,O,S}."
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated interior -m given (-iin or -m) rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_interior_m_given_N_rate",
+      "claimed_value": 0.0865,
+      "rel_tol": 1e-05,
+      "note": "Estimated strictly on Train_Quires={A,C,E,G,I,K,M,O,S}."
+    },
+    {
+      "label": "50/50 Holdout Quires B,D,F,H,J,L,N,Q,T paragraph tokens",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.n_paragraph_tokens",
+      "claimed_value": 18632,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "50/50 Holdout Quires line-final -m to interior -iin stem cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.eol_flourish_to_interior_iin_cosine",
+      "claimed_value": 0.89637,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "50/50 Holdout Quires pooled unclustered particle/qo- blocking Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.pooled_iid_complementary_blocking_z_sigma",
+      "claimed_value": 9.79,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "50/50 Holdout Quires pure single-scribe (B,T) bound vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.pure_scribe_singulion_vs_bound_perm_p_hat_plus_one",
+      "claimed_value": 0.01609839,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator hapax pct mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.2_hapax_pct.mean",
+      "claimed_value": 69.6939,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator consonant asymmetry mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.4_sonority_diode.mean",
+      "claimed_value": 0.7065,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator line-final -m enrichment x mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.7_eol_m_enrichment_x.mean",
+      "claimed_value": 9.0115,
+      "rel_tol": 0.001,
+      "note": "Uses Train_Quires p_eol_m_rate=0.48124 and p_int_m_rate=0.08650; misses Holdout observed 26.66x."
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator particle before qo- pct mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.10b_particle_before_qo_pct.mean",
+      "claimed_value": 2.4792,
+      "rel_tol": 0.001,
+      "note": "Uses Train_Quires p_particle_rate=0.09338 and train_post_particle_onsets."
+    },
+    {
+      "label": "50/50 Holdout out-of-sample informative 95% CI hits count (out of 11 empirical tests)",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.out_of_sample_scoreboard_audit.n_informative_ci95_hits",
+      "claimed_value": 3,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "50/50 Holdout out-of-sample 95% CI misses count (out of 11 empirical tests)",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.out_of_sample_scoreboard_audit.n_ci95_misses",
+      "claimed_value": 7,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "H01 pure-scribe bound vs inner-spread two-sided Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H01_pure_scribe_bound_minus_inner_spread_jsd.p_holm_fwer",
+      "claimed_value": 0.00179982,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "H02 pure-scribe outer-face vs inner-spread two-sided Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H02_pure_scribe_outer_minus_inner_spread_jsd.p_holm_fwer",
+      "claimed_value": 0.1679832,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "H02 pure-scribe outer-face vs inner-spread two-sided BH FDR adjusted q",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H02_pure_scribe_outer_minus_inner_spread_jsd.q_bh_fdr",
+      "claimed_value": 0.05168714,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "H03 folio-clustered intra-line LTR minus RTL edge MI bootstrap Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H03_intra_line_ltr_minus_rtl_edge_mi.z_cluster",
+      "claimed_value": 24.948,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "H06 folio-clustered full-codex particle vs qo- blocking bootstrap Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H06_particle_vs_qo_blocking_full_codex.z_cluster",
+      "claimed_value": 15.152,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "H08 within-folio pre-obstacle minus midline -m stratified 10k-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H08_pre_drawing_obstacle_minus_midline_m_rate.p_hat_plus_one",
+      "claimed_value": 0.00129987,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "H08 within-folio pre-obstacle minus midline -m Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H08_pre_drawing_obstacle_minus_midline_m_rate.p_holm_fwer",
+      "claimed_value": 0.00779922,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "H11 folio-permutation rare-label same-singulion routing Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H11_rare_label_routing_same_singulion.p_holm_fwer",
+      "claimed_value": 0.00479952,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "H16 Phase-7 uncalibrated sRGB pseudo-Lab bifolia two-sided 10k-perm plus-one p-hat",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H16_phase7_uncalibrated_srgb_pseudo_lab_bifolia_null.p_hat_plus_one",
+      "claimed_value": 0.50494951,
+      "rel_tol": 0.0001
+    }
+  ]
+}

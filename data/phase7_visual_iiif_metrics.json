@@ -1,0 +1,1045 @@
+{
+  "check1_three_tier_obstacle_and_margin_contraction": {
+    "mid_line_normal_space": {
+      "n_tokens": 29925,
+      "m_count": 254,
+      "m_pct": 0.8488,
+      "g_count": 21,
+      "g_pct": 0.0702
+    },
+    "pre_midline_plant_obstacle": {
+      "n_tokens": 745,
+      "m_count": 18,
+      "m_pct": 2.4161,
+      "enrichment_over_midline_x": 2.847,
+      "pooled_iid_exact_binomial_p_unadjusted": 9.9e-05,
+      "within_obstacle_folios_cluster_control": {
+        "n_obstacle_bearing_folios": 111,
+        "same_folios_midline_n_tokens": 9649,
+        "same_folios_midline_m_count": 105,
+        "same_folios_midline_m_pct": 1.0882,
+        "within_folio_enrichment_x": 2.22,
+        "observed_diff_pct_points": 1.3279,
+        "folio_cluster_boot_se_pct_points": 0.5404,
+        "z_folio_cluster": 2.457,
+        "ci95_diff_pct_points": [
+          0.3815,
+          2.4594
+        ],
+        "within_folio_perm_k_exceedances": 12,
+        "within_folio_perm_b_trials": 10000,
+        "within_folio_perm_p_hat_plus_one": 0.00129987
+      },
+      "g_count": 3,
+      "g_pct": 0.4027,
+      "g_enrichment_over_midline_x": 5.738,
+      "examples": [
+        {
+          "locus": "f1v.4",
+          "pre_obstacle_token": "dam"
+        },
+        {
+          "locus": "f2v.5",
+          "pre_obstacle_token": "chckom"
+        },
+        {
+          "locus": "f3r.15",
+          "pre_obstacle_token": "otchom"
+        },
+        {
+          "locus": "f6r.4",
+          "pre_obstacle_token": "otcham"
+        },
+        {
+          "locus": "f11v.2",
+          "pre_obstacle_token": "dam"
+        },
+        {
+          "locus": "f23v.8",
+          "pre_obstacle_token": "dam"
+        },
+        {
+          "locus": "f32v.1",
+          "pre_obstacle_token": "daiioam"
+        },
+        {
+          "locus": "f33v.3",
+          "pre_obstacle_token": "dam"
+        },
+        {
+          "locus": "f34r.2",
+          "pre_obstacle_token": "lam"
+        },
+        {
+          "locus": "f36r.4",
+          "pre_obstacle_token": "som"
+        }
+      ]
+    },
+    "true_outer_right_margin_eol": {
+      "n_tokens": 4046,
+      "m_count": 627,
+      "m_pct": 15.4968,
+      "enrichment_over_midline_x": 18.258,
+      "g_count": 89,
+      "g_pct": 2.1997,
+      "g_enrichment_over_midline_x": 31.346
+    },
+    "same_line_iin_and_eol_m_pairs": {
+      "count": 36,
+      "examples": [
+        {
+          "locus": "f3r.20",
+          "mid_token": "aiin",
+          "eol_token": "am"
+        },
+        {
+          "locus": "f8r.19",
+          "mid_token": "kaiin",
+          "eol_token": "kam"
+        },
+        {
+          "locus": "f14v.8",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f22v.8",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f27r.3",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f32r.8",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f33r.5",
+          "mid_token": "otaiin",
+          "eol_token": "otam"
+        },
+        {
+          "locus": "f34r.12",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f40v.3",
+          "mid_token": "okaiin",
+          "eol_token": "okam"
+        },
+        {
+          "locus": "f41v.3",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f42r.14",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f48v.3",
+          "mid_token": "aiin",
+          "eol_token": "am"
+        },
+        {
+          "locus": "f55v.3",
+          "mid_token": "aiin",
+          "eol_token": "am"
+        },
+        {
+          "locus": "f58v.30",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        },
+        {
+          "locus": "f67r2.27",
+          "mid_token": "aiin",
+          "eol_token": "am"
+        },
+        {
+          "locus": "f70r2.4",
+          "mid_token": "daiin",
+          "eol_token": "dam"
+        }
+      ]
+    }
+  },
+  "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles": {
+    "measurement_scope_and_limitations": "All L* and b* figures are uncalibrated sRGB-derived pseudo-L*a*b* values computed from 8-bit Beinecke IIIF JPEGs assuming nominal IEC 61966-2.1 sRGB (D65) with no in-frame colorimetric target, no camera spectral profile, and no per-session white-balance log. They cannot identify animal species or establish physical hair-vs-flesh parchment side; paired n=10 bifolia permutation tests find insufficient evidence of a same-face vs. opposite-face pseudo-b* difference (two-sided p_hat = 0.50495, Holm FWER p = 1.000; absence of evidence rather than a formal equivalence proof; inner spine strip p_hat = 0.22328), accompanied by a point-estimate sign reversal (+0.2334 -> -0.5119) on the matched outer-margin control strip.",
+    "sampling_coordinates_fractional_xyxy": {
+      "combined_spine_and_bottom_recto": [
+        [
+          0.06,
+          0.08,
+          0.14,
+          0.9
+        ],
+        [
+          0.18,
+          0.88,
+          0.45,
+          0.94
+        ]
+      ],
+      "combined_spine_and_bottom_verso": [
+        [
+          0.84,
+          0.08,
+          0.92,
+          0.9
+        ],
+        [
+          0.18,
+          0.88,
+          0.45,
+          0.94
+        ]
+      ],
+      "inner_spine_strip_recto": [
+        [
+          0.06,
+          0.08,
+          0.14,
+          0.9
+        ]
+      ],
+      "inner_spine_strip_verso": [
+        [
+          0.84,
+          0.08,
+          0.92,
+          0.9
+        ]
+      ],
+      "outer_margin_strip_control_recto": [
+        [
+          0.58,
+          0.04,
+          0.73,
+          0.11
+        ],
+        [
+          0.55,
+          0.88,
+          0.73,
+          0.95
+        ]
+      ],
+      "outer_margin_strip_control_verso": [
+        [
+          0.27,
+          0.04,
+          0.42,
+          0.11
+        ],
+        [
+          0.27,
+          0.88,
+          0.45,
+          0.95
+        ]
+      ]
+    },
+    "pixel_inclusion_rule_primary_unfiltered": "140.0 <= (0.2126*R + 0.7152*G + 0.0722*B) <= 248.0 and |gray - boxblur5x5| <= 12; zero chroma or yellowness (R-B or G-R) truncation.",
+    "primary_unfiltered_combined_spine_and_bottom": {
+      "n_bifolia": 10,
+      "min_sampled_pixels_per_folio": 7620,
+      "recto_mean_pseudo_L": 76.885,
+      "verso_mean_pseudo_L": 76.652,
+      "uncalibrated_srgb_pseudo_lab_mean_same_face_abs_delta_b": 1.3923,
+      "uncalibrated_srgb_pseudo_lab_mean_opposite_face_abs_delta_b": 1.6257,
+      "uncalibrated_srgb_pseudo_lab_mean_opp_minus_same_abs_delta_b": 0.2334,
+      "uncalibrated_srgb_pseudo_lab_boot_se": 0.1756,
+      "uncalibrated_srgb_pseudo_lab_z_bifolium_cluster": 1.33,
+      "uncalibrated_srgb_pseudo_lab_ci95_opp_minus_same": [
+        0.0,
+        0.5995
+      ],
+      "sign_flip_perm_b_trials": 10000,
+      "sign_flip_perm_k_exceedances_two_sided": 5049,
+      "sign_flip_perm_p_hat_plus_one_two_sided": 0.50494951,
+      "sign_flip_perm_k_exceedances_one_sided": 2510,
+      "sign_flip_perm_p_hat_plus_one_one_sided": 0.25107489,
+      "uncalibrated_srgb_pseudo_lab_max_abs_delta_b_outer_minus_inner": 2.842,
+      "bifolia_measurements": [
+        {
+          "bifolium": "D-B1_outer_control",
+          "folios": [
+            "25r",
+            "25v",
+            "32r",
+            "32v"
+          ],
+          "iiif_canvas_widths_px": [
+            2709,
+            2863,
+            2734,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 10.627,
+          "inner_sheet_face_pseudo_b": 10.523,
+          "delta_pseudo_b_outer_minus_inner": 0.104,
+          "outer_sheet_face_pseudo_L": 77.634,
+          "inner_sheet_face_pseudo_L": 77.05,
+          "delta_pseudo_L_outer_minus_inner": 0.584,
+          "same_sheet_face_abs_delta_b": 1.0756,
+          "opposite_sheet_face_abs_delta_b": 1.0756
+        },
+        {
+          "bifolium": "D-B2_control",
+          "folios": [
+            "26r",
+            "26v",
+            "31r",
+            "31v"
+          ],
+          "iiif_canvas_widths_px": [
+            2727,
+            2849,
+            2717,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 9.943,
+          "inner_sheet_face_pseudo_b": 9.659,
+          "delta_pseudo_b_outer_minus_inner": 0.284,
+          "outer_sheet_face_pseudo_L": 78.528,
+          "inner_sheet_face_pseudo_L": 77.944,
+          "delta_pseudo_L_outer_minus_inner": 0.585,
+          "same_sheet_face_abs_delta_b": 1.0602,
+          "opposite_sheet_face_abs_delta_b": 1.0602
+        },
+        {
+          "bifolium": "D-B3_candidate",
+          "folios": [
+            "27r",
+            "27v",
+            "30r",
+            "30v"
+          ],
+          "iiif_canvas_widths_px": [
+            2708,
+            2849,
+            2742,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 9.551,
+          "inner_sheet_face_pseudo_b": 10.066,
+          "delta_pseudo_b_outer_minus_inner": -0.515,
+          "outer_sheet_face_pseudo_L": 79.099,
+          "inner_sheet_face_pseudo_L": 78.086,
+          "delta_pseudo_L_outer_minus_inner": 1.013,
+          "same_sheet_face_abs_delta_b": 0.8998,
+          "opposite_sheet_face_abs_delta_b": 0.8998
+        },
+        {
+          "bifolium": "D-B4_inner_control",
+          "folios": [
+            "28r",
+            "28v",
+            "29r",
+            "29v"
+          ],
+          "iiif_canvas_widths_px": [
+            2727,
+            2885,
+            2718,
+            2876
+          ],
+          "outer_sheet_face_pseudo_b": 11.951,
+          "inner_sheet_face_pseudo_b": 13.283,
+          "delta_pseudo_b_outer_minus_inner": -1.332,
+          "outer_sheet_face_pseudo_L": 76.663,
+          "inner_sheet_face_pseudo_L": 75.306,
+          "delta_pseudo_L_outer_minus_inner": 1.357,
+          "same_sheet_face_abs_delta_b": 0.8287,
+          "opposite_sheet_face_abs_delta_b": 1.3323
+        },
+        {
+          "bifolium": "E-B1_outer_control",
+          "folios": [
+            "33r",
+            "33v",
+            "40r",
+            "40v"
+          ],
+          "iiif_canvas_widths_px": [
+            2766,
+            2871,
+            2793,
+            2882
+          ],
+          "outer_sheet_face_pseudo_b": 11.032,
+          "inner_sheet_face_pseudo_b": 10.351,
+          "delta_pseudo_b_outer_minus_inner": 0.68,
+          "outer_sheet_face_pseudo_L": 77.189,
+          "inner_sheet_face_pseudo_L": 76.997,
+          "delta_pseudo_L_outer_minus_inner": 0.192,
+          "same_sheet_face_abs_delta_b": 1.872,
+          "opposite_sheet_face_abs_delta_b": 1.872
+        },
+        {
+          "bifolium": "E-B3_candidate",
+          "folios": [
+            "35r",
+            "35v",
+            "38r",
+            "38v"
+          ],
+          "iiif_canvas_widths_px": [
+            2793,
+            2853,
+            2793,
+            2882
+          ],
+          "outer_sheet_face_pseudo_b": 11.975,
+          "inner_sheet_face_pseudo_b": 12.081,
+          "delta_pseudo_b_outer_minus_inner": -0.105,
+          "outer_sheet_face_pseudo_L": 74.864,
+          "inner_sheet_face_pseudo_L": 74.102,
+          "delta_pseudo_L_outer_minus_inner": 0.762,
+          "same_sheet_face_abs_delta_b": 1.7473,
+          "opposite_sheet_face_abs_delta_b": 1.7473
+        },
+        {
+          "bifolium": "G-B1_outer_control",
+          "folios": [
+            "49r",
+            "49v",
+            "56r",
+            "56v"
+          ],
+          "iiif_canvas_widths_px": [
+            2837,
+            2935,
+            2793,
+            2979
+          ],
+          "outer_sheet_face_pseudo_b": 12.818,
+          "inner_sheet_face_pseudo_b": 11.601,
+          "delta_pseudo_b_outer_minus_inner": 1.217,
+          "outer_sheet_face_pseudo_L": 76.589,
+          "inner_sheet_face_pseudo_L": 75.682,
+          "delta_pseudo_L_outer_minus_inner": 0.907,
+          "same_sheet_face_abs_delta_b": 1.9282,
+          "opposite_sheet_face_abs_delta_b": 1.9282
+        },
+        {
+          "bifolium": "G-B2_control",
+          "folios": [
+            "50r",
+            "50v",
+            "55r",
+            "55v"
+          ],
+          "iiif_canvas_widths_px": [
+            2840,
+            2942,
+            2793,
+            2979
+          ],
+          "outer_sheet_face_pseudo_b": 9.996,
+          "inner_sheet_face_pseudo_b": 10.848,
+          "delta_pseudo_b_outer_minus_inner": -0.852,
+          "outer_sheet_face_pseudo_L": 79.429,
+          "inner_sheet_face_pseudo_L": 76.529,
+          "delta_pseudo_L_outer_minus_inner": 2.9,
+          "same_sheet_face_abs_delta_b": 1.3825,
+          "opposite_sheet_face_abs_delta_b": 1.3825
+        },
+        {
+          "bifolium": "G-B3_candidate",
+          "folios": [
+            "51r",
+            "51v",
+            "54r",
+            "54v"
+          ],
+          "iiif_canvas_widths_px": [
+            2835,
+            2927,
+            2793,
+            2999
+          ],
+          "outer_sheet_face_pseudo_b": 12.436,
+          "inner_sheet_face_pseudo_b": 10.389,
+          "delta_pseudo_b_outer_minus_inner": 2.048,
+          "outer_sheet_face_pseudo_L": 78.722,
+          "inner_sheet_face_pseudo_L": 77.27,
+          "delta_pseudo_L_outer_minus_inner": 1.452,
+          "same_sheet_face_abs_delta_b": 2.1173,
+          "opposite_sheet_face_abs_delta_b": 2.1173
+        },
+        {
+          "bifolium": "G-B4_candidate",
+          "folios": [
+            "52r",
+            "52v",
+            "53r",
+            "53v"
+          ],
+          "iiif_canvas_widths_px": [
+            2826,
+            2935,
+            2793,
+            2940
+          ],
+          "outer_sheet_face_pseudo_b": 12.059,
+          "inner_sheet_face_pseudo_b": 14.901,
+          "delta_pseudo_b_outer_minus_inner": -2.842,
+          "outer_sheet_face_pseudo_L": 74.415,
+          "inner_sheet_face_pseudo_L": 73.274,
+          "delta_pseudo_L_outer_minus_inner": 1.14,
+          "same_sheet_face_abs_delta_b": 1.0114,
+          "opposite_sheet_face_abs_delta_b": 2.842
+        }
+      ]
+    },
+    "inner_spine_strip_only_unfiltered": {
+      "n_bifolia": 10,
+      "min_sampled_pixels_per_folio": 5193,
+      "recto_mean_pseudo_L": 77.511,
+      "verso_mean_pseudo_L": 77.837,
+      "uncalibrated_srgb_pseudo_lab_mean_same_face_abs_delta_b": 1.0612,
+      "uncalibrated_srgb_pseudo_lab_mean_opposite_face_abs_delta_b": 1.4776,
+      "uncalibrated_srgb_pseudo_lab_mean_opp_minus_same_abs_delta_b": 0.4164,
+      "uncalibrated_srgb_pseudo_lab_boot_se": 0.2741,
+      "uncalibrated_srgb_pseudo_lab_z_bifolium_cluster": 1.519,
+      "uncalibrated_srgb_pseudo_lab_ci95_opp_minus_same": [
+        -0.0223,
+        1.0187
+      ],
+      "sign_flip_perm_b_trials": 10000,
+      "sign_flip_perm_k_exceedances_two_sided": 2232,
+      "sign_flip_perm_p_hat_plus_one_two_sided": 0.22327767,
+      "sign_flip_perm_k_exceedances_one_sided": 1138,
+      "sign_flip_perm_p_hat_plus_one_one_sided": 0.11388861,
+      "uncalibrated_srgb_pseudo_lab_max_abs_delta_b_outer_minus_inner": 3.36,
+      "bifolia_measurements": [
+        {
+          "bifolium": "D-B1_outer_control",
+          "folios": [
+            "25r",
+            "25v",
+            "32r",
+            "32v"
+          ],
+          "iiif_canvas_widths_px": [
+            2709,
+            2863,
+            2734,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 10.179,
+          "inner_sheet_face_pseudo_b": 9.88,
+          "delta_pseudo_b_outer_minus_inner": 0.299,
+          "outer_sheet_face_pseudo_L": 78.532,
+          "inner_sheet_face_pseudo_L": 77.809,
+          "delta_pseudo_L_outer_minus_inner": 0.723,
+          "same_sheet_face_abs_delta_b": 0.7997,
+          "opposite_sheet_face_abs_delta_b": 0.5793
+        },
+        {
+          "bifolium": "D-B2_control",
+          "folios": [
+            "26r",
+            "26v",
+            "31r",
+            "31v"
+          ],
+          "iiif_canvas_widths_px": [
+            2727,
+            2849,
+            2717,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 9.305,
+          "inner_sheet_face_pseudo_b": 8.729,
+          "delta_pseudo_b_outer_minus_inner": 0.576,
+          "outer_sheet_face_pseudo_L": 79.476,
+          "inner_sheet_face_pseudo_L": 78.511,
+          "delta_pseudo_L_outer_minus_inner": 0.964,
+          "same_sheet_face_abs_delta_b": 0.4654,
+          "opposite_sheet_face_abs_delta_b": 0.5764
+        },
+        {
+          "bifolium": "D-B3_candidate",
+          "folios": [
+            "27r",
+            "27v",
+            "30r",
+            "30v"
+          ],
+          "iiif_canvas_widths_px": [
+            2708,
+            2849,
+            2742,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 9.035,
+          "inner_sheet_face_pseudo_b": 9.229,
+          "delta_pseudo_b_outer_minus_inner": -0.194,
+          "outer_sheet_face_pseudo_L": 80.202,
+          "inner_sheet_face_pseudo_L": 79.088,
+          "delta_pseudo_L_outer_minus_inner": 1.114,
+          "same_sheet_face_abs_delta_b": 0.4166,
+          "opposite_sheet_face_abs_delta_b": 0.1941
+        },
+        {
+          "bifolium": "D-B4_inner_control",
+          "folios": [
+            "28r",
+            "28v",
+            "29r",
+            "29v"
+          ],
+          "iiif_canvas_widths_px": [
+            2727,
+            2885,
+            2718,
+            2876
+          ],
+          "outer_sheet_face_pseudo_b": 11.347,
+          "inner_sheet_face_pseudo_b": 12.961,
+          "delta_pseudo_b_outer_minus_inner": -1.614,
+          "outer_sheet_face_pseudo_L": 77.929,
+          "inner_sheet_face_pseudo_L": 76.299,
+          "delta_pseudo_L_outer_minus_inner": 1.63,
+          "same_sheet_face_abs_delta_b": 0.8924,
+          "opposite_sheet_face_abs_delta_b": 1.6136
+        },
+        {
+          "bifolium": "E-B1_outer_control",
+          "folios": [
+            "33r",
+            "33v",
+            "40r",
+            "40v"
+          ],
+          "iiif_canvas_widths_px": [
+            2766,
+            2871,
+            2793,
+            2882
+          ],
+          "outer_sheet_face_pseudo_b": 10.319,
+          "inner_sheet_face_pseudo_b": 9.391,
+          "delta_pseudo_b_outer_minus_inner": 0.927,
+          "outer_sheet_face_pseudo_L": 77.791,
+          "inner_sheet_face_pseudo_L": 78.144,
+          "delta_pseudo_L_outer_minus_inner": -0.353,
+          "same_sheet_face_abs_delta_b": 1.7498,
+          "opposite_sheet_face_abs_delta_b": 1.7498
+        },
+        {
+          "bifolium": "E-B3_candidate",
+          "folios": [
+            "35r",
+            "35v",
+            "38r",
+            "38v"
+          ],
+          "iiif_canvas_widths_px": [
+            2793,
+            2853,
+            2793,
+            2882
+          ],
+          "outer_sheet_face_pseudo_b": 11.452,
+          "inner_sheet_face_pseudo_b": 11.379,
+          "delta_pseudo_b_outer_minus_inner": 0.073,
+          "outer_sheet_face_pseudo_L": 75.455,
+          "inner_sheet_face_pseudo_L": 74.66,
+          "delta_pseudo_L_outer_minus_inner": 0.794,
+          "same_sheet_face_abs_delta_b": 0.9203,
+          "opposite_sheet_face_abs_delta_b": 0.9203
+        },
+        {
+          "bifolium": "G-B1_outer_control",
+          "folios": [
+            "49r",
+            "49v",
+            "56r",
+            "56v"
+          ],
+          "iiif_canvas_widths_px": [
+            2837,
+            2935,
+            2793,
+            2979
+          ],
+          "outer_sheet_face_pseudo_b": 11.78,
+          "inner_sheet_face_pseudo_b": 10.527,
+          "delta_pseudo_b_outer_minus_inner": 1.253,
+          "outer_sheet_face_pseudo_L": 77.848,
+          "inner_sheet_face_pseudo_L": 76.415,
+          "delta_pseudo_L_outer_minus_inner": 1.433,
+          "same_sheet_face_abs_delta_b": 1.7144,
+          "opposite_sheet_face_abs_delta_b": 1.7144
+        },
+        {
+          "bifolium": "G-B2_control",
+          "folios": [
+            "50r",
+            "50v",
+            "55r",
+            "55v"
+          ],
+          "iiif_canvas_widths_px": [
+            2840,
+            2942,
+            2793,
+            2979
+          ],
+          "outer_sheet_face_pseudo_b": 9.15,
+          "inner_sheet_face_pseudo_b": 9.5,
+          "delta_pseudo_b_outer_minus_inner": -0.349,
+          "outer_sheet_face_pseudo_L": 80.543,
+          "inner_sheet_face_pseudo_L": 77.79,
+          "delta_pseudo_L_outer_minus_inner": 2.753,
+          "same_sheet_face_abs_delta_b": 1.968,
+          "opposite_sheet_face_abs_delta_b": 1.968
+        },
+        {
+          "bifolium": "G-B3_candidate",
+          "folios": [
+            "51r",
+            "51v",
+            "54r",
+            "54v"
+          ],
+          "iiif_canvas_widths_px": [
+            2835,
+            2927,
+            2793,
+            2999
+          ],
+          "outer_sheet_face_pseudo_b": 11.712,
+          "inner_sheet_face_pseudo_b": 9.612,
+          "delta_pseudo_b_outer_minus_inner": 2.1,
+          "outer_sheet_face_pseudo_L": 79.672,
+          "inner_sheet_face_pseudo_L": 78.096,
+          "delta_pseudo_L_outer_minus_inner": 1.576,
+          "same_sheet_face_abs_delta_b": 1.0373,
+          "opposite_sheet_face_abs_delta_b": 2.1005
+        },
+        {
+          "bifolium": "G-B4_candidate",
+          "folios": [
+            "52r",
+            "52v",
+            "53r",
+            "53v"
+          ],
+          "iiif_canvas_widths_px": [
+            2826,
+            2935,
+            2793,
+            2940
+          ],
+          "outer_sheet_face_pseudo_b": 11.438,
+          "inner_sheet_face_pseudo_b": 14.798,
+          "delta_pseudo_b_outer_minus_inner": -3.36,
+          "outer_sheet_face_pseudo_L": 75.071,
+          "inner_sheet_face_pseudo_L": 74.141,
+          "delta_pseudo_L_outer_minus_inner": 0.931,
+          "same_sheet_face_abs_delta_b": 0.6482,
+          "opposite_sheet_face_abs_delta_b": 3.3598
+        }
+      ]
+    },
+    "outer_margin_strip_control_unfiltered": {
+      "n_bifolia": 10,
+      "min_sampled_pixels_per_folio": 2141,
+      "recto_mean_pseudo_L": 73.913,
+      "verso_mean_pseudo_L": 73.343,
+      "uncalibrated_srgb_pseudo_lab_mean_same_face_abs_delta_b": 1.662,
+      "uncalibrated_srgb_pseudo_lab_mean_opposite_face_abs_delta_b": 1.1501,
+      "uncalibrated_srgb_pseudo_lab_mean_opp_minus_same_abs_delta_b": -0.5119,
+      "uncalibrated_srgb_pseudo_lab_boot_se": 0.2586,
+      "uncalibrated_srgb_pseudo_lab_z_bifolium_cluster": -1.98,
+      "uncalibrated_srgb_pseudo_lab_ci95_opp_minus_same": [
+        -1.0789,
+        -0.0858
+      ],
+      "sign_flip_perm_b_trials": 10000,
+      "sign_flip_perm_k_exceedances_two_sided": 685,
+      "sign_flip_perm_p_hat_plus_one_two_sided": 0.06859314,
+      "sign_flip_perm_k_exceedances_one_sided": 9699,
+      "sign_flip_perm_p_hat_plus_one_one_sided": 0.96990301,
+      "uncalibrated_srgb_pseudo_lab_max_abs_delta_b_outer_minus_inner": 3.803,
+      "bifolia_measurements": [
+        {
+          "bifolium": "D-B1_outer_control",
+          "folios": [
+            "25r",
+            "25v",
+            "32r",
+            "32v"
+          ],
+          "iiif_canvas_widths_px": [
+            2709,
+            2863,
+            2734,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 14.612,
+          "inner_sheet_face_pseudo_b": 14.572,
+          "delta_pseudo_b_outer_minus_inner": 0.041,
+          "outer_sheet_face_pseudo_L": 72.689,
+          "inner_sheet_face_pseudo_L": 72.579,
+          "delta_pseudo_L_outer_minus_inner": 0.109,
+          "same_sheet_face_abs_delta_b": 1.7013,
+          "opposite_sheet_face_abs_delta_b": 1.7013
+        },
+        {
+          "bifolium": "D-B2_control",
+          "folios": [
+            "26r",
+            "26v",
+            "31r",
+            "31v"
+          ],
+          "iiif_canvas_widths_px": [
+            2727,
+            2849,
+            2717,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 14.937,
+          "inner_sheet_face_pseudo_b": 14.877,
+          "delta_pseudo_b_outer_minus_inner": 0.06,
+          "outer_sheet_face_pseudo_L": 72.823,
+          "inner_sheet_face_pseudo_L": 72.909,
+          "delta_pseudo_L_outer_minus_inner": -0.086,
+          "same_sheet_face_abs_delta_b": 1.1335,
+          "opposite_sheet_face_abs_delta_b": 0.4919
+        },
+        {
+          "bifolium": "D-B3_candidate",
+          "folios": [
+            "27r",
+            "27v",
+            "30r",
+            "30v"
+          ],
+          "iiif_canvas_widths_px": [
+            2708,
+            2849,
+            2742,
+            2849
+          ],
+          "outer_sheet_face_pseudo_b": 14.25,
+          "inner_sheet_face_pseudo_b": 15.132,
+          "delta_pseudo_b_outer_minus_inner": -0.882,
+          "outer_sheet_face_pseudo_L": 73.287,
+          "inner_sheet_face_pseudo_L": 72.471,
+          "delta_pseudo_L_outer_minus_inner": 0.816,
+          "same_sheet_face_abs_delta_b": 1.2254,
+          "opposite_sheet_face_abs_delta_b": 0.9343
+        },
+        {
+          "bifolium": "D-B4_inner_control",
+          "folios": [
+            "28r",
+            "28v",
+            "29r",
+            "29v"
+          ],
+          "iiif_canvas_widths_px": [
+            2727,
+            2885,
+            2718,
+            2876
+          ],
+          "outer_sheet_face_pseudo_b": 16.308,
+          "inner_sheet_face_pseudo_b": 15.677,
+          "delta_pseudo_b_outer_minus_inner": 0.631,
+          "outer_sheet_face_pseudo_L": 72.827,
+          "inner_sheet_face_pseudo_L": 72.031,
+          "delta_pseudo_L_outer_minus_inner": 0.796,
+          "same_sheet_face_abs_delta_b": 1.1437,
+          "opposite_sheet_face_abs_delta_b": 1.1437
+        },
+        {
+          "bifolium": "E-B1_outer_control",
+          "folios": [
+            "33r",
+            "33v",
+            "40r",
+            "40v"
+          ],
+          "iiif_canvas_widths_px": [
+            2766,
+            2871,
+            2793,
+            2882
+          ],
+          "outer_sheet_face_pseudo_b": 15.536,
+          "inner_sheet_face_pseudo_b": 14.544,
+          "delta_pseudo_b_outer_minus_inner": 0.992,
+          "outer_sheet_face_pseudo_L": 73.225,
+          "inner_sheet_face_pseudo_L": 73.518,
+          "delta_pseudo_L_outer_minus_inner": -0.293,
+          "same_sheet_face_abs_delta_b": 0.9267,
+          "opposite_sheet_face_abs_delta_b": 0.9921
+        },
+        {
+          "bifolium": "E-B3_candidate",
+          "folios": [
+            "35r",
+            "35v",
+            "38r",
+            "38v"
+          ],
+          "iiif_canvas_widths_px": [
+            2793,
+            2853,
+            2793,
+            2882
+          ],
+          "outer_sheet_face_pseudo_b": 15.167,
+          "inner_sheet_face_pseudo_b": 15.401,
+          "delta_pseudo_b_outer_minus_inner": -0.234,
+          "outer_sheet_face_pseudo_L": 73.115,
+          "inner_sheet_face_pseudo_L": 73.904,
+          "delta_pseudo_L_outer_minus_inner": -0.789,
+          "same_sheet_face_abs_delta_b": 0.836,
+          "opposite_sheet_face_abs_delta_b": 0.2337
+        },
+        {
+          "bifolium": "G-B1_outer_control",
+          "folios": [
+            "49r",
+            "49v",
+            "56r",
+            "56v"
+          ],
+          "iiif_canvas_widths_px": [
+            2837,
+            2935,
+            2793,
+            2979
+          ],
+          "outer_sheet_face_pseudo_b": 16.114,
+          "inner_sheet_face_pseudo_b": 15.659,
+          "delta_pseudo_b_outer_minus_inner": 0.456,
+          "outer_sheet_face_pseudo_L": 73.299,
+          "inner_sheet_face_pseudo_L": 75.02,
+          "delta_pseudo_L_outer_minus_inner": -1.721,
+          "same_sheet_face_abs_delta_b": 2.0323,
+          "opposite_sheet_face_abs_delta_b": 0.6391
+        },
+        {
+          "bifolium": "G-B2_control",
+          "folios": [
+            "50r",
+            "50v",
+            "55r",
+            "55v"
+          ],
+          "iiif_canvas_widths_px": [
+            2840,
+            2942,
+            2793,
+            2979
+          ],
+          "outer_sheet_face_pseudo_b": 13.774,
+          "inner_sheet_face_pseudo_b": 14.208,
+          "delta_pseudo_b_outer_minus_inner": -0.433,
+          "outer_sheet_face_pseudo_L": 75.612,
+          "inner_sheet_face_pseudo_L": 74.661,
+          "delta_pseudo_L_outer_minus_inner": 0.951,
+          "same_sheet_face_abs_delta_b": 0.6249,
+          "opposite_sheet_face_abs_delta_b": 0.4335
+        },
+        {
+          "bifolium": "G-B3_candidate",
+          "folios": [
+            "51r",
+            "51v",
+            "54r",
+            "54v"
+          ],
+          "iiif_canvas_widths_px": [
+            2835,
+            2927,
+            2793,
+            2999
+          ],
+          "outer_sheet_face_pseudo_b": 16.307,
+          "inner_sheet_face_pseudo_b": 12.504,
+          "delta_pseudo_b_outer_minus_inner": 3.803,
+          "outer_sheet_face_pseudo_L": 76.451,
+          "inner_sheet_face_pseudo_L": 76.261,
+          "delta_pseudo_L_outer_minus_inner": 0.19,
+          "same_sheet_face_abs_delta_b": 3.3593,
+          "opposite_sheet_face_abs_delta_b": 3.8029
+        },
+        {
+          "bifolium": "G-B4_candidate",
+          "folios": [
+            "52r",
+            "52v",
+            "53r",
+            "53v"
+          ],
+          "iiif_canvas_widths_px": [
+            2826,
+            2935,
+            2793,
+            2940
+          ],
+          "outer_sheet_face_pseudo_b": 15.062,
+          "inner_sheet_face_pseudo_b": 14.507,
+          "delta_pseudo_b_outer_minus_inner": 0.555,
+          "outer_sheet_face_pseudo_L": 72.62,
+          "inner_sheet_face_pseudo_L": 73.262,
+          "delta_pseudo_L_outer_minus_inner": -0.642,
+          "same_sheet_face_abs_delta_b": 3.6372,
+          "opposite_sheet_face_abs_delta_b": 1.1287
+        }
+      ]
+    },
+    "sensitivity_legacy_chroma_filtered_r_minus_b_ge_12": {
+      "mean_same_face_abs_delta_b": 1.3461,
+      "mean_opposite_face_abs_delta_b": 1.6059,
+      "mean_opp_minus_same_abs_delta_b": 0.2598,
+      "ci95_opp_minus_same": [
+        0.0,
+        0.6577
+      ],
+      "sign_flip_perm_p_hat_plus_one_two_sided": 0.25377462
+    }
+  },
+  "staged_iiif_inventory_accounting": {
+    "staged_full_folio_scans_total": 48,
+    "directly_opened_full_folio_scans_count": 42,
+    "unused_staged_context_full_folio_scans": [
+      "scans/f11v_1600w.jpg",
+      "scans/f23v_1600w.jpg",
+      "scans/f42r_1600w.jpg",
+      "scans/f57r_1600w.jpg",
+      "scans/f66v_1600w.jpg",
+      "scans/f76r_1600w.jpg"
+    ],
+    "staged_detail_crops_total": 8,
+    "directly_opened_detail_crops_count": 6,
+    "unused_staged_context_detail_crops": [
+      "scans/crop_f66r_left_key_column.jpg",
+      "scans/crop_f76r_right_margin_m.jpg"
+    ],
+    "unused_staging_rationale": "Full-folio companions of Plate 1/2 detail crops (f11v, f42r, f57r, f66v, f76r), exploratory folio f23v, and two supplementary margin crops (f66r column, f76r right margin) were staged during initial survey and retained read-only with consumed_by_phases=[] in dependency_inventory_all_inputs.json."
+  },
+  "generated_artifact_plates": [
+    "figures/plate1_m_iin_obstacle_and_margin_contractions.jpg",
+    "figures/plate2_f57v_f66r_reconstructed_key_spread_and_f49v.jpg",
+    "figures/plate3_waney_fore_edges_and_bifolium_codicology.jpg"
+  ]
+}

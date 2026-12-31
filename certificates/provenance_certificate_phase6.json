@@ -1,0 +1,254 @@
+{
+  "schema": "scubarc.provenance_certificate.v1",
+  "scope_boundary": "Verifies deterministic numerical reproduction from SHA-256-locked input files only; does NOT certify physical, codicological, historical, or linguistic interpretations.",
+  "passed": true,
+  "n_errors": 0,
+  "errors": [],
+  "parser_script": "src/voynich_phase6_hardening_engine.py",
+  "parser_sha256": "0bfb2edcc4dfc17448d6fa879f9e06a6bd6f20bcb140d0eac451935edad3dd1c",
+  "metrics_json": "data/phase6_referee_hardening_metrics.json",
+  "metrics_sha256": "031257fb19bd1600a4b96b3daa118f457511a979bef0502f7112542bf1f41245",
+  "n_claims_verified": 40,
+  "verified_claims": [
+    {
+      "label": "VT0e Takahashi EVA LTR/RTL edge MI ratio x",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.ltr_over_rtl_edge_ratio_x",
+      "verified_value": 21.27
+    },
+    {
+      "label": "VT0e Takahashi EVA line-break retention pct",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.line_break_retention_pct",
+      "verified_value": 4.72
+    },
+    {
+      "label": "VT0e Takahashi EVA line-final -m enrichment ratio x",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.eol_flourish_enrichment_x",
+      "verified_value": 17.91
+    },
+    {
+      "label": "VT0e Takahashi EVA line-final -m to interior -iin stem cosine",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.eol_flourish_to_interior_iin_cosine",
+      "verified_value": 0.90875
+    },
+    {
+      "label": "VT0e Takahashi EVA pure single-scribe bound vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.pure_scribe_singulion_vs_bound_perm_p_hat_plus_one",
+      "verified_value": 9.999e-05
+    },
+    {
+      "label": "VT0e Takahashi EVA pooled unclustered particle/qo- blocking Z-score",
+      "dataset_id": "VT0e-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.VT0e_Takahashi_EVA.pooled_iid_complementary_blocking_z_sigma",
+      "verified_value": 13.53
+    },
+    {
+      "label": "GC2a v101 raw pre-filter candidate tokens across all loci",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.v101_token_filtering_and_hand_mapping_audit.raw_pre_filter_candidate_tokens",
+      "verified_value": 40701
+    },
+    {
+      "label": "GC2a v101 dropped uncertain or extended-escape tokens across all loci",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.v101_token_filtering_and_hand_mapping_audit.dropped_tokens_total",
+      "verified_value": 595
+    },
+    {
+      "label": "GC2a v101 surviving clean paragraph tokens",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.v101_token_filtering_and_hand_mapping_audit.paragraph_loci_token_accounting.surviving_paragraph_tokens",
+      "verified_value": 36239
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 hapax type pct",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.hapax_type_pct",
+      "verified_value": 69.93
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 intra-token consonant asymmetry index",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.intra_token_sonority_diode",
+      "verified_value": 0.7575
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 LTR/RTL edge MI ratio x",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.ltr_over_rtl_edge_ratio_x",
+      "verified_value": 21.07
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 line-break retention pct",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.line_break_retention_pct",
+      "verified_value": 6.11
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 line-final p enrichment ratio x",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.eol_flourish_enrichment_x",
+      "verified_value": 18.65
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 line-final p to interior m stem cosine",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.eol_flourish_to_interior_iin_cosine",
+      "verified_value": 0.90759
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 pure single-scribe bound vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.pure_scribe_singulion_vs_bound_perm_p_hat_plus_one",
+      "verified_value": 9.999e-05
+    },
+    {
+      "label": "GC2a Native Non-EVA v101 pooled unclustered particle/4o- blocking Z-score",
+      "dataset_id": "GC2a-n.txt",
+      "metric_dot_path": "pillar1_triple_transliteration_replication.GC2a_Claston_Native_v101.pooled_iid_complementary_blocking_z_sigma",
+      "verified_value": 14.23
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated non-EOL particle rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_particle_rate",
+      "verified_value": 0.09338
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated top-line pedestal rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_top_line_pedestal_rate",
+      "verified_value": 0.36312
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated line-final -m given (-iin or -m) rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_eol_m_given_N_rate",
+      "verified_value": 0.48124
+    },
+    {
+      "label": "50/50 Train Quires A,C,E,G,I,K,M,O,S estimated interior -m given (-iin or -m) rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.learned_train_parameters_only.p_interior_m_given_N_rate",
+      "verified_value": 0.0865
+    },
+    {
+      "label": "50/50 Holdout Quires B,D,F,H,J,L,N,Q,T paragraph tokens",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.n_paragraph_tokens",
+      "verified_value": 18632
+    },
+    {
+      "label": "50/50 Holdout Quires line-final -m to interior -iin stem cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.eol_flourish_to_interior_iin_cosine",
+      "verified_value": 0.89637
+    },
+    {
+      "label": "50/50 Holdout Quires pooled unclustered particle/qo- blocking Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.pooled_iid_complementary_blocking_z_sigma",
+      "verified_value": 9.79
+    },
+    {
+      "label": "50/50 Holdout Quires pure single-scribe (B,T) bound vs inner-spread one-sided 10k-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_quires_ground_truth.pure_scribe_singulion_vs_bound_perm_p_hat_plus_one",
+      "verified_value": 0.01609839
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator hapax pct mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.2_hapax_pct.mean",
+      "verified_value": 69.6939
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator consonant asymmetry mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.4_sonority_diode.mean",
+      "verified_value": 0.7065
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator line-final -m enrichment x mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.7_eol_m_enrichment_x.mean",
+      "verified_value": 9.0115
+    },
+    {
+      "label": "200-Seed holdout-conditioned 6-slot generator particle before qo- pct mean",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.holdout_conditioned_generator_200seed_out_of_sample_ci95.10b_particle_before_qo_pct.mean",
+      "verified_value": 2.4792
+    },
+    {
+      "label": "50/50 Holdout out-of-sample informative 95% CI hits count (out of 11 empirical tests)",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.out_of_sample_scoreboard_audit.n_informative_ci95_hits",
+      "verified_value": 3
+    },
+    {
+      "label": "50/50 Holdout out-of-sample 95% CI misses count (out of 11 empirical tests)",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar2_strict_50_50_quire_holdout_and_200seed_mc.out_of_sample_scoreboard_audit.n_ci95_misses",
+      "verified_value": 7
+    },
+    {
+      "label": "H01 pure-scribe bound vs inner-spread two-sided Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H01_pure_scribe_bound_minus_inner_spread_jsd.p_holm_fwer",
+      "verified_value": 0.00179982
+    },
+    {
+      "label": "H02 pure-scribe outer-face vs inner-spread two-sided Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H02_pure_scribe_outer_minus_inner_spread_jsd.p_holm_fwer",
+      "verified_value": 0.1679832
+    },
+    {
+      "label": "H02 pure-scribe outer-face vs inner-spread two-sided BH FDR adjusted q",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H02_pure_scribe_outer_minus_inner_spread_jsd.q_bh_fdr",
+      "verified_value": 0.05168714
+    },
+    {
+      "label": "H03 folio-clustered intra-line LTR minus RTL edge MI bootstrap Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H03_intra_line_ltr_minus_rtl_edge_mi.z_cluster",
+      "verified_value": 24.948
+    },
+    {
+      "label": "H06 folio-clustered full-codex particle vs qo- blocking bootstrap Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H06_particle_vs_qo_blocking_full_codex.z_cluster",
+      "verified_value": 15.152
+    },
+    {
+      "label": "H08 within-folio pre-obstacle minus midline -m stratified 10k-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H08_pre_drawing_obstacle_minus_midline_m_rate.p_hat_plus_one",
+      "verified_value": 0.00129987
+    },
+    {
+      "label": "H08 within-folio pre-obstacle minus midline -m Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H08_pre_drawing_obstacle_minus_midline_m_rate.p_holm_fwer",
+      "verified_value": 0.00779922
+    },
+    {
+      "label": "H11 folio-permutation rare-label same-singulion routing Holm FWER adjusted p",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H11_rare_label_routing_same_singulion.p_holm_fwer",
+      "verified_value": 0.00479952
+    },
+    {
+      "label": "H16 Phase-7 uncalibrated sRGB pseudo-Lab bifolia two-sided 10k-perm plus-one p-hat",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "pillar3_cluster_robust_and_multiplicity_inference.tests_by_id.H16_phase7_uncalibrated_srgb_pseudo_lab_bifolia_null.p_hat_plus_one",
+      "verified_value": 0.50494951
+    }
+  ]
+}

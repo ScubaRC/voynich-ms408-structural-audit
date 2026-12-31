@@ -1,0 +1,144 @@
+{
+  "claims": [
+    {
+      "label": "Line-start p- enrichment ratio x",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.line_start_char_enrichment_x.p",
+      "claimed_value": 17.646,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Line-start t- enrichment ratio x",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.line_start_char_enrichment_x.t",
+      "claimed_value": 5.071,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Line-start y- enrichment ratio x",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.line_start_char_enrichment_x.y",
+      "claimed_value": 4.293,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Line-start t- vs bare interior 0- stem cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.line_initial_allograph_decoder.line_start_t-.best_cosine",
+      "claimed_value": 0.6143,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Interior N (-iin) vs m context-frame cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.high_similarity_interior_allograph_pairs.0.context_frame_cosine",
+      "claimed_value": 0.9831,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Interior ch (C) vs sh (S) context-frame cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.high_similarity_interior_allograph_pairs.1.context_frame_cosine",
+      "claimed_value": 0.9683,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Interior k vs t context-frame cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.high_similarity_interior_allograph_pairs.2.context_frame_cosine",
+      "claimed_value": 0.9474,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Interior p vs f context-frame cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.high_similarity_interior_allograph_pairs.3.context_frame_cosine",
+      "claimed_value": 0.9457,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Interior l vs r context-frame cosine",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.high_similarity_interior_allograph_pairs.4.context_frame_cosine",
+      "claimed_value": 0.9046,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Connected grapheme classes at context-frame cosine >= 0.72",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontA_complete_allograph_and_alphabet_solution.irreducible_equivalence_classes_cos0p72.n_irreducible_classes",
+      "claimed_value": 15,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Dante pg1012 syllabified 33k units distinct syllable types",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "frontB_syllabic_zodiac_and_herbal_crib_gauntlet.token_vs_spoken_syllable_comparison.italian_spoken_syllables_34k.distinct_unit_types",
+      "claimed_value": 1240,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Dante pg1012 syllabified units intra-unit consonant asymmetry index",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "frontB_syllabic_zodiac_and_herbal_crib_gauntlet.token_vs_spoken_syllable_comparison.italian_spoken_syllables_34k.intra_unit_consonant_diode",
+      "claimed_value": 0.8091,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Held-out 3-token to 3-syllable Dante pg1012 word hits",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "frontB_syllabic_zodiac_and_herbal_crib_gauntlet.multi_token_syllabic_decipherment_test.heldout_3token_to_3syll_word_hits_real_sequential",
+      "claimed_value": 8,
+      "rel_tol": 1e-05
+    },
+    {
+      "label": "Zodiac once-only unique label types pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontB_syllabic_zodiac_and_herbal_crib_gauntlet.zodiac_medallion_crib_audit.unique_once_only_zodiac_label_pct",
+      "claimed_value": 89.96,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Voynich Herbal opening word recurs on same page pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontB_syllabic_zodiac_and_herbal_crib_gauntlet.herbal_129folio_plant_name_and_topic_test.voynich_129_herbal_pages_dearmored.opening_word_recurs_on_same_page_pct",
+      "claimed_value": 3.23,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "Dante pg1012 equal-length page opening word recurs pct",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "frontB_syllabic_zodiac_and_herbal_crib_gauntlet.herbal_129folio_plant_name_and_topic_test.dante_italian_equal_length_pages.opening_word_recurs_on_same_page_pct",
+      "claimed_value": 33.87,
+      "rel_tol": 0.001
+    },
+    {
+      "label": "In-sample calibrated 6-slot splice generator 6-slot template fit rate",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontC_calibrated_insample_6slot_splice_generator.insample_generator_metrics.3_monotone_6slot_waist_fit",
+      "claimed_value": 0.8757,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "In-sample calibrated 6-slot splice generator hapax type ratio",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontC_calibrated_insample_6slot_splice_generator.insample_generator_metrics.2_hapax_type_ratio",
+      "claimed_value": 0.775682,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "In-sample calibrated 6-slot splice generator intra-line LTR edge MI bits",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontC_calibrated_insample_6slot_splice_generator.insample_generator_metrics.5_mi_edge_ltr_bits",
+      "claimed_value": 0.148895,
+      "rel_tol": 0.0001
+    },
+    {
+      "label": "In-sample calibrated 6-slot splice generator line-final -m enrichment ratio x",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "frontC_calibrated_insample_6slot_splice_generator.insample_generator_metrics.7_eol_m_enrichment_x",
+      "claimed_value": 23.49671,
+      "rel_tol": 0.0001
+    }
+  ]
+}

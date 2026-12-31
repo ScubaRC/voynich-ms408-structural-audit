@@ -1,0 +1,1592 @@
+{
+  "target1_key_apparatus_forensics": {
+    "f49v_26line_margin_key_test": {
+      "n_paired_lines": 26,
+      "margin_key_sequence": [
+        "f",
+        "o",
+        "r",
+        "y",
+        "e",
+        "@140;",
+        "k",
+        "s",
+        "p",
+        "o",
+        "@192;",
+        "y",
+        "e",
+        "@140;",
+        "@164;",
+        "p",
+        "o",
+        "@192;",
+        "y",
+        "e",
+        "@140;",
+        "d",
+        "y",
+        "e",
+        "k",
+        "y"
+      ],
+      "repeating_6char_motif_detected": "[f/p] - o - [r/@192;] - y - e - @140;",
+      "acrostic_exact_line_initial_matches": 1,
+      "same_key_lines_mean_jsd": 0.80047,
+      "diff_key_lines_mean_jsd": 0.81223,
+      "polyalphabetic_line_key_delta_jsd": 0.01176,
+      "polyalphabetic_5000perm_p_value": 0.30174
+    },
+    "f57v_68symbol_wheel_and_f66r_column": {
+      "f57v_ring3_total_symbols": 68,
+      "f57v_ring3_period": "4 quarters x 17 symbols = 68",
+      "f57v_quarter_to_quarter_allograph_swaps": [
+        {
+          "slot_1based": 9,
+          "quarters_1_to_4": [
+            "f",
+            "f",
+            "p",
+            "p"
+          ]
+        },
+        {
+          "slot_1based": 16,
+          "quarters_1_to_4": [
+            "I",
+            "c",
+            "c",
+            "c"
+          ]
+        }
+      ],
+      "f66r_margin_index_words_count": 15,
+      "f66r_margin_index_words": [
+        "rary",
+        "rals",
+        "qor",
+        "dary",
+        "ykeol",
+        "saly",
+        "salf",
+        "fary",
+        "qotesy",
+        "ykaly",
+        "doly",
+        "saiin",
+        "qokal",
+        "qolsa",
+        "raral"
+      ],
+      "f66r_margin_single_chars_count": 30,
+      "f66r_paragraph_count": 1,
+      "f66r_paragraph_line_count": 32
+    },
+    "f76r_quire_M_paragraph_key_column": {
+      "margin_9_letters": [
+        "s",
+        "d",
+        "q",
+        "s",
+        "o",
+        "l",
+        "k",
+        "r",
+        "s"
+      ],
+      "n_paragraphs_on_f76r": 1,
+      "paragraph_alignment_table": [
+        {
+          "para_idx": 1,
+          "margin_char": "s",
+          "para_first_word": "potCokor",
+          "n_words": 560
+        }
+      ]
+    }
+  },
+  "target2_quire_M_balneological_entity_tracking": {
+    "total_quire_M_pages": 20,
+    "distinct_quire_M_nymph_pipe_labels": 107,
+    "quire_M_total_prose_tokens": 6753,
+    "rare_entity_local_binding_in_quire_M": {
+      "n_rare_label_events_1_to_15_hits": 34,
+      "same_page_observed": 7,
+      "same_page_expected": 6.923,
+      "same_page_enrichment_x": 1.011,
+      "same_page_z_sigma": 0.029,
+      "same_singulion_spread_observed": 21,
+      "same_singulion_spread_expected": 22.453,
+      "same_singulion_enrichment_x": 0.935,
+      "same_singulion_z_sigma": -0.307,
+      "concrete_local_nymph_citations": [
+        {
+          "label_folio": "f75v",
+          "bifolium": "1",
+          "nymph_label": "daldy",
+          "quire_M_total_prose_hits": 4,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f75v",
+          "bifolium": "1",
+          "nymph_label": "ory",
+          "quire_M_total_prose_hits": 7,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f75v",
+          "bifolium": "1",
+          "nymph_label": "lCy",
+          "quire_M_total_prose_hits": 6,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f75v",
+          "bifolium": "1",
+          "nymph_label": "daldy",
+          "quire_M_total_prose_hits": 4,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f75v",
+          "bifolium": "1",
+          "nymph_label": "ykedy",
+          "quire_M_total_prose_hits": 5,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 2
+        },
+        {
+          "label_folio": "f75v",
+          "bifolium": "1",
+          "nymph_label": "olol",
+          "quire_M_total_prose_hits": 9,
+          "same_page_hits": 2,
+          "same_singulion_spread_hits": 2
+        },
+        {
+          "label_folio": "f75v",
+          "bifolium": "1",
+          "nymph_label": "ytedy",
+          "quire_M_total_prose_hits": 7,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f78r",
+          "bifolium": "4",
+          "nymph_label": "okCdy",
+          "quire_M_total_prose_hits": 15,
+          "same_page_hits": 1,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f80r",
+          "bifolium": "5",
+          "nymph_label": "okaly",
+          "quire_M_total_prose_hits": 6,
+          "same_page_hits": 1,
+          "same_singulion_spread_hits": 0
+        },
+        {
+          "label_folio": "f80r",
+          "bifolium": "5",
+          "nymph_label": "opor",
+          "quire_M_total_prose_hits": 2,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f80r",
+          "bifolium": "5",
+          "nymph_label": "okan",
+          "quire_M_total_prose_hits": 4,
+          "same_page_hits": 1,
+          "same_singulion_spread_hits": 1
+        },
+        {
+          "label_folio": "f81v",
+          "bifolium": "4",
+          "nymph_label": "olkal",
+          "quire_M_total_prose_hits": 5,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 2
+        },
+        {
+          "label_folio": "f82r",
+          "bifolium": "3",
+          "nymph_label": "olaN",
+          "quire_M_total_prose_hits": 9,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 2
+        },
+        {
+          "label_folio": "f82v",
+          "bifolium": "3",
+          "nymph_label": "okoldy",
+          "quire_M_total_prose_hits": 2,
+          "same_page_hits": 1,
+          "same_singulion_spread_hits": 0
+        },
+        {
+          "label_folio": "f82v",
+          "bifolium": "3",
+          "nymph_label": "olkol",
+          "quire_M_total_prose_hits": 2,
+          "same_page_hits": 1,
+          "same_singulion_spread_hits": 0
+        },
+        {
+          "label_folio": "f83v",
+          "bifolium": "2",
+          "nymph_label": "okCdy",
+          "quire_M_total_prose_hits": 15,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 4
+        },
+        {
+          "label_folio": "f84r",
+          "bifolium": "1",
+          "nymph_label": "loly",
+          "quire_M_total_prose_hits": 5,
+          "same_page_hits": 0,
+          "same_singulion_spread_hits": 1
+        }
+      ]
+    },
+    "sentence_slot_and_preposition_complementation_quire_M": {
+      "bare_o_entity_count": 674,
+      "q_prefixed_entity_count": 1258,
+      "bare_o_line_pos_init_med_end_pct": [
+        2.97,
+        80.56,
+        16.47
+      ],
+      "q_entity_line_pos_init_med_end_pct": [
+        11.37,
+        81.48,
+        7.15
+      ],
+      "bare_o_preceded_by_free_particle_pct": 9.021,
+      "q_entity_preceded_by_free_particle_pct": 0.717,
+      "complementation_difference_z_sigma": 8.832,
+      "top_predecessors_of_bare_o_entity": [
+        [
+          "qokain",
+          24
+        ],
+        [
+          "Sedy",
+          23
+        ],
+        [
+          "ol",
+          20
+        ],
+        [
+          "qokedy",
+          19
+        ],
+        [
+          "qokEdy",
+          18
+        ],
+        [
+          "qokEy",
+          16
+        ]
+      ],
+      "top_predecessors_of_q_entity": [
+        [
+          "Sedy",
+          99
+        ],
+        [
+          "Cedy",
+          69
+        ],
+        [
+          "qokEdy",
+          53
+        ],
+        [
+          "qokedy",
+          42
+        ],
+        [
+          "Sey",
+          36
+        ],
+        [
+          "qokEy",
+          21
+        ]
+      ]
+    },
+    "sentence_slot_and_preposition_complementation_full_codex": {
+      "bare_o_entity_count": 3496,
+      "q_prefixed_entity_count": 3591,
+      "bare_o_line_pos_init_med_end_pct": [
+        5.03,
+        82.09,
+        12.87
+      ],
+      "q_entity_line_pos_init_med_end_pct": [
+        8.8,
+        84.63,
+        6.57
+      ],
+      "bare_o_preceded_by_free_particle_pct": 9.096,
+      "q_entity_preceded_by_free_particle_pct": 2.015,
+      "complementation_difference_z_sigma": 12.526,
+      "top_predecessors_of_bare_o_entity": [
+        [
+          "aN",
+          109
+        ],
+        [
+          "daN",
+          67
+        ],
+        [
+          "qokaN",
+          48
+        ],
+        [
+          "Cedy",
+          46
+        ],
+        [
+          "Sedy",
+          45
+        ],
+        [
+          "okaN",
+          44
+        ]
+      ],
+      "top_predecessors_of_q_entity": [
+        [
+          "Sedy",
+          153
+        ],
+        [
+          "Cedy",
+          144
+        ],
+        [
+          "qokEdy",
+          98
+        ],
+        [
+          "Sey",
+          77
+        ],
+        [
+          "qokEy",
+          67
+        ],
+        [
+          "qokedy",
+          64
+        ]
+      ]
+    }
+  },
+  "target3_421_normalized_collocations_and_synthetic_apocope_dante_test": {
+    "four_bucket_collocation_decomposition": {
+      "voynich_stage3_normalized_421": {
+        "total_recurring_pairs_ge5": 421,
+        "bucket1_particle_plus_stem_pct": 31.59,
+        "bucket2_table_walk_echo_pct": 32.54,
+        "bucket3_short_or_edge_liaison_pct": 0.0,
+        "bucket4_distinct_multisyll_lexical_pct": 35.87,
+        "examples_bucket1_particle_frame": [
+          [
+            [
+              "ol",
+              "Cody"
+            ],
+            48
+          ],
+          [
+            [
+              "ol",
+              "Sody"
+            ],
+            44
+          ],
+          [
+            [
+              "ol",
+              "Coy"
+            ],
+            30
+          ],
+          [
+            [
+              "ol",
+              "Soy"
+            ],
+            24
+          ],
+          [
+            [
+              "or",
+              "Coy"
+            ],
+            20
+          ],
+          [
+            [
+              "Cody",
+              "ol"
+            ],
+            19
+          ],
+          [
+            [
+              "okain",
+              "ol"
+            ],
+            18
+          ],
+          [
+            [
+              "Sody",
+              "ol"
+            ],
+            16
+          ]
+        ],
+        "examples_bucket2_echo_walk": [
+          [
+            [
+              "or",
+              "aN"
+            ],
+            58
+          ],
+          [
+            [
+              "s",
+              "aN"
+            ],
+            55
+          ],
+          [
+            [
+              "ar",
+              "aN"
+            ],
+            26
+          ],
+          [
+            [
+              "o",
+              "l"
+            ],
+            24
+          ],
+          [
+            [
+              "r",
+              "aN"
+            ],
+            22
+          ],
+          [
+            [
+              "okedy",
+              "okEdy"
+            ],
+            18
+          ],
+          [
+            [
+              "okEdy",
+              "okEy"
+            ],
+            17
+          ],
+          [
+            [
+              "s",
+              "ar"
+            ],
+            16
+          ]
+        ],
+        "examples_bucket4_distinct_lexical": [
+          [
+            [
+              "Col",
+              "daN"
+            ],
+            33
+          ],
+          [
+            [
+              "Sody",
+              "okedy"
+            ],
+            28
+          ],
+          [
+            [
+              "Sody",
+              "okEdy"
+            ],
+            26
+          ],
+          [
+            [
+              "Cody",
+              "okEy"
+            ],
+            25
+          ],
+          [
+            [
+              "Sody",
+              "okaN"
+            ],
+            23
+          ],
+          [
+            [
+              "Soy",
+              "okain"
+            ],
+            23
+          ],
+          [
+            [
+              "okain",
+              "Cody"
+            ],
+            22
+          ],
+          [
+            [
+              "Cody",
+              "okain"
+            ],
+            22
+          ]
+        ]
+      },
+      "synthetic_apocope_dante_pg1012": {
+        "total_recurring_pairs_ge5": 523,
+        "bucket1_particle_plus_stem_pct": 65.77,
+        "bucket2_table_walk_echo_pct": 19.89,
+        "bucket3_short_or_edge_liaison_pct": 0.0,
+        "bucket4_distinct_multisyll_lexical_pct": 14.34,
+        "examples_bucket1_particle_frame": [
+          [
+            [
+              "che",
+              "l"
+            ],
+            122
+          ],
+          [
+            [
+              "l",
+              "altr"
+            ],
+            60
+          ],
+          [
+            [
+              "che",
+              "tu"
+            ],
+            52
+          ],
+          [
+            [
+              "si",
+              "che"
+            ],
+            45
+          ],
+          [
+            [
+              "li",
+              "occhi"
+            ],
+            44
+          ],
+          [
+            [
+              "per",
+              "la"
+            ],
+            42
+          ],
+          [
+            [
+              "che",
+              "si"
+            ],
+            41
+          ],
+          [
+            [
+              "che",
+              "la"
+            ],
+            40
+          ]
+        ],
+        "examples_bucket2_echo_walk": [
+          [
+            [
+              "e",
+              "l"
+            ],
+            128
+          ],
+          [
+            [
+              "de",
+              "la"
+            ],
+            78
+          ],
+          [
+            [
+              "a",
+              "me"
+            ],
+            70
+          ],
+          [
+            [
+              "ch",
+              "io"
+            ],
+            64
+          ],
+          [
+            [
+              "ch",
+              "i"
+            ],
+            63
+          ],
+          [
+            [
+              "a",
+              "la"
+            ],
+            63
+          ],
+          [
+            [
+              "e",
+              "io"
+            ],
+            62
+          ],
+          [
+            [
+              "de",
+              "l"
+            ],
+            48
+          ]
+        ],
+        "examples_bucket4_distinct_lexical": [
+          [
+            [
+              "che",
+              "non"
+            ],
+            44
+          ],
+          [
+            [
+              "inferno",
+              "canto"
+            ],
+            29
+          ],
+          [
+            [
+              "poi",
+              "che"
+            ],
+            28
+          ],
+          [
+            [
+              "per",
+              "che"
+            ],
+            26
+          ],
+          [
+            [
+              "che",
+              "per"
+            ],
+            21
+          ],
+          [
+            [
+              "duca",
+              "mio"
+            ],
+            21
+          ],
+          [
+            [
+              "colui",
+              "che"
+            ],
+            20
+          ],
+          [
+            [
+              "quel",
+              "che"
+            ],
+            20
+          ]
+        ]
+      },
+      "synthetic_abbreviated_latin_pg218": {
+        "total_recurring_pairs_ge5": 141,
+        "bucket1_particle_plus_stem_pct": 41.84,
+        "bucket2_table_walk_echo_pct": 32.62,
+        "bucket3_short_or_edge_liaison_pct": 2.13,
+        "bucket4_distinct_multisyll_lexical_pct": 23.4,
+        "examples_bucket1_particle_frame": [
+          [
+            [
+              "ad",
+              "caesarN"
+            ],
+            21
+          ],
+          [
+            [
+              "N",
+              "castra"
+            ],
+            17
+          ],
+          [
+            [
+              "N",
+              "gallia"
+            ],
+            14
+          ],
+          [
+            [
+              "hy",
+              "reby"
+            ],
+            14
+          ],
+          [
+            [
+              "atque",
+              "N"
+            ],
+            13
+          ],
+          [
+            [
+              "N",
+              "fines"
+            ],
+            12
+          ],
+          [
+            [
+              "a",
+              "caesare"
+            ],
+            11
+          ],
+          [
+            [
+              "et",
+              "qod"
+            ],
+            11
+          ]
+        ],
+        "examples_bucket2_echo_walk": [
+          [
+            [
+              "ad",
+              "ey"
+            ],
+            35
+          ],
+          [
+            [
+              "et",
+              "N"
+            ],
+            17
+          ],
+          [
+            [
+              "et",
+              "ad"
+            ],
+            17
+          ],
+          [
+            [
+              "ad",
+              "se"
+            ],
+            16
+          ],
+          [
+            [
+              "qo",
+              "N"
+            ],
+            15
+          ],
+          [
+            [
+              "ab",
+              "iy"
+            ],
+            13
+          ],
+          [
+            [
+              "ex",
+              "eo"
+            ],
+            12
+          ],
+          [
+            [
+              "y",
+              "iy"
+            ],
+            10
+          ]
+        ],
+        "examples_bucket4_distinct_lexical": [
+          [
+            [
+              "populi",
+              "romani"
+            ],
+            33
+          ],
+          [
+            [
+              "propterea",
+              "qod"
+            ],
+            15
+          ],
+          [
+            [
+              "populy",
+              "romany"
+            ],
+            10
+          ],
+          [
+            [
+              "sed",
+              "etiN"
+            ],
+            10
+          ],
+          [
+            [
+              "miliby",
+              "passuy"
+            ],
+            10
+          ],
+          [
+            [
+              "populo",
+              "romano"
+            ],
+            10
+          ],
+          [
+            [
+              "certior",
+              "facty"
+            ],
+            8
+          ],
+          [
+            [
+              "trans",
+              "rheny"
+            ],
+            7
+          ]
+        ]
+      },
+      "middle_high_german_pg7205": {
+        "total_recurring_pairs_ge5": 622,
+        "bucket1_particle_plus_stem_pct": 24.28,
+        "bucket2_table_walk_echo_pct": 7.72,
+        "bucket3_short_or_edge_liaison_pct": 3.22,
+        "bucket4_distinct_multisyll_lexical_pct": 64.79,
+        "examples_bucket1_particle_frame": [
+          [
+            [
+              "ist",
+              "es"
+            ],
+            38
+          ],
+          [
+            [
+              "in",
+              "die"
+            ],
+            37
+          ],
+          [
+            [
+              "in",
+              "der"
+            ],
+            33
+          ],
+          [
+            [
+              "dass",
+              "er"
+            ],
+            23
+          ],
+          [
+            [
+              "giebt",
+              "es"
+            ],
+            22
+          ],
+          [
+            [
+              "in",
+              "den"
+            ],
+            20
+          ],
+          [
+            [
+              "es",
+              "nicht"
+            ],
+            20
+          ],
+          [
+            [
+              "es",
+              "ist"
+            ],
+            20
+          ]
+        ],
+        "examples_bucket2_echo_walk": [
+          [
+            [
+              "ich",
+              "euch"
+            ],
+            34
+          ],
+          [
+            [
+              "wie",
+              "ein"
+            ],
+            26
+          ],
+          [
+            [
+              "auch",
+              "noch"
+            ],
+            25
+          ],
+          [
+            [
+              "von",
+              "den"
+            ],
+            23
+          ],
+          [
+            [
+              "in",
+              "s"
+            ],
+            21
+          ],
+          [
+            [
+              "ich",
+              "noch"
+            ],
+            19
+          ],
+          [
+            [
+              "sie",
+              "sich"
+            ],
+            17
+          ],
+          [
+            [
+              "ihr",
+              "mir"
+            ],
+            14
+          ]
+        ],
+        "examples_bucket4_distinct_lexical": [
+          [
+            [
+              "das",
+              "ist"
+            ],
+            51
+          ],
+          [
+            [
+              "also",
+              "sprach"
+            ],
+            43
+          ],
+          [
+            [
+              "will",
+              "ich"
+            ],
+            40
+          ],
+          [
+            [
+              "sprach",
+              "zarathustra"
+            ],
+            39
+          ],
+          [
+            [
+              "ist",
+              "der"
+            ],
+            35
+          ],
+          [
+            [
+              "das",
+              "leben"
+            ],
+            32
+          ],
+          [
+            [
+              "bin",
+              "ich"
+            ],
+            31
+          ],
+          [
+            [
+              "ist",
+              "das"
+            ],
+            30
+          ]
+        ]
+      },
+      "french_pg798": {
+        "total_recurring_pairs_ge5": 710,
+        "bucket1_particle_plus_stem_pct": 62.82,
+        "bucket2_table_walk_echo_pct": 12.82,
+        "bucket3_short_or_edge_liaison_pct": 0.99,
+        "bucket4_distinct_multisyll_lexical_pct": 23.38,
+        "examples_bucket1_particle_frame": [
+          [
+            [
+              "de",
+              "r\u00eanal"
+            ],
+            291
+          ],
+          [
+            [
+              "mme",
+              "de"
+            ],
+            192
+          ],
+          [
+            [
+              "qu",
+              "elle"
+            ],
+            71
+          ],
+          [
+            [
+              "de",
+              "julien"
+            ],
+            66
+          ],
+          [
+            [
+              "de",
+              "son"
+            ],
+            53
+          ],
+          [
+            [
+              "d",
+              "une"
+            ],
+            49
+          ],
+          [
+            [
+              "c",
+              "est"
+            ],
+            46
+          ],
+          [
+            [
+              "il",
+              "avait"
+            ],
+            46
+          ]
+        ],
+        "examples_bucket2_echo_walk": [
+          [
+            [
+              "de",
+              "la"
+            ],
+            180
+          ],
+          [
+            [
+              "qu",
+              "il"
+            ],
+            148
+          ],
+          [
+            [
+              "m",
+              "de"
+            ],
+            100
+          ],
+          [
+            [
+              "de",
+              "l"
+            ],
+            78
+          ],
+          [
+            [
+              "\u00e0",
+              "la"
+            ],
+            76
+          ],
+          [
+            [
+              "d",
+              "un"
+            ],
+            69
+          ],
+          [
+            [
+              "il",
+              "ne"
+            ],
+            48
+          ],
+          [
+            [
+              "de",
+              "sa"
+            ],
+            47
+          ]
+        ],
+        "examples_bucket4_distinct_lexical": [
+          [
+            [
+              "mme",
+              "derville"
+            ],
+            32
+          ],
+          [
+            [
+              "dans",
+              "les"
+            ],
+            28
+          ],
+          [
+            [
+              "lui",
+              "dit"
+            ],
+            24
+          ],
+          [
+            [
+              "elle",
+              "avait"
+            ],
+            23
+          ],
+          [
+            [
+              "tous",
+              "les"
+            ],
+            22
+          ],
+          [
+            [
+              "son",
+              "mari"
+            ],
+            21
+          ],
+          [
+            [
+              "elle",
+              "\u00e9tait"
+            ],
+            21
+          ],
+          [
+            [
+              "avait",
+              "\u00e9t\u00e9"
+            ],
+            20
+          ]
+        ]
+      }
+    },
+    "intra_word_consonant_diode_obstruction": {
+      "voynich_stage3_normalized": {
+        "n_consonant_pairs_ge50": 83,
+        "strict_one_way_diode_pairs_lt3pct_reverse": 8,
+        "strict_diode_pair_pct": 9.64,
+        "weighted_directional_diode_index": 0.6653
+      },
+      "synthetic_apocope_dante_pg1012": {
+        "n_consonant_pairs_ge50": 98,
+        "strict_one_way_diode_pairs_lt3pct_reverse": 7,
+        "strict_diode_pair_pct": 7.14,
+        "weighted_directional_diode_index": 0.4261
+      },
+      "synthetic_abbreviated_latin_pg218": {
+        "n_consonant_pairs_ge50": 136,
+        "strict_one_way_diode_pairs_lt3pct_reverse": 23,
+        "strict_diode_pair_pct": 16.91,
+        "weighted_directional_diode_index": 0.4835
+      },
+      "middle_high_german_pg7205": {
+        "n_consonant_pairs_ge50": 132,
+        "strict_one_way_diode_pairs_lt3pct_reverse": 11,
+        "strict_diode_pair_pct": 8.33,
+        "weighted_directional_diode_index": 0.4178
+      }
+    },
+    "optimal_1to1_synthetic_apocope_dante_substitution_test": {
+      "n_candidate_voynich_stems_tested": 443,
+      "random_bijection_null_mean_stem_hits": 8.02,
+      "random_bijection_null_max_stem_hits": 20,
+      "annealed_optimal_bijection_stem_hits": 55,
+      "annealed_optimal_mapping": {
+        "o": "a",
+        "y": "o",
+        "a": "e",
+        "d": "t",
+        "C": "s",
+        "l": "r",
+        "k": "p",
+        "t": "m",
+        "r": "n",
+        "N": "l",
+        "S": "c",
+        "e": "u",
+        "E": "i",
+        "i": "d"
+      },
+      "sample_matched_short_stems": [
+        {
+          "voynich_stem": "daN",
+          "count": 819,
+          "synthetic_apocope_dante_match": "tel"
+        },
+        {
+          "voynich_stem": "Col",
+          "count": 362,
+          "synthetic_apocope_dante_match": "sar"
+        },
+        {
+          "voynich_stem": "dar",
+          "count": 264,
+          "synthetic_apocope_dante_match": "ten"
+        },
+        {
+          "voynich_stem": "oky",
+          "count": 215,
+          "synthetic_apocope_dante_match": "apo"
+        },
+        {
+          "voynich_stem": "otar",
+          "count": 202,
+          "synthetic_apocope_dante_match": "amen"
+        },
+        {
+          "voynich_stem": "Cor",
+          "count": 197,
+          "synthetic_apocope_dante_match": "san"
+        },
+        {
+          "voynich_stem": "oty",
+          "count": 193,
+          "synthetic_apocope_dante_match": "amo"
+        },
+        {
+          "voynich_stem": "Sol",
+          "count": 168,
+          "synthetic_apocope_dante_match": "car"
+        },
+        {
+          "voynich_stem": "otol",
+          "count": 115,
+          "synthetic_apocope_dante_match": "amar"
+        },
+        {
+          "voynich_stem": "Sor",
+          "count": 90,
+          "synthetic_apocope_dante_match": "can"
+        },
+        {
+          "voynich_stem": "kaN",
+          "count": 82,
+          "synthetic_apocope_dante_match": "pel"
+        },
+        {
+          "voynich_stem": "Car",
+          "count": 76,
+          "synthetic_apocope_dante_match": "sen"
+        }
+      ],
+      "top200_2word_collocations_all_chars_in_14symbol_domain": 149,
+      "collocations_both_tokens_in_443_stem_domain": 91,
+      "collocations_both_tokens_in_55_matched_stem_subset": 8,
+      "random_55_of_443_hypergeometric_expected_both_in_55": 1.3803,
+      "collocations_both_decoded_tokens_in_target_lexicon_incl_2char": 13,
+      "eligible_both_in_55_pairs": [
+        [
+          "Col",
+          "daN"
+        ],
+        [
+          "oky",
+          "daN"
+        ],
+        [
+          "Sol",
+          "daN"
+        ],
+        [
+          "Cor",
+          "Col"
+        ],
+        [
+          "otol",
+          "daN"
+        ],
+        [
+          "Cor",
+          "daN"
+        ],
+        [
+          "otol",
+          "Col"
+        ],
+        [
+          "oty",
+          "daN"
+        ]
+      ],
+      "eligible_both_decoded_in_lexicon_pairs": [
+        {
+          "voynich_pair": [
+            "Col",
+            "daN"
+          ],
+          "mapped_pair": [
+            "sar",
+            "tel"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "oky",
+            "daN"
+          ],
+          "mapped_pair": [
+            "apo",
+            "tel"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "Sol",
+            "daN"
+          ],
+          "mapped_pair": [
+            "car",
+            "tel"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "Cor",
+            "Col"
+          ],
+          "mapped_pair": [
+            "san",
+            "sar"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "Col",
+            "Cy"
+          ],
+          "mapped_pair": [
+            "sar",
+            "so"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "otol",
+            "daN"
+          ],
+          "mapped_pair": [
+            "amar",
+            "tel"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "Cor",
+            "daN"
+          ],
+          "mapped_pair": [
+            "san",
+            "tel"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "dar",
+            "aN"
+          ],
+          "mapped_pair": [
+            "ten",
+            "el"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "aN",
+            "otar"
+          ],
+          "mapped_pair": [
+            "el",
+            "amen"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "aN",
+            "al"
+          ],
+          "mapped_pair": [
+            "el",
+            "er"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "Cy",
+            "daN"
+          ],
+          "mapped_pair": [
+            "so",
+            "tel"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "otol",
+            "Col"
+          ],
+          "mapped_pair": [
+            "amar",
+            "sar"
+          ]
+        },
+        {
+          "voynich_pair": [
+            "oty",
+            "daN"
+          ],
+          "mapped_pair": [
+            "amo",
+            "tel"
+          ]
+        }
+      ],
+      "mapped_2word_collocations_attested_in_synthetic_apocope_dante": 0,
+      "mapped_2word_collocation_examples": []
+    }
+  }
+}

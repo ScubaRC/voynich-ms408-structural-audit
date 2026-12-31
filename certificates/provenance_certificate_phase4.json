@@ -1,0 +1,128 @@
+{
+  "schema": "scubarc.provenance_certificate.v1",
+  "scope_boundary": "Verifies deterministic numerical reproduction from SHA-256-locked input files only; does NOT certify physical, codicological, historical, or linguistic interpretations.",
+  "passed": true,
+  "n_errors": 0,
+  "errors": [],
+  "parser_script": "src/voynich_top_to_bottom_phase4_engine.py",
+  "parser_sha256": "d1daaaee27e8319b2fde5251de16b918b6aee40f3e26538fc94a09ce133967fc",
+  "metrics_json": "data/phase4_top_to_bottom_metrics.json",
+  "metrics_sha256": "6d5329f31c15487bb0a308f8b40254287e87d2dd16f44ee772e7d744fa9798e4",
+  "n_claims_verified": 19,
+  "verified_claims": [
+    {
+      "label": "f49v paired margin-symbol to text lines count",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target1_key_apparatus_forensics.f49v_26line_margin_key_test.n_paired_lines",
+      "verified_value": 26
+    },
+    {
+      "label": "f49v acrostic exact line-initial matches count",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target1_key_apparatus_forensics.f49v_26line_margin_key_test.acrostic_exact_line_initial_matches",
+      "verified_value": 1
+    },
+    {
+      "label": "f49v line-homogeneity one-sided 5000-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target1_key_apparatus_forensics.f49v_26line_margin_key_test.polyalphabetic_5000perm_p_value",
+      "verified_value": 0.30174
+    },
+    {
+      "label": "f57v Ring 3 total symbols count (4x17)",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target1_key_apparatus_forensics.f57v_68symbol_wheel_and_f66r_column.f57v_ring3_total_symbols",
+      "verified_value": 68
+    },
+    {
+      "label": "f66r margin index words count",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target1_key_apparatus_forensics.f57v_68symbol_wheel_and_f66r_column.f66r_margin_index_words_count",
+      "verified_value": 15
+    },
+    {
+      "label": "f66r margin single characters count",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target1_key_apparatus_forensics.f57v_68symbol_wheel_and_f66r_column.f66r_margin_single_chars_count",
+      "verified_value": 30
+    },
+    {
+      "label": "Quire M rare nymph same-page citation unclustered Poisson Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target2_quire_M_balneological_entity_tracking.rare_entity_local_binding_in_quire_M.same_page_z_sigma",
+      "verified_value": 0.029
+    },
+    {
+      "label": "Quire M bare o-entity preceded by free particle pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target2_quire_M_balneological_entity_tracking.sentence_slot_and_preposition_complementation_quire_M.bare_o_preceded_by_free_particle_pct",
+      "verified_value": 9.021
+    },
+    {
+      "label": "Quire M qo-entity preceded by free particle pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target2_quire_M_balneological_entity_tracking.sentence_slot_and_preposition_complementation_quire_M.q_entity_preceded_by_free_particle_pct",
+      "verified_value": 0.717
+    },
+    {
+      "label": "Quire M label-attested entity particle vs qo- unclustered Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target2_quire_M_balneological_entity_tracking.sentence_slot_and_preposition_complementation_quire_M.complementation_difference_z_sigma",
+      "verified_value": 8.832
+    },
+    {
+      "label": "Full codex label-attested entity particle vs qo- unclustered Z-score",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target2_quire_M_balneological_entity_tracking.sentence_slot_and_preposition_complementation_full_codex.complementation_difference_z_sigma",
+      "verified_value": 12.526
+    },
+    {
+      "label": "Voynich 421 pairs Bucket 1 particle+stem pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.four_bucket_collocation_decomposition.voynich_stage3_normalized_421.bucket1_particle_plus_stem_pct",
+      "verified_value": 31.59
+    },
+    {
+      "label": "Voynich 421 pairs Bucket 2 minimal-pair echo pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.four_bucket_collocation_decomposition.voynich_stage3_normalized_421.bucket2_table_walk_echo_pct",
+      "verified_value": 32.54
+    },
+    {
+      "label": "Voynich Stage-3 intra-word consonant order asymmetry index",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.intra_word_consonant_diode_obstruction.voynich_stage3_normalized.weighted_directional_diode_index",
+      "verified_value": 0.6653
+    },
+    {
+      "label": "Synthetic Apocope-Transformed Dante (pg1012) intra-word consonant order asymmetry index",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.intra_word_consonant_diode_obstruction.synthetic_apocope_dante_pg1012.weighted_directional_diode_index",
+      "verified_value": 0.4261
+    },
+    {
+      "label": "Annealed 14-symbol bijection single-stem hits in Synthetic Apocope-Transformed Dante (pg1012)",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.optimal_1to1_synthetic_apocope_dante_substitution_test.annealed_optimal_bijection_stem_hits",
+      "verified_value": 55
+    },
+    {
+      "label": "Top-149 collocations with both tokens inside 443-stem optimization domain",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.optimal_1to1_synthetic_apocope_dante_substitution_test.collocations_both_tokens_in_443_stem_domain",
+      "verified_value": 91
+    },
+    {
+      "label": "Top-149 collocations with both tokens inside 55-hit single-stem subset",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.optimal_1to1_synthetic_apocope_dante_substitution_test.collocations_both_tokens_in_55_matched_stem_subset",
+      "verified_value": 8
+    },
+    {
+      "label": "Mapped 2-word collocations attested in Synthetic Apocope-Transformed Dante (pg1012)",
+      "dataset_id": "dante_italian_pg1012.txt",
+      "metric_dot_path": "target3_421_normalized_collocations_and_synthetic_apocope_dante_test.optimal_1to1_synthetic_apocope_dante_substitution_test.mapped_2word_collocations_attested_in_synthetic_apocope_dante",
+      "verified_value": 0
+    }
+  ]
+}

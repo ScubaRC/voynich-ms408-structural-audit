@@ -1,0 +1,110 @@
+{
+  "schema": "scubarc.provenance_certificate.v1",
+  "scope_boundary": "Verifies deterministic numerical reproduction from SHA-256-locked input files only; does NOT certify physical, codicological, historical, or linguistic interpretations.",
+  "passed": true,
+  "n_errors": 0,
+  "errors": [],
+  "parser_script": "src/voynich_phase7_visual_iiif_engine.py",
+  "parser_sha256": "5d1f359116d6ea9b518537148b2f12a4b71de9f57aac0adb932de57ffb04a9ce",
+  "metrics_json": "data/phase7_visual_iiif_metrics.json",
+  "metrics_sha256": "66205fa1378479b070b932592efbcef6ac7fe48c1606b8f05cf91f3d7582b062",
+  "n_claims_verified": 16,
+  "verified_claims": [
+    {
+      "label": "Mid-line normal word space -m pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.mid_line_normal_space.m_pct",
+      "verified_value": 0.8488
+    },
+    {
+      "label": "Pre-midline drawing obstacle -m pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.pre_midline_plant_obstacle.m_pct",
+      "verified_value": 2.4161
+    },
+    {
+      "label": "Pre-midline drawing obstacle -m pooled enrichment ratio x over codex midline",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.pre_midline_plant_obstacle.enrichment_over_midline_x",
+      "verified_value": 2.847
+    },
+    {
+      "label": "Pre-midline drawing obstacle -m within-folio enrichment ratio x across 111 obstacle folios",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.pre_midline_plant_obstacle.within_obstacle_folios_cluster_control.within_folio_enrichment_x",
+      "verified_value": 2.22
+    },
+    {
+      "label": "Pre-midline drawing obstacle -m within-folio 10k-perm plus-one p-hat",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.pre_midline_plant_obstacle.within_obstacle_folios_cluster_control.within_folio_perm_p_hat_plus_one",
+      "verified_value": 0.00129987
+    },
+    {
+      "label": "Pre-midline drawing obstacle -g pooled enrichment ratio x over codex midline",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.pre_midline_plant_obstacle.g_enrichment_over_midline_x",
+      "verified_value": 5.738
+    },
+    {
+      "label": "Outer right line-end EOL -m pct",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.true_outer_right_margin_eol.m_pct",
+      "verified_value": 15.4968
+    },
+    {
+      "label": "Single lines carrying both <stem>iin midline and <stem>m at EOL",
+      "dataset_id": "ZL3b-n.txt",
+      "metric_dot_path": "check1_three_tier_obstacle_and_margin_contraction.same_line_iin_and_eol_m_pairs.count",
+      "verified_value": 36
+    },
+    {
+      "label": "Primary unfiltered uncalibrated sRGB pseudo-Lab mean same-face |delta b*|",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.primary_unfiltered_combined_spine_and_bottom.uncalibrated_srgb_pseudo_lab_mean_same_face_abs_delta_b",
+      "verified_value": 1.3923
+    },
+    {
+      "label": "Primary unfiltered uncalibrated sRGB pseudo-Lab mean opposite-face |delta b*|",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.primary_unfiltered_combined_spine_and_bottom.uncalibrated_srgb_pseudo_lab_mean_opposite_face_abs_delta_b",
+      "verified_value": 1.6257
+    },
+    {
+      "label": "Primary unfiltered uncalibrated sRGB pseudo-Lab opposite-minus-same two-sided 10k-perm plus-one p-hat",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.primary_unfiltered_combined_spine_and_bottom.sign_flip_perm_p_hat_plus_one_two_sided",
+      "verified_value": 0.50494951
+    },
+    {
+      "label": "Outer-margin strip control uncalibrated sRGB pseudo-Lab mean opposite-minus-same |delta b*|",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.outer_margin_strip_control_unfiltered.uncalibrated_srgb_pseudo_lab_mean_opp_minus_same_abs_delta_b",
+      "verified_value": -0.5119
+    },
+    {
+      "label": "Quire G Bifolium 1 (f49+f56) unfiltered uncalibrated sRGB pseudo-b* Outer minus Inner",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.primary_unfiltered_combined_spine_and_bottom.bifolia_measurements.6.delta_pseudo_b_outer_minus_inner",
+      "verified_value": 1.217
+    },
+    {
+      "label": "Quire G Bifolium 2 (f50+f55) unfiltered uncalibrated sRGB pseudo-b* Outer minus Inner",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.primary_unfiltered_combined_spine_and_bottom.bifolia_measurements.7.delta_pseudo_b_outer_minus_inner",
+      "verified_value": -0.852
+    },
+    {
+      "label": "Quire G Bifolium 3 (f51+f54) unfiltered uncalibrated sRGB pseudo-b* Outer minus Inner",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.primary_unfiltered_combined_spine_and_bottom.bifolia_measurements.8.delta_pseudo_b_outer_minus_inner",
+      "verified_value": 2.048
+    },
+    {
+      "label": "Quire G Bifolium 4 (f52+f53) unfiltered uncalibrated sRGB pseudo-b* Outer minus Inner",
+      "dataset_id": "yale_ms408_iiif_manifest_2002046.json",
+      "metric_dot_path": "check2_uncalibrated_srgb_pseudo_lab_margins_and_fore_edge_profiles.primary_unfiltered_combined_spine_and_bottom.bifolia_measurements.9.delta_pseudo_b_outer_minus_inner",
+      "verified_value": -2.842
+    }
+  ]
+}

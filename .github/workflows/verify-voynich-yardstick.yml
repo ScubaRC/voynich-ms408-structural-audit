@@ -1,0 +1,104 @@
+name: Verify Voynich MS 408 Structural Benchmark
+
+# Reproducibility Runtime Contract:
+# 1. Pure-stdlib JSON certificate & manifest checks (without --cold-rerun) run on Python >= 3.10;
+#    full-pipeline --cold-rerun execution with Pillow==13.0.0 requires Python >= 3.11 (Pillow 13.0.0
+#    dropped Python 3.10 support in October 2026).
+# 2. Byte-for-byte SHA-256 identity on the 3 re-encoded JPEG composite plates (figures/plate1..3*.jpg,
+#    checked by verify-bundle against generated_figure_pins in data/dependency_inventory_all_inputs.json)
+#    requires matching the reference Linux x86_64 encoder tuple:
+#      Linux x86_64 (glibc >= 2.28 / Ubuntu 24.04) + Python 3.12.3 + Pillow==13.0.0 manylinux_2_28_x86_64
+#      binary wheel (bundling libjpeg-turbo 3.2.0 [JPEG ABI 6.2] and FreeType 2.14.3 in pillow.libs).
+#    Non-x86_64 architectures or source-built Pillow linked against a different system libjpeg/FreeType
+#    preserve JSON numerical & 156/156 summary-statistic reproduction while differing at the sub-bit JPEG Huffman level.
+# 3. Hosted CI on a repository checkout performs internal self-verification (`./reproduce_and_verify_all.sh`),
+#    whereas `--require-outer-manifest` verifies an externally supplied `COMPLETE_CANDIDATE_MANIFEST.sha256`
+#    distributed alongside a release archive outside the repository root.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce-and-verify:
+    name: Hygiene, Internal Self-Verification, Two-Seed Cold Rerun & 12 Negative Controls (Linux x86_64, Python 3.12.3, Pillow 13.0.0)
+    runs-on: ubuntu-24.04
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12.3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.3"
+
+      - name: Install pinned Pillow==13.0.0 prebuilt manylinux binary wheel (bundled libjpeg-turbo 3.2.0)
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install --only-binary=:all: "Pillow==13.0.0"
+
+      - name: Print runner Python, Pillow, libjpeg-turbo, and FreeType codec versions
+        run: |
+          python3 -B -c "
+          import platform, sys, PIL, PIL.features
+          print('Platform:', platform.platform())
+          print('Python:', sys.version)
+          print('Pillow:', PIL.__version__)
+          print('PIL jpg ABI:', PIL.features.version('jpg'))
+          print('PIL libjpeg_turbo:', PIL.features.version('libjpeg_turbo'))
+          print('PIL freetype2:', PIL.features.version('freetype2'))
+          PIL.features.pilinfo()
+          "
+
+      - name: Run public repository hygiene gate & selftest
+        run: |
+          python3 -B src/verify_public_repo_hygiene.py --selftest
+          python3 -B src/verify_public_repo_hygiene.py
+
+      - name: Repository Checkout Internal Self-Verification (./reproduce_and_verify_all.sh)
+        run: |
+          bash ./reproduce_and_verify_all.sh
+          python3 -B src/render_presentation_plate3.py --check
+
+      - name: Cold-rerun all 7 engines under PYTHONHASHSEED=0 & verify 17/17 byte-identity
+        run: |
+          PYTHONHASHSEED=0 bash ./reproduce_and_verify_all.sh --cold-rerun
+          sha256sum \
+            data/computed_metrics.json \
+            data/phase2_paleo_mirror_vernacular_metrics.json \
+            data/phase3_threads_1_2_3_metrics.json \
+            data/phase4_top_to_bottom_metrics.json \
+            data/phase5_complete_reduction_metrics.json \
+            data/phase6_referee_hardening_metrics.json \
+            data/phase7_visual_iiif_metrics.json \
+            certificates/provenance_certificate.json \
+            certificates/provenance_certificate_phase2.json \
+            certificates/provenance_certificate_phase3.json \
+            certificates/provenance_certificate_phase4.json \
+            certificates/provenance_certificate_phase5.json \
+            certificates/provenance_certificate_phase6.json \
+            certificates/provenance_certificate_phase7.json \
+            figures/plate1_m_iin_obstacle_and_margin_contractions.jpg \
+            figures/plate2_f57v_f66r_reconstructed_key_spread_and_f49v.jpg \
+            figures/plate3_waney_fore_edges_and_bifolium_codicology.jpg \
+            > /tmp/voynich_seed0_outputs.sha256
+          git diff --exit-code
+
+      - name: Cold-rerun all 7 engines under PYTHONHASHSEED=1003 & verify cross-seed byte-identity
+        run: |
+          PYTHONHASHSEED=1003 bash ./reproduce_and_verify_all.sh --cold-rerun
+          sha256sum -c /tmp/voynich_seed0_outputs.sha256
+          git diff --exit-code
+
+      - name: Execute 12-fault fail-closed negative-control test suite
+        run: |
+          python3 -B src/test_verify_negative_controls.py --json-out /tmp/negative_controls_report.json
